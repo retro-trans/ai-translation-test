@@ -1,0 +1,1210 @@
+{
+  "model": "gemini-4-hydrogen-high",
+  "mode": "pipeline",
+  "source_language": "ja",
+  "target_language": "en",
+  "source_file": "work/input/srw4-stage38-41.ja.json",
+  "glossary_file": "work/glossary/srw4-stage38-41.en.json",
+  "rows": [
+    {
+      "line": 1,
+      "table": 12,
+      "slot": 103,
+      "target": "Bright: Fa, start the countdown.\nFa: Understood. All systems green. All hands, fasten your anti-G belts. I'm starting the countdown."
+    },
+    {
+      "line": 2,
+      "table": 12,
+      "slot": 104,
+      "target": "{RIVAL}: {PLAYER}... To think it's come down to me having to fight you..."
+    },
+    {
+      "line": 3,
+      "table": 12,
+      "slot": 105,
+      "target": "Torres: Final course correction complete. If we stay on this heading, we'll make it in plenty of time."
+    },
+    {
+      "line": 4,
+      "table": 12,
+      "slot": 106,
+      "target": "Jinguji: Provided we don't run into any enemy resistance, that is."
+    },
+    {
+      "line": 5,
+      "table": 12,
+      "slot": 107,
+      "target": "Shinobu: Give me a break. Just how big a force does this Neo DC have, anyway?"
+    },
+    {
+      "line": 6,
+      "table": 12,
+      "slot": 108,
+      "target": "Amuro: According to our intel, they have around 11 battleships, 48 cruisers, and roughly 1,500 mobile suits and other robot weapons."
+    },
+    {
+      "line": 7,
+      "table": 12,
+      "slot": 109,
+      "target": "Kou: Whoa, isn't that a massive force?!"
+    },
+    {
+      "line": 8,
+      "table": 12,
+      "slot": 110,
+      "target": "Nina: Where on earth did they get that kind of money...?"
+    },
+    {
+      "line": 9,
+      "table": 12,
+      "slot": 111,
+      "target": "Amuro: Counting support and supply personnel, they have just under 50,000 troops, though their actual combat strength is unclear. After all, there could be a robot in the mix strong enough to turn the tide of battle on its own."
+    },
+    {
+      "line": 10,
+      "table": 12,
+      "slot": 112,
+      "target": "Masato: Oh man, that's awful... I really don't wanna run into some monster like that."
+    },
+    {
+      "line": 11,
+      "table": 12,
+      "slot": 113,
+      "target": "Maria: Radar contact! Huh?! What is this... No way! This thing is huge!! It's as big as the Gran Garan... no, it's even bigger!"
+    },
+    {
+      "line": 12,
+      "table": 12,
+      "slot": 114,
+      "target": "Marvel: Could it be... the Wil Wiph or the Gea Garing?"
+    },
+    {
+      "line": 13,
+      "table": 12,
+      "slot": 115,
+      "target": "Banjo: What's its course?"
+    },
+    {
+      "line": 14,
+      "table": 12,
+      "slot": 116,
+      "target": "Maria: It's right on our course. At this rate, we'll make contact in five minutes."
+    },
+    {
+      "line": 15,
+      "table": 12,
+      "slot": 117,
+      "target": "Banjo: All hands, battle stations! Disperse Minovsky particles at combat density!"
+    },
+    {
+      "line": 16,
+      "table": 12,
+      "slot": 118,
+      "target": "Marvel: The Wil Wiph!!"
+    },
+    {
+      "line": 17,
+      "table": 12,
+      "slot": 119,
+      "target": "Sho: So it really is Drake's army!"
+    },
+    {
+      "line": 18,
+      "table": 12,
+      "slot": 120,
+      "target": "Cham: Sho! Look at that, look! That's the Billbine!!"
+    },
+    {
+      "line": 19,
+      "table": 12,
+      "slot": 121,
+      "target": "Sho: What?! What's going on here? Why is the Billbine in Drake's hands...?"
+    },
+    {
+      "line": 20,
+      "table": 12,
+      "slot": 122,
+      "target": "Drake: Sho Zama... So he really has been traveling with this \"Londo Bell\" after all. Still, picking a fight with them now would be unwise.\nDrake: Have the Holy Warriors' unit draw the enemy's attention! We will withdraw in the meantime!"
+    },
+    {
+      "line": 21,
+      "table": 12,
+      "slot": 123,
+      "target": "Fei: Well, Allen? How does it feel to pilot the Billbine?"
+    },
+    {
+      "line": 22,
+      "table": 12,
+      "slot": 124,
+      "target": "Allen: Humph, the tuning is still rough. It's still got Sho's quirks in it. The Aura Converter needs fine-tuning too."
+    },
+    {
+      "line": 23,
+      "table": 12,
+      "slot": 125,
+      "target": "Garrison: Then I shall go ahead and contact the Institute."
+    },
+    {
+      "line": 24,
+      "table": 12,
+      "slot": 126,
+      "target": "Drake: The time has not yet come. We require a little more time."
+    },
+    {
+      "line": 25,
+      "table": 12,
+      "slot": 127,
+      "target": "Cham: Yay! They ran away!"
+    },
+    {
+      "line": 26,
+      "table": 12,
+      "slot": 128,
+      "target": "Sho: Damn that Drake... Does he really intend to conquer the surface world...?"
+    },
+    {
+      "line": 27,
+      "table": 12,
+      "slot": 129,
+      "target": "Nina: I'm picking up Minovsky interference waves! They're right nearby!"
+    },
+    {
+      "line": 28,
+      "table": 12,
+      "slot": 130,
+      "target": "Yazan: Heard some fireworks going off nearby so I came to take a look... Looks like I hit the jackpot!"
+    },
+    {
+      "line": 29,
+      "table": 12,
+      "slot": 131,
+      "target": "Kamille: The Titans!"
+    },
+    {
+      "line": 30,
+      "table": 12,
+      "slot": 132,
+      "target": "Jamaican: Attention, traitors of Londo Bell! Cease your pointless resistance and surrender!"
+    },
+    {
+      "line": 31,
+      "table": 12,
+      "slot": 133,
+      "target": "Kamille: What arrogant nonsense!!"
+    },
+    {
+      "line": 32,
+      "table": 12,
+      "slot": 134,
+      "target": "Jamaican: ...It appears persuasion is pointless. Very well, then we shall resort to force!!"
+    },
+    {
+      "line": 33,
+      "table": 12,
+      "slot": 135,
+      "target": "Garrison: I have good news for everyone on the Getter Team."
+    },
+    {
+      "line": 34,
+      "table": 12,
+      "slot": 136,
+      "target": "Marvel: How is it, Sho? Can you use the Billbine?"
+    },
+    {
+      "line": 35,
+      "table": 12,
+      "slot": 137,
+      "target": "Sho: They've messed around a lot with the Aura Converter tuning and other settings... Doesn't look like I'll be able to use it right away."
+    },
+    {
+      "line": 36,
+      "table": 12,
+      "slot": 138,
+      "target": "Garrison: In that case, might I suggest having it tuned at the Tesla Leicht Institute?"
+    },
+    {
+      "line": 37,
+      "table": 12,
+      "slot": 139,
+      "target": "Sho: Yeah... Looks like we don't have much choice."
+    },
+    {
+      "line": 38,
+      "table": 12,
+      "slot": 140,
+      "target": "Bright: Torres, what's the status on Neo DC's movements?"
+    },
+    {
+      "line": 39,
+      "table": 12,
+      "slot": 141,
+      "target": "Torres: Due to radio jamming, we don't have detailed intel. If they're still on schedule, we should make contact in ten hours, though..."
+    },
+    {
+      "line": 40,
+      "table": 12,
+      "slot": 142,
+      "target": "Bright: Not being able to track the enemy's movements is troubling."
+    },
+    {
+      "line": 41,
+      "table": 12,
+      "slot": 143,
+      "target": "Fa: I've intercepted radio transmissions that sound like a combat report! They seem to be coming from straight ahead!"
+    },
+    {
+      "line": 42,
+      "table": 12,
+      "slot": 144,
+      "target": "Bright: What is it?"
+    },
+    {
+      "line": 43,
+      "table": 12,
+      "slot": 145,
+      "target": "Quattro: We managed to drive off the first wave somehow, but there's no telling when the second wave will hit."
+    },
+    {
+      "line": 44,
+      "table": 12,
+      "slot": 146,
+      "target": "Gilliam: Indeed. At this rate, we could be wiped out."
+    },
+    {
+      "line": 45,
+      "table": 12,
+      "slot": 147,
+      "target": "Quattro: Duke, you have no ties to the AEUG. I can't expose you to any more danger. Londo Bell will be here soon too. Fall back."
+    },
+    {
+      "line": 46,
+      "table": 12,
+      "slot": 148,
+      "target": "Duke: Please don't treat me like a stranger. Even if it was only for a while, we fought side by side as comrades, didn't we? I'll see this through with you to the end."
+    },
+    {
+      "line": 47,
+      "table": 12,
+      "slot": 149,
+      "target": "Quattro: I appreciate it... Gilliam, go make contact with the main force while we still have a chance. If you hurry, you should still make it in time."
+    },
+    {
+      "line": 48,
+      "table": 12,
+      "slot": 150,
+      "target": "Gilliam: But if I leave you—!"
+    },
+    {
+      "line": 49,
+      "table": 12,
+      "slot": 151,
+      "target": "Quattro: Out of all our machines, your Gespenst is the fastest and has the strongest communications suite. Having you go is the choice that gives us the best chance of surviving."
+    },
+    {
+      "line": 50,
+      "table": 12,
+      "slot": 152,
+      "target": "Gilliam: ...Understood. Don't push yourself too hard out here. I'll be back with the main force right away!"
+    },
+    {
+      "line": 51,
+      "table": 12,
+      "slot": 153,
+      "target": "Quattro: Now then... I wonder just how much time we really have..."
+    },
+    {
+      "line": 52,
+      "table": 12,
+      "slot": 154,
+      "target": "Hikaru: Here they come! Eleven o'clock!!"
+    },
+    {
+      "line": 53,
+      "table": 12,
+      "slot": 155,
+      "target": "Quattro: Tch, they're fast, alright!"
+    },
+    {
+      "line": 54,
+      "table": 12,
+      "slot": 156,
+      "target": "Mashymre: What?! Their force is this small?! Then we must not underestimate them!"
+    },
+    {
+      "line": 55,
+      "table": 12,
+      "slot": 157,
+      "target": "Gottn: That's the Hyaku Shiki over there, Sir Mashymre!"
+    },
+    {
+      "line": 56,
+      "table": 12,
+      "slot": 158,
+      "target": "Mashymre: Hmm, true to the Red Comet's reputation, I see. Yet I shall let you go no further—for the noble cause of our Neo DC, and for Lady Haman!!"
+    },
+    {
+      "line": 57,
+      "table": 12,
+      "slot": 159,
+      "target": "Duke: Hikaru, don't overextend yourself—hang back and support us."
+    },
+    {
+      "line": 58,
+      "table": 12,
+      "slot": 160,
+      "target": "Hikaru: Understood."
+    },
+    {
+      "line": 59,
+      "table": 12,
+      "slot": 161,
+      "target": "Quattro: Tch, to end up like this..."
+    },
+    {
+      "line": 60,
+      "table": 12,
+      "slot": 162,
+      "target": "Duke: Lieutenant Quattro?!"
+    },
+    {
+      "line": 61,
+      "table": 12,
+      "slot": 163,
+      "target": "Duke: Damn it?!"
+    },
+    {
+      "line": 62,
+      "table": 12,
+      "slot": 164,
+      "target": "Quattro: Ngh! Has the operation failed...? At this rate, we won't be able to stop the colony drop..."
+    },
+    {
+      "line": 63,
+      "table": 12,
+      "slot": 165,
+      "target": "Bright: Is that... the Hyaku Shiki?! Is that Lieutenant Quattro?!"
+    },
+    {
+      "line": 64,
+      "table": 12,
+      "slot": 166,
+      "target": "Kou: Grendizer's out there too!"
+    },
+    {
+      "line": 65,
+      "table": 12,
+      "slot": 167,
+      "target": "Duke: Everyone from Londo Bell!"
+    },
+    {
+      "line": 66,
+      "table": 12,
+      "slot": 168,
+      "target": "Mashymre: What?! Damn Londo Bell, to think they've made it into space this soon...! All units, buy as much time as you can! We must ensure our operation succeeds!"
+    },
+    {
+      "line": 67,
+      "table": 12,
+      "slot": 169,
+      "target": "Quattro: Londo Bell... So they've already left the Federation Forces, then..."
+    },
+    {
+      "line": 68,
+      "table": 12,
+      "slot": 170,
+      "target": "Bright: Lieutenant Quattro, do you copy? This is Bright Noa, commander of Londo Bell."
+    },
+    {
+      "line": 69,
+      "table": 12,
+      "slot": 171,
+      "target": "Quattro: I'm no longer a Lieutenant, Captain Bright."
+    },
+    {
+      "line": 70,
+      "table": 12,
+      "slot": 172,
+      "target": "Bright: The same goes for me. What brings you out here?"
+    },
+    {
+      "line": 71,
+      "table": 12,
+      "slot": 173,
+      "target": "Quattro: To stop Neo DC's colony drop... as a member of the AEUG."
+    },
+    {
+      "line": 72,
+      "table": 12,
+      "slot": 174,
+      "target": "Amuro: The AEUG?!"
+    },
+    {
+      "line": 73,
+      "table": 12,
+      "slot": 175,
+      "target": "Bright: Then our objectives are one and the same. Will you fight alongside us?"
+    },
+    {
+      "line": 74,
+      "table": 12,
+      "slot": 176,
+      "target": "Quattro: I have no reason to refuse, Captain Bright."
+    },
+    {
+      "line": 75,
+      "table": 12,
+      "slot": 177,
+      "target": "Rakan: Mashymre, what the hell are you doing?! Do you plan on taking on this entire armada by yourself?! If you're in trouble, swallow your pride and call for backup!"
+    },
+    {
+      "line": 76,
+      "table": 12,
+      "slot": 178,
+      "target": "Mashymre: Sir Rakan... I am in your debt."
+    },
+    {
+      "line": 77,
+      "table": 12,
+      "slot": 179,
+      "target": "Rakan: Damned Mashymre, always charging ahead on his own... Does he even grasp how critical this operation is?"
+    },
+    {
+      "line": 78,
+      "table": 12,
+      "slot": 180,
+      "target": "Gilliam: Looks like I made it in time!"
+    },
+    {
+      "line": 79,
+      "table": 12,
+      "slot": 181,
+      "target": "Quattro: Gilliam!"
+    },
+    {
+      "line": 80,
+      "table": 12,
+      "slot": 182,
+      "target": "Amuro: Gilliam? Must be the AEUG member Koji mentioned... Oddly enough, the name rings a bell."
+    },
+    {
+      "line": 81,
+      "table": 12,
+      "slot": 183,
+      "target": "Gilliam: Everyone in Londo Bell, allow us in the AEUG to lend you a hand!"
+    },
+    {
+      "line": 82,
+      "table": 12,
+      "slot": 184,
+      "target": "Rakan: Tch, now even the AEUG is getting involved..."
+    },
+    {
+      "line": 83,
+      "table": 12,
+      "slot": 185,
+      "target": "Bright: Damn it, this is taking too long! Hurry, or we won't make it in time to stop the colony drop!"
+    },
+    {
+      "line": 84,
+      "table": 12,
+      "slot": 186,
+      "target": "Quattro: Londo Bell has certainly changed since I last saw you. I heard you were stripped of your military status in the Federation Forces?"
+    },
+    {
+      "line": 85,
+      "table": 12,
+      "slot": 187,
+      "target": "Bright: The Federation Forces today have become Jamitov's puppet. As things stand, we had no other choice..."
+    },
+    {
+      "line": 86,
+      "table": 12,
+      "slot": 188,
+      "target": "Quattro: Then allow the AEUG to aid you. Leave your supplies and the like to us."
+    },
+    {
+      "line": 87,
+      "table": 12,
+      "slot": 189,
+      "target": "Bright: Are you sure about that?"
+    },
+    {
+      "line": 88,
+      "table": 12,
+      "slot": 190,
+      "target": "Quattro: Regardless of the past, for now at least, we are comrades. Besides, what matters right now is stopping Neo DC's colony drop.\nQuattro: And to do that, we need Londo Bell's cooperation."
+    },
+    {
+      "line": 89,
+      "table": 12,
+      "slot": 191,
+      "target": "Amuro: ...Lieutenant Quattro, don't you have any intention of coming back to Londo Bell?"
+    },
+    {
+      "line": 90,
+      "table": 12,
+      "slot": 192,
+      "target": "Quattro: ...Amuro. I walked away from Londo Bell once already. I can't just come back now."
+    },
+    {
+      "line": 91,
+      "table": 12,
+      "slot": 193,
+      "target": "Gilliam: If you're holding back out of consideration for us in the AEUG, don't worry about it. As long as Londo Bell is our ally, we intend to spare no effort in helping them.\nGilliam: That's Commodore Blex's view on it as well."
+    },
+    {
+      "line": 92,
+      "table": 12,
+      "slot": 194,
+      "target": "Bright: Commodore Blex?! Then Commodore Blex has joined the AEUG?"
+    },
+    {
+      "line": 93,
+      "table": 12,
+      "slot": 195,
+      "target": "Gilliam: Joined? No—Commodore Blex is the very driving force behind the AEUG, its founder. Along with Vice Admiral Kowen, he was pushing for reforms within the Federation Forces, but...\nGilliam: Commodore Blex was forced out by Jamitov and relegated to a colony garrison. And now, even Vice Admiral Kowen..."
+    },
+    {
+      "line": 94,
+      "table": 12,
+      "slot": 196,
+      "target": "Bright: I see... So that's why Vice Admiral Kowen told us to turn to Commodore Blex..."
+    },
+    {
+      "line": 95,
+      "table": 12,
+      "slot": 197,
+      "target": "Gilliam: Our goal in the AEUG is to clean up the Federation government, yet right now we must protect Earth from the DC, Neo DC, and the mysterious aliens.\nGilliam: To that end as well, we won't hold back any support for you in Londo Bell."
+    },
+    {
+      "line": 96,
+      "table": 12,
+      "slot": 198,
+      "target": "Quattro: You're telling me to join Londo Bell?"
+    },
+    {
+      "line": 97,
+      "table": 12,
+      "slot": 199,
+      "target": "Gilliam: I have no intention of forcing you, nor any right to, mind you. I'm only advising you as a friend. I don't know what happened back in Londo Bell...\nGilliam: Still, that wasn't their fault, was it? Besides, you just called them comrades yourself. Isn't Londo Bell where you truly belong, too?"
+    },
+    {
+      "line": 98,
+      "table": 12,
+      "slot": 200,
+      "target": "Quattro: ..."
+    },
+    {
+      "line": 99,
+      "table": 12,
+      "slot": 201,
+      "target": "Kappei: I dunno what the story is, mister, but quit moping around—you're a guy, aren't ya? We're all saying it's fine, so just be honest with yourself!"
+    },
+    {
+      "line": 100,
+      "table": 12,
+      "slot": 202,
+      "target": "Quattro: Humph... You certainly say whatever's on your mind."
+    },
+    {
+      "line": 101,
+      "table": 12,
+      "slot": 203,
+      "target": "Kappei: Obviously! That's what being young is all about."
+    },
+    {
+      "line": 102,
+      "table": 12,
+      "slot": 204,
+      "target": "Quattro: It feels a bit late in the day, I admit... but will you let me fight alongside you again?"
+    },
+    {
+      "line": 103,
+      "table": 12,
+      "slot": 205,
+      "target": "Bright: Gladly. Welcome back, Lieutenant Quattro."
+    },
+    {
+      "line": 104,
+      "table": 12,
+      "slot": 206,
+      "target": "Beauty: We'll be at Colorado Springs any minute now."
+    },
+    {
+      "line": 105,
+      "table": 12,
+      "slot": 207,
+      "target": "{PLAYER}: I wonder how Dad's doing..."
+    },
+    {
+      "line": 106,
+      "table": 12,
+      "slot": 208,
+      "target": "{PLAYER}: I wonder if Dad's doing well."
+    },
+    {
+      "line": 107,
+      "table": 12,
+      "slot": 209,
+      "target": "{PLAYER}: Wonder how the old man's doing."
+    },
+    {
+      "line": 108,
+      "table": 12,
+      "slot": 210,
+      "target": "{PLAYER}: I wonder if Father's keeping well."
+    },
+    {
+      "line": 109,
+      "table": 12,
+      "slot": 211,
+      "target": "{PLAYER}: It's been a while..."
+    },
+    {
+      "line": 110,
+      "table": 12,
+      "slot": 212,
+      "target": "{PLAYER}: Humph... It's been a while."
+    },
+    {
+      "line": 111,
+      "table": 12,
+      "slot": 213,
+      "target": "Garrison: I contacted them ahead of time, so everything should be ready for us."
+    },
+    {
+      "line": 112,
+      "table": 12,
+      "slot": 214,
+      "target": "Banjo: Alright, here we are! I'll go say hello. {PLAYER}, shouldn't you at least go pay your respects to your father too?"
+    },
+    {
+      "line": 113,
+      "table": 12,
+      "slot": 215,
+      "target": "Ryo: Let's head over too. We've got Getter Robo G to pick up."
+    },
+    {
+      "line": 114,
+      "table": 12,
+      "slot": 216,
+      "target": "{PLAYER}: Good idea. Since we're already here, I'll go show my face."
+    },
+    {
+      "line": 115,
+      "table": 12,
+      "slot": 217,
+      "target": "{PLAYER}: You're right. I'll at least go say hello to Dad."
+    },
+    {
+      "line": 116,
+      "table": 12,
+      "slot": 218,
+      "target": "{PLAYER}: Yeah, s'pose I oughta at least go say hi to the old man."
+    },
+    {
+      "line": 117,
+      "table": 12,
+      "slot": 219,
+      "target": "{PLAYER}: Okaaay~ I'll go say hello to Father~"
+    },
+    {
+      "line": 118,
+      "table": 12,
+      "slot": 220,
+      "target": "{PLAYER}: True. I should at least let Father see my face."
+    },
+    {
+      "line": 119,
+      "table": 12,
+      "slot": 221,
+      "target": "{RIVAL}: Mind if I tag along too~?"
+    },
+    {
+      "line": 120,
+      "table": 12,
+      "slot": 222,
+      "target": "{PLAYER}: ...? Why?"
+    },
+    {
+      "line": 121,
+      "table": 12,
+      "slot": 223,
+      "target": "{RIVAL}: Well, because... I really ought to pay my respects to my father-in-law too~"
+    },
+    {
+      "line": 122,
+      "table": 12,
+      "slot": 224,
+      "target": "{PLAYER}: Who's your father-in-law?!"
+    },
+    {
+      "line": 123,
+      "table": 12,
+      "slot": 225,
+      "target": "{RIVAL}: I'm coming too. Gotta say hi to my future father-in-law, right?"
+    },
+    {
+      "line": 124,
+      "table": 12,
+      "slot": 226,
+      "target": "{PLAYER}: Who is?!"
+    },
+    {
+      "line": 125,
+      "table": 12,
+      "slot": 227,
+      "target": "Banjo: Alright, here we are! I'll go say hello."
+    },
+    {
+      "line": 126,
+      "table": 12,
+      "slot": 228,
+      "target": "Jeryll: AHAHAHAHAHAHAHA!!"
+    },
+    {
+      "line": 127,
+      "table": 12,
+      "slot": 229,
+      "target": "Sho: Oh, I'm coming too. I want to check on the Billbine."
+    },
+    {
+      "line": 128,
+      "table": 12,
+      "slot": 230,
+      "target": "Cham: Me too!"
+    },
+    {
+      "line": 129,
+      "table": 12,
+      "slot": 231,
+      "target": "Banjo: I plan to have them modify the Aura Battlers over there so we can use them in space as well."
+    },
+    {
+      "line": 130,
+      "table": 12,
+      "slot": 232,
+      "target": "Benkei: What's this \"good news\" you've got?"
+    },
+    {
+      "line": 131,
+      "table": 12,
+      "slot": 233,
+      "target": "Garrison: Word is that Getter Robo G has been delivered to the Tesla Leicht Institute from the Saotome Research Institute in Japan."
+    },
+    {
+      "line": 132,
+      "table": 12,
+      "slot": 234,
+      "target": "Ryo: I see, so they finished readjusting G!"
+    },
+    {
+      "line": 133,
+      "table": 12,
+      "slot": 235,
+      "target": "Hayato: That'll make things a little easier on us."
+    },
+    {
+      "line": 134,
+      "table": 12,
+      "slot": 236,
+      "target": "{RIVAL}: {PLAYER}... I never imagined I'd end up fighting you..."
+    },
+    {
+      "line": 135,
+      "table": 12,
+      "slot": 237,
+      "target": "{RIVAL}: Oh, my beloved {PLAYER}, to think I must fight you... It's just like Romeo and Juliet!"
+    },
+    {
+      "line": 136,
+      "table": 12,
+      "slot": 238,
+      "target": "{PLAYER}: ...? What is it?"
+    },
+    {
+      "line": 137,
+      "table": 12,
+      "slot": 239,
+      "target": "Akira: What's wrong, {PLAYER}? Are you shivering?"
+    },
+    {
+      "line": 138,
+      "table": 12,
+      "slot": 240,
+      "target": "{PLAYER}: Not a chance. Just got a sudden chill, that's all."
+    },
+    {
+      "line": 139,
+      "table": 12,
+      "slot": 241,
+      "target": "{RIVAL}: Oh deaaar~ I never thought I'd end up having to fight {PLAYER}~"
+    },
+    {
+      "line": 140,
+      "table": 12,
+      "slot": 242,
+      "target": "{RIVAL}: Man, this sucks—{PLAYER}'s over on their side, right? Makes it a real pain to fight, seriously."
+    },
+    {
+      "line": 141,
+      "table": 12,
+      "slot": 243,
+      "target": "{RIVAL}: {PLAYER}... We may stand on opposite sides now, but since it's come to this, I won't hold back."
+    },
+    {
+      "line": 142,
+      "table": 12,
+      "slot": 244,
+      "target": "{RIVAL}: {PLAYER}, I don't want to fight you, honestly... but these are my orders. Forgive me."
+    },
+    {
+      "line": 143,
+      "table": 12,
+      "slot": 245,
+      "target": "Todd: UOOOOOOOOHHH!!!"
+    },
+    {
+      "line": 144,
+      "table": 13,
+      "slot": 0,
+      "target": "Banjo: ...Hmm, so there's practically no problem at all, then."
+    },
+    {
+      "line": 145,
+      "table": 13,
+      "slot": 1,
+      "target": "Engineer: Yes. Aura Battlers are surprisingly versatile, so only minor modifications are required."
+    },
+    {
+      "line": 146,
+      "table": 13,
+      "slot": 2,
+      "target": "Banjo: Okay, get it done as quick as you can, then. By the way, Dr. {FATHER} should be here somewhere—which way do we go to find him?"
+    },
+    {
+      "line": 147,
+      "table": 13,
+      "slot": 3,
+      "target": "Engineer: As for Dr. {FATHER}, he's been holed up in his lab nonstop. Once he gets like that, not even an earthquake could drag him out."
+    },
+    {
+      "line": 148,
+      "table": 13,
+      "slot": 4,
+      "target": "{PLAYER}: I figured as much. I had a feeling that's how it'd be."
+    },
+    {
+      "line": 149,
+      "table": 13,
+      "slot": 5,
+      "target": "{PLAYER}: Heehee, Dad never changes, does he?"
+    },
+    {
+      "line": 150,
+      "table": 13,
+      "slot": 6,
+      "target": "{PLAYER}: Yeah, figured as much."
+    },
+    {
+      "line": 151,
+      "table": 13,
+      "slot": 7,
+      "target": "{PLAYER}: Oh my, really~? Father really hasn't changed one bit, has he~?"
+    },
+    {
+      "line": 152,
+      "table": 13,
+      "slot": 8,
+      "target": "{PLAYER}: Just as I expected. Same as ever."
+    },
+    {
+      "line": 153,
+      "table": 13,
+      "slot": 9,
+      "target": "Engineer: Oh, come to think of it, Dr. {FATHER} said he has a present for you, {PLAYER_NAME}."
+    },
+    {
+      "line": 154,
+      "table": 13,
+      "slot": 10,
+      "target": "{PLAYER}: A present?"
+    },
+    {
+      "line": 155,
+      "table": 13,
+      "slot": 11,
+      "target": "Engineer: \"Since today is your birthday, I've prepared a special present for you\"... that's what he said. Apparently he left it in Warehouse 3."
+    },
+    {
+      "line": 156,
+      "table": 13,
+      "slot": 12,
+      "target": "{PLAYER}: Huh? In a warehouse?"
+    },
+    {
+      "line": 157,
+      "table": 13,
+      "slot": 13,
+      "target": "Engineer: He said you'll just have to see it for yourself."
+    },
+    {
+      "line": 158,
+      "table": 13,
+      "slot": 14,
+      "target": "Banjo: Why don't you go take a look?"
+    },
+    {
+      "line": 159,
+      "table": 13,
+      "slot": 15,
+      "target": "Tetsuya: How'd it go? Looks like they can pull it off?"
+    },
+    {
+      "line": 160,
+      "table": 13,
+      "slot": 16,
+      "target": "Banjo: Yeah, sounds like it won't take too long. At this rate, we shouldn't have to worry much about losing combat strength once we head into space."
+    },
+    {
+      "line": 161,
+      "table": 13,
+      "slot": 17,
+      "target": "Beauty: Radar contact! Enemies are coming!"
+    },
+    {
+      "line": 162,
+      "table": 13,
+      "slot": 18,
+      "target": "Sho: Damn it, the Billbine still isn't ready!"
+    },
+    {
+      "line": 163,
+      "table": 13,
+      "slot": 19,
+      "target": "Banjo: That's alright. Just take it easy and rest up."
+    },
+    {
+      "line": 164,
+      "table": 13,
+      "slot": 20,
+      "target": "Sho: I can't just sit back. As soon as the refit's done, I'm launching too!"
+    },
+    {
+      "line": 165,
+      "table": 13,
+      "slot": 21,
+      "target": "General Juuma: Damn you, Londo Bell! Things won't go like last time! Feel the might of my elite forces!!"
+    },
+    {
+      "line": 166,
+      "table": 13,
+      "slot": 22,
+      "target": "Koji: Hey, that's that General Juuma guy from last time!"
+    },
+    {
+      "line": 167,
+      "table": 13,
+      "slot": 23,
+      "target": "Hyoma: Still bringing along the same pathetic little army, huh? Well, let's humor 'em a bit."
+    },
+    {
+      "line": 168,
+      "table": 13,
+      "slot": 24,
+      "target": "{PLAYER}: Good idea. Well then, I'll be right back."
+    },
+    {
+      "line": 169,
+      "table": 13,
+      "slot": 25,
+      "target": "{PLAYER}: Yeah, s'pose so. I'm headin' out for a bit."
+    },
+    {
+      "line": 170,
+      "table": 13,
+      "slot": 26,
+      "target": "{PLAYER}: Okaaay~ Well then, I'll be right baaack~"
+    },
+    {
+      "line": 171,
+      "table": 13,
+      "slot": 27,
+      "target": "Ryo: Dragon's finally back with us."
+    },
+    {
+      "line": 172,
+      "table": 13,
+      "slot": 28,
+      "target": "Koji: What the?! Now it's Aura Battlers?!"
+    },
+    {
+      "line": 173,
+      "table": 13,
+      "slot": 29,
+      "target": "Marvel: Drake's army!"
+    },
+    {
+      "line": 174,
+      "table": 13,
+      "slot": 30,
+      "target": "Jeryll: Ahahaha, found you, Londo Bell!! What a fitting place for your grave!"
+    },
+    {
+      "line": 175,
+      "table": 13,
+      "slot": 31,
+      "target": "Sho: A Leprechaun! Jeryll Kuchibi?! Still, this aura power is...\nCham: Did Jeryll power up on the surface world too?!\nSho: Isn't the Billbine ready yet?!\nEngineer: It's ready!\nCham: Sho, hurry!!\nSho: I know!"
+    },
+    {
+      "line": 176,
+      "table": 13,
+      "slot": 32,
+      "target": "Engineer: Also, we'll be taking the Getter Robo you've been using into our custody here. Is that alright with you?"
+    },
+    {
+      "line": 177,
+      "table": 13,
+      "slot": 33,
+      "target": "Sho: What?! The Leprechaun... looks gigantic?! Could this be proof that Jeryll's aura power is surging?!"
+    },
+    {
+      "line": 178,
+      "table": 13,
+      "slot": 35,
+      "target": "Jeryll: Don't underestimate me! Hehehe... Haaahahaha! Seeing my enemies look so tiny... means I'm the one who's gonna win!!"
+    },
+    {
+      "line": 179,
+      "table": 13,
+      "slot": 36,
+      "target": "Marvel: Is it really... growing to giant size?!"
+    },
+    {
+      "line": 180,
+      "table": 13,
+      "slot": 37,
+      "target": "Soldier: Agh, is this as far as we go?! Fall back!"
+    },
+    {
+      "line": 181,
+      "table": 13,
+      "slot": 38,
+      "target": "Sho: It wasn't an illusion... It really had grown to giant size... Can aura power even give birth to a monster like that...?"
+    },
+    {
+      "line": 182,
+      "table": 13,
+      "slot": 39,
+      "target": "Marvel: If that's the form it takes when aura power born of hatred swells to its breaking point and spirals out of control..."
+    },
+    {
+      "line": 183,
+      "table": 13,
+      "slot": 40,
+      "target": "Cham: Hey, Sho... Are you gonna end up like that too?"
+    },
+    {
+      "line": 184,
+      "table": 13,
+      "slot": 41,
+      "target": "Sho: ...I'm no exception either... If I get swallowed up by an aura of hatred..."
+    },
+    {
+      "line": 185,
+      "table": 13,
+      "slot": 42,
+      "target": "Cham: No! Don't ever turn into something like that, Sho!!"
+    },
+    {
+      "line": 186,
+      "table": 13,
+      "slot": 43,
+      "target": "Sho: It'll be okay, Cham... I'll keep my aura power under control."
+    },
+    {
+      "line": 187,
+      "table": 13,
+      "slot": 44,
+      "target": "Koji: ...Man, those Aura Battlers just keep getting crazier and crazier."
+    },
+    {
+      "line": 188,
+      "table": 13,
+      "slot": 45,
+      "target": "Bright: It's nearly time. Fa, anything on radar?"
+    },
+    {
+      "line": 189,
+      "table": 13,
+      "slot": 46,
+      "target": "Fa: The density of Minovsky particles is getting pretty high. I'm switching to interference-wave radar."
+    },
+    {
+      "line": 190,
+      "table": 13,
+      "slot": 47,
+      "target": "Kou: I see it! Isn't that the colony right there?!"
+    },
+    {
+      "line": 191,
+      "table": 13,
+      "slot": 48,
+      "target": "Keith: Guess the naked eye was faster."
+    },
+    {
+      "line": 192,
+      "table": 13,
+      "slot": 49,
+      "target": "Bright: All hands, battle stations! What's the estimated time until it reaches the point of no return?"
+    },
+    {
+      "line": 193,
+      "table": 13,
+      "slot": 50,
+      "target": "Sarumaru: It was supposed to be three hours from now, but... the colony seems to be accelerating faster than projected. I'll run the calculations again."
+    },
+    {
+      "line": 194,
+      "table": 13,
+      "slot": 51,
+      "target": "Bright: Please do. A miscalculation...? Something doesn't feel right."
+    },
+    {
+      "line": 195,
+      "table": 13,
+      "slot": 52,
+      "target": "Kappei: We've still got time left, don't we? Guess there wasn't really any need to rush after all."
+    },
+    {
+      "line": 196,
+      "table": 13,
+      "slot": 53,
+      "target": "Keiko: Don't count on it. With the colony picking up that much speed, stopping it is going to be tough."
+    },
+    {
+      "line": 197,
+      "table": 13,
+      "slot": 54,
+      "target": "Gato: Londo Bell... So we have finally become enemies..."
+    },
+    {
+      "line": 198,
+      "table": 13,
+      "slot": 55,
+      "target": "Nina: No way... Gato?!"
+    },
+    {
+      "line": 199,
+      "table": 13,
+      "slot": 56,
+      "target": "Kou: Gato?! Why would he be here?!"
+    },
+    {
+      "line": 200,
+      "table": 13,
+      "slot": 57,
+      "target": "Gato: Can you hear me, members of Londo Bell? I am Anavel Gato. Once, I even fought alongside you."
+    }
+  ]
+}

@@ -1,0 +1,2233 @@
+{
+  "model": "gemini-4-neon-high",
+  "mode": "pipeline",
+  "source_language": "ja",
+  "target_language": "en",
+  "source_sha256": "91c1b4e90c7afc00c40f3df0a4082b54cf70113567a06a06189960457992cfee",
+  "glossary_sha256": "c0303628db68d64110e5ff3e129d8ee208033f01ee4fee2a7eede7b104f3b7c1",
+  "groundwork": {
+    "model": "gemini-4-neon-high",
+    "sources": [
+      "work/glossary/cross-hermit-dialogue.en.json",
+      "work/input/cross-hermit-letter-and-first-dialogue.ja.json",
+      "https://w.atwiki.jp/crosshermit/pages/13.html"
+    ],
+    "characters": [
+      {
+        "id": "character.orphe",
+        "ja": "オルフェス＝ロマノーヴァ",
+        "en": "Orphes Romanova",
+        "short_en": "Orphe",
+        "nickname": null,
+        "gender": null,
+        "personality": "Warm, lyrical, nostalgic, deeply protective of younger students",
+        "role": "Gifted mage; Denehia's pupil; previous guide of the Four Schools; author of Chapter 1 letter",
+        "sources": [
+          "work/glossary/cross-hermit-dialogue.en.json#character.orphe",
+          "https://w.atwiki.jp/crosshermit/pages/13.html"
+        ]
+      },
+      {
+        "id": "character.protagonist",
+        "ja": "主人公 / 先生",
+        "en": "Protagonist (unnamed teacher/guide)",
+        "short_en": null,
+        "nickname": null,
+        "gender": null,
+        "personality": "Composed, reassuring, understated, loyal to old vows; polite to Denehia, gentle and plain-spoken with Palmyra, Cecilis, and Ilion",
+        "role": "Returning sage/teacher of the Shield of Purity (away for nine years); recipient of Orphes's letter",
+        "sources": [
+          "work/input/cross-hermit-letter-and-first-dialogue.ja.json#lines-35-256",
+          "https://w.atwiki.jp/crosshermit/pages/13.html"
+        ]
+      },
+      {
+        "id": "character.3",
+        "ja": "パルミラ＝ルーベルドラクロア",
+        "en": "Palmyra Rubel Delacroix",
+        "short_en": "Palmyra",
+        "nickname": "Silver Rose",
+        "gender": "female",
+        "personality": "Graceful, affectionate, refined, nurturing, deeply conscientious and self-reproachful over the fall of Elmenas",
+        "role": "Senior student (age 18) and maternal figure of the Shield of Purity; addresses Denehia as Father (お父様)",
+        "sources": [
+          "work/glossary/cross-hermit-dialogue.en.json#character.3",
+          "https://w.atwiki.jp/crosshermit/pages/13.html"
+        ]
+      },
+      {
+        "id": "character.101",
+        "ja": "デネヒア＝ルーベルドラクロア",
+        "en": "Denehia Rubel Delacroix",
+        "short_en": "Denehia",
+        "nickname": null,
+        "gender": "male",
+        "personality": "Wise, discerning, warm, archaic-spoken elder (age 105)",
+        "role": "Founder of the Shield of Purity; Master of Wings; one of the Four Sage Envoys; addressed as Master / Elder Master / Father",
+        "sources": [
+          "work/glossary/cross-hermit-dialogue.en.json#character.101",
+          "https://w.atwiki.jp/crosshermit/pages/13.html"
+        ]
+      },
+      {
+        "id": "character.4",
+        "ja": "セシリス＝フィノット",
+        "en": "Cecilis Finot",
+        "short_en": "Cecilis",
+        "nickname": null,
+        "gender": "female",
+        "personality": "Earnest, cautious, conscientious, awestruck and flustered upon meeting the protagonist",
+        "role": "Student (age 14) of the Shield of Purity",
+        "sources": [
+          "work/glossary/cross-hermit-dialogue.en.json#character.4",
+          "https://w.atwiki.jp/crosshermit/pages/13.html"
+        ]
+      },
+      {
+        "id": "character.9",
+        "ja": "イリオン＝ヴィナット",
+        "en": "Ilion Vinat",
+        "short_en": "Ilion",
+        "nickname": null,
+        "gender": "male",
+        "personality": "Quiet, reserved, shy, diligent; stammers nervously when introduced",
+        "role": "Priest student (age 13) supporting the Shield of Purity",
+        "sources": [
+          "work/glossary/cross-hermit-dialogue.en.json#character.9",
+          "https://w.atwiki.jp/crosshermit/pages/13.html"
+        ]
+      },
+      {
+        "id": "character.1",
+        "ja": "キャロット＝ウィンフィー",
+        "en": "Carrot Winfy",
+        "short_en": "Carrot",
+        "nickname": null,
+        "gender": "female",
+        "personality": "Curious, lively and candid; easily excited or discouraged",
+        "role": "Incoming young archer (age 13) descended from the bow god of Dahtoma",
+        "sources": [
+          "work/glossary/cross-hermit-dialogue.en.json#character.1",
+          "https://w.atwiki.jp/crosshermit/pages/13.html"
+        ]
+      },
+      {
+        "id": "character.2",
+        "ja": "シャロン＝フレイスピッド",
+        "en": "Sharon Freispid",
+        "short_en": "Sharon",
+        "nickname": null,
+        "gender": "female",
+        "personality": "Driven by vengeance and profound grief; masks suffering with resolve",
+        "role": "Incoming student (age 13) associated with the Snow Blossom of the North Wall",
+        "sources": [
+          "work/glossary/cross-hermit-dialogue.en.json#character.2",
+          "https://w.atwiki.jp/crosshermit/pages/13.html"
+        ]
+      },
+      {
+        "id": "character.116",
+        "ja": "ジェライト＝ロバリー",
+        "en": "Jeraite Robary",
+        "short_en": "Robary",
+        "nickname": null,
+        "gender": "male",
+        "personality": "Gifted but aimless; teased affectionately by the protagonist as an impudent rascal with a pointed tail",
+        "role": "Former Aquoria holy knight; central figure in Innocentia's golden age; teacher",
+        "sources": [
+          "work/glossary/cross-hermit-dialogue.en.json#character.116",
+          "https://w.atwiki.jp/crosshermit/pages/13.html"
+        ]
+      },
+      {
+        "id": "character.sylvis",
+        "ja": "シルヴィス",
+        "en": "Sylvis",
+        "short_en": "Sylvis",
+        "nickname": null,
+        "gender": null,
+        "personality": null,
+        "role": "Sage/teacher mentioned alongside Orphe (wiki notes predecessor of the Shield of Purity / sage departing around the same time)",
+        "sources": [
+          "work/glossary/cross-hermit-dialogue.en.json#character.sylvis",
+          "https://w.atwiki.jp/crosshermit/pages/13.html"
+        ]
+      }
+    ],
+    "terms": [
+      {
+        "ja": "エルメナス",
+        "en": "Elmenas",
+        "source": "glossary:place.1"
+      },
+      {
+        "ja": "ロイヤル・センテ",
+        "en": "Royal Sente",
+        "source": "glossary:place.4"
+      },
+      {
+        "ja": "イノセンティア",
+        "en": "Innocentia",
+        "source": "glossary:organization.9"
+      },
+      {
+        "ja": "純潔の盾",
+        "en": "Shield of Purity",
+        "source": "glossary:organization.10"
+      },
+      {
+        "ja": "四大",
+        "en": "the Four Great Schools",
+        "source": "glossary:term.14"
+      },
+      {
+        "ja": "賢者",
+        "en": "sage",
+        "source": "glossary:term.15"
+      },
+      {
+        "ja": "這い出し者ども",
+        "en": "the Crawlers",
+        "source": "glossary:term.16"
+      },
+      {
+        "ja": "導き手",
+        "en": "guide",
+        "source": "glossary:term.17"
+      },
+      {
+        "ja": "中央校舎",
+        "en": "central school",
+        "source": "glossary:term.central_campus"
+      },
+      {
+        "ja": "北壁",
+        "en": "North Wall",
+        "source": "glossary:place.north_wall"
+      },
+      {
+        "ja": "北壁の雪花",
+        "en": "Snow Blossom of the North Wall",
+        "source": "glossary:epithet.north_wall_snow_blossom"
+      },
+      {
+        "ja": "虚空の翼",
+        "en": "Wings of the Heavens",
+        "source": "glossary:term.wings_heavens"
+      },
+      {
+        "ja": "魔術師",
+        "en": "mage",
+        "source": "glossary:mechanic.mage"
+      },
+      {
+        "ja": "先生 / 老先生 / 老師",
+        "en": "Master / Elder Master",
+        "source": "project voice decision consistent with fantasy sage-academy setting"
+      }
+    ],
+    "uncertainties": [
+      "Orphes Romanova's gender is null in the glossary and unconfirmed on the fan wiki despite using 僕 in Chapter 1; kept strictly gender-neutral in third-person references (lines 61, 63, 70).",
+      "The protagonist's gender is unconfirmed in the glossary and wiki; kept strictly gender-neutral throughout.",
+      "Sylvis's gender and exact role are unconfirmed in the glossary; kept gender-neutral (line 114).",
+      "Speaker attribution is absent from the input JSON and inferred from pronouns, honorifics, and adjacent context; lines 236-252 (the ritual vow) could be solo, antiphonal, or choral.",
+      "先生 / 老先生 / 老師 is rendered as Master / Elder Master rather than Teacher or Professor to fit the high-fantasy sage academy register and pair cleanly with 老先生 and 老師.",
+      "わだつみ in line 242 (仄暗いわだつみの深淵より。) could resonate with proper name Watatsumi (from Watatsumi Forest / Master of Watatsumi), but paired with line 241 (澄み渡る高空の彼方より。) it functions as the classical poetic sky/sea parallel ('the sea')."
+    ],
+    "constraints": [
+      "No byte budget: relocate text freely rather than truncating or compressing while drafting.",
+      "Measured source widths: Chapter 1 letter rows have max 29 Japanese characters (median 17); Chapter 3 dialogue rows have max 21 Japanese characters (median 10). Draft full meaning first and keep rendered length natural (final non-blank lines range 3-77 chars, median 26).",
+      "Strict one-row-in, one-row-out across all 256 rows matching exact (line, file, slot) order.",
+      "Blank spacer rows (lines 24, 30, 33 containing U+3000) output empty string '' with zero leftover CJK/fullwidth characters or spaces (lines 1 and 34 strip Japanese U+3000 indent padding).",
+      "Preserve deliberate silence rows (... / ...! / ...!!), mid-sentence row cuts (e.g., lines 50-51, 61-62, 76-77, 160-161, 245-246), and unfinished/interrupted fragments while restoring omitted Japanese subjects and verbs wherever the scene establishes them."
+    ]
+  },
+  "draft_review": [
+    {
+      "first_line": 1,
+      "last_line": 80,
+      "rows_examined": 80,
+      "decisions": [
+        "Checked adjacent slice boundary (lines 81-85) to confirm lines 78-81 are affectionate teasing about Jeraite Robary (confirmed male in glossary) at Royal Sente.",
+        "Used elevated, lyrical epistolary register for Chapter 1 (lines 1-34) and transitioned to natural spoken dialogue with refined noblewoman diction for Palmyra vs. calm plain-spoken diction for the protagonist in Chapter 3 (lines 35-80).",
+        "Preserved blank spacer rows 24, 30, and 33 as '' and removed fullwidth U+3000 leading spaces on lines 1 and 34.",
+        "Kept third-person references to Orphes strictly gender-neutral (lines 61, 63, 70) since Orphes's gender is null in glossary and wiki.",
+        "Restored Japanese pro-drop subjects and verbs where established by context (e.g., lines 13, 15, 16, 25, 26, 38, 45, 56, 59, 66) while preserving deliberate fragments (lines 9-10, 17-18, 27, 31-32, 39, 49) and mid-sentence splits (lines 50-51, 61-62, 68-69, 73-75, 76-77)."
+      ],
+      "uncertainties": [
+        "Line 10: 北壁の雪花より uses Sharon's glossary epithet 'Snow Blossom of the North Wall' with より ('from'), functioning simultaneously as poetic origin and epithet.",
+        "Line 19: 何をしていただろうか mixes 今 ('now') with past ていた, creating subtle epistolary temporal distance.",
+        "Line 70: Rendered あの方 as singular gender-neutral 'they' referring to Orphe per Pipeline gender-neutrality rules.",
+        "Line 79: 先のとんがった尻尾をつけた不届き者 translated literally ('impudent rascal with the pointed tail') without inventing lore about whether the tail is literal or figurative."
+      ]
+    },
+    {
+      "first_line": 81,
+      "last_line": 160,
+      "rows_examined": 80,
+      "decisions": [
+        "Checked both adjacent boundaries (lines 76-80 before; lines 161-165 after) to confirm continuity of the Robary banter at 81-84 and Denehia's baton speech across 159-163.",
+        "Shifted tone sharply at line 86 to match Palmyra's grief-stricken report of Elmenas's fall and gave Denehia (entering at line 144) a warm, dignified, archaic-tinged elder voice.",
+        "Used canonical glossary spellings: Royal Sente (81, 109, 113), Elmenas (86, 101, 112, 116, 123), Shield of Purity (94, 137), central school (108, 112), the Crawlers (111), Orphe and Sylvis (114), sages (123), the Four Great Schools (159), and Innocentia (160).",
+        "Preserved Palmyra's raw self-reproach and emotional fragments (lines 109, 111, 113-114, 131-134) and Denehia's affectionate address (line 156) while keeping Innocentia on row 160 matching the Japanese split across 160-161."
+      ],
+      "uncertainties": [
+        "Line 113: 墨色の暗渠 ('ink-black underground conduit/channel') is distinctive literary imagery; initial draft risked flattening it and was flagged for accuracy/editorial review.",
+        "Line 143: Speaker of ……！！ could be Palmyra or the protagonist reacting to Denehia's arrival; punctuation-only line remains speaker-neutral.",
+        "Line 156: 愛しい優駿めが uses an equine/thoroughbred metaphor for an exceptional pupil; flagged for naturalness vs. literal imagery balance."
+      ]
+    },
+    {
+      "first_line": 161,
+      "last_line": 240,
+      "rows_examined": 80,
+      "decisions": [
+        "Checked both adjacent boundaries (lines 159-160 before; lines 241-248 after) to maintain continuity of Denehia's speech (160-163) and the solemn ritual vow (236-252).",
+        "Confirmed speaker-listener direction on Denehia's request (lines 165-166: Denehia asking the protagonist to accept the title of guide) and Ilion's hesitant reply (line 218: shy student replying to the protagonist's encouragement).",
+        "Differentiated voices for Cecilis (earnest, awestruck, flustered in lines 183, 190-198, 202, 205, 207) and Ilion (quiet, stammering in lines 184, 211, 213-218), and mirrored lines 198 and 201 (そう思っていました / 私もそう思っていた).",
+        "Kept canonical glossary terms: Romanova (162), guide (166), Orphe (173), Shield of Purity (191, 225), Cecilis (193), Elmenas (200), Ilion / Ilion Vinat (208-209), Palmyra (221), and Wings of the Heavens (236)."
+      ],
+      "uncertainties": [
+        "Line 218: よろしく、お願いします……！ has several idiomatic options; rendered to reflect apprentice-to-guide relationship without stiff anime-ese.",
+        "Lines 236-239: Speaker attribution shifts into the solemn vow formula without explicit speaker IDs; whether solo (Palmyra/protagonist) or collective ('we') is not fully settled by the text alone.",
+        "Lines 237-238: 幼子 and 精霊 are unmarked for number in Japanese; rendered plural ('young ones', 'spirits') in harmony with line 17 (幼子たち)."
+      ]
+    },
+    {
+      "first_line": 241,
+      "last_line": 256,
+      "rows_examined": 16,
+      "decisions": [
+        "Checked preceding slice (lines 231-240) to preserve the ceremonial cadence of the Shield of Purity vow through line 252 and the transition back to Palmyra's personal gratitude in lines 253-256.",
+        "Matched the row cut across lines 245-246 ('an endless,' / 'arduous road.') and preserved the deliberate parallel oath clauses across lines 241-252."
+      ],
+      "uncertainties": [
+        "Line 242: 仄暗いわだつみの深淵より。 rendered as 'From the dim abyss of the sea.' to preserve the cosmic sky/sea parallel with line 241, though わだつみ also echoes proper noun Watatsumi elsewhere in the game.",
+        "Lines 244-252: Continued uncertainty over whether the vow is spoken collectively ('we') or by a single speaker; flagged for accuracy and editorial review."
+      ]
+    }
+  ],
+  "review": {
+    "accuracy": {
+      "rows_examined": 256,
+      "edits": [
+        {
+          "line": 6,
+          "before": "And Cecilis—the one I told all about you on that stormy night—well,",
+          "after": "And Cecilis—the one I told about you on that stormy night—yes,",
+          "reason": "Removed unstated 'all' and rendered そう as 'yes' rather than 'well'."
+        },
+        {
+          "line": 7,
+          "before": "her eyes really lit up at the tales of our travels.",
+          "after": "how her eyes lit up at the tales of our travels.",
+          "reason": "Removed added 'really' and captured the wistful recollection of っけ."
+        },
+        {
+          "line": 8,
+          "before": "And this year too, new life is arriving.",
+          "after": "And this year too, a new breath of life is coming forth.",
+          "reason": "Preserved the literal imagery of 新しい息吹 (breath of life) rather than flattening to 'new life'."
+        },
+        {
+          "line": 12,
+          "before": "they will press onward, I'm sure.",
+          "after": "they will walk onward, I suppose.",
+          "reason": "Preserved 歩む (walk) and the gentle conjecture of のだろう instead of the stronger 'I'm sure'."
+        },
+        {
+          "line": 18,
+          "before": "these precious buds I have yet to see—",
+          "after": "these jewel-like buds, as yet unseen—",
+          "reason": "Preserved 珠玉 (jewel-like) imagery and kept 未だ見ぬ impersonal without assigning a specific seer."
+        },
+        {
+          "line": 19,
+          "before": "What are you doing right now, I wonder?",
+          "after": "What might you be doing right now, I wonder?",
+          "reason": "Reflected the epistolary temporal distance of 何をしていただろうか."
+        },
+        {
+          "line": 20,
+          "before": "Have your warm hands touched this letter?",
+          "after": "Have you touched this letter with those warm hands, I wonder?",
+          "reason": "Captured the wondering nuance of 触れてくれたのだろうか and demonstrative その温かな手で."
+        },
+        {
+          "line": 27,
+          "before": "In the forest where holy stars shine and angels' bells ring—just one more time.",
+          "after": "In the forest of holy stars, where angels' bells ring—just one more time.",
+          "reason": "Removed the added verb 'shine' not present in 聖なる星と、天使の鐘の鳴る森で."
+        },
+        {
+          "line": 28,
+          "before": "Yes...",
+          "after": "Yes.",
+          "reason": "Removed added trailing ellipsis not present in source そう."
+        },
+        {
+          "line": 32,
+          "before": "If you will still allow me to call you that...",
+          "after": "If you will allow me to call you that...",
+          "reason": "Removed added 'still' not present in そう呼ぶことを許してくれるなら……."
+        },
+        {
+          "line": 35,
+          "before": "You've returned...",
+          "after": "Welcome back...",
+          "reason": "Restored the warm welcoming sense of よく、お戻りに…… instead of bare 'You've returned...'."
+        },
+        {
+          "line": 55,
+          "before": "you crossed right through it to get here, didn't you?",
+          "after": "you made it across, didn't you?",
+          "reason": "Removed added 'to get here' and rendered 越えていらしたのでしょう？ directly."
+        },
+        {
+          "line": 61,
+          "before": "To see an old friend write in a letter that they want to meet—",
+          "after": "To have someone write in a letter that they want to see an old friend—",
+          "reason": "Fixed direction/syntax of 旧来の友に会いたいと、手紙にそう綴られる (passive 'having it written') while keeping Orphe gender-neutral."
+        },
+        {
+          "line": 64,
+          "before": "It was a letter filled with familiar, nostalgic words.",
+          "after": "It was a letter full of dear, familiar words.",
+          "reason": "Replaced slightly redundant 'familiar, nostalgic' doublet with tighter rendering of 懐かしい."
+        },
+        {
+          "line": 68,
+          "before": "Orphe never once touched on",
+          "after": "Orphe never touched on",
+          "reason": "Removed added 'once' not present in 触れなかった."
+        },
+        {
+          "line": 74,
+          "before": "you've become wouldn't have hurt...",
+          "after": "you are wouldn't have hurt...",
+          "reason": "Removed added 'become' so その優雅なさま stays faithful to present state."
+        },
+        {
+          "line": 81,
+          "before": "Royal Sente really is too forgiving.",
+          "after": "Royal Sente really is forgiving.",
+          "reason": "Removed added 'too' from 寛容なことだ to keep the protagonist's wry understatement accurate."
+        },
+        {
+          "line": 88,
+          "before": "and the fledglings, stripped of their wings,",
+          "after": "and the fledglings, their wings torn away,",
+          "reason": "Restored the full physical force of 翼をもがれた (torn away) instead of softened 'stripped of their wings'."
+        },
+        {
+          "line": 97,
+          "before": "No... it can't be.",
+          "after": "What on earth—no, it can't be.",
+          "reason": "Restored omitted いったい alongside まさか."
+        },
+        {
+          "line": 101,
+          "before": "Because here in Elmenas, this is",
+          "after": "Because for Elmenas, this is",
+          "reason": "Fixed meaning of エルメナスに残された ('left to/for Elmenas', not merely 'in Elmenas') while keeping Elmenas on row 101."
+        },
+        {
+          "line": 103,
+          "before": "One of the last remaining",
+          "after": "What little remains of",
+          "reason": "Corrected わずかに残された and removed redundant 'remaining ... we have left'."
+        },
+        {
+          "line": 104,
+          "before": "sun-dappled homes we have left...",
+          "after": "our sun-dappled home...",
+          "reason": "Corrected plural 'homes' to singular 我が家 ('our home')."
+        },
+        {
+          "line": 113,
+          "before": "Royal Sente, into an ink-black abyss...",
+          "after": "Royal Sente—into an ink-black underground channel...",
+          "reason": "Preserved the distinctive imagery of 墨色の暗渠 (underground channel/conduit) instead of flattening to generic 'abyss'."
+        },
+        {
+          "line": 123,
+          "before": "The sacred land of Elmenas, where the highest sages gather.",
+          "after": "The sacred land of Elmenas is where the supreme sages gather.",
+          "reason": "Restored the copula verb of 至高なる賢者の集いしは、聖地エルメナス and rendered 至高なる as 'supreme'."
+        },
+        {
+          "line": 131,
+          "before": "...When I think of you, I wonder if back then,",
+          "after": "...When I think of you—back then,",
+          "reason": "Removed invented 'I wonder if' from あなたのことを想えば、あの時、."
+        },
+        {
+          "line": 132,
+          "before": "I could have done more...",
+          "after": "if only I had done more...",
+          "reason": "Aligned with revised line 131 to reflect the anguished regret of もっと……."
+        },
+        {
+          "line": 136,
+          "before": "But",
+          "after": "But,",
+          "reason": "Restored comma matching source けれど、."
+        },
+        {
+          "line": 162,
+          "before": "Knowing that Romanova, too, believed in you",
+          "after": "Thinking that Romanova, too, believed in you",
+          "reason": "Rendered 思うと faithfully as 'Thinking' rather than stronger 'Knowing'."
+        },
+        {
+          "line": 175,
+          "before": "I have heard your words, loud and clear.",
+          "after": "I have heard those words well.",
+          "reason": "Rendered その言葉 faithfully as 'those words' and replaced modern-sounding 'loud and clear' for しかと聞き遂げたぞ."
+        },
+        {
+          "line": 179,
+          "before": "Words of gratitude",
+          "after": "Words of appreciation",
+          "reason": "Rendered ねぎらいの言葉 more accurately as 'Words of appreciation' rather than generic 'gratitude'."
+        },
+        {
+          "line": 236,
+          "before": "We give thanks to the noble Wings of the Heavens.",
+          "after": "Thanks be to the noble Wings of the Heavens.",
+          "reason": "Used impersonal ritual phrasing so unresolved singular/plural speaker of 感謝します is not forced."
+        },
+        {
+          "line": 244,
+          "before": "By the faith we hold in our hearts.",
+          "after": "By the faith we hold.",
+          "reason": "Removed added 'in our hearts' not present in 信じる想いに懸けて。"
+        }
+      ],
+      "uncertainties": [
+        "Kept source omissions / deliberate silence rows flagged: 36, 44, 47, 52, 65, 85, 98, 100, 110, 115, 119, 122, 141, 143, 147, 150, 153, 158, 169, 170, 171, 182, 189, 210, 214, 219, 220, 227, 229, 233, 234, 235, 240, 243, 249.",
+        "Kept deliberate grammatical omissions / unfinished fragments flagged: lines 9-10 (verbless epistolary introductions), 17-18 (appositives continuing line 16), 27 (verbless wish continuing line 26), 31-32 (epistolary closing fragment), 39 ('You're...'), 49 ('Though...'), 99 ('The reason you're here is...'), 109 & 111 ('Royal Sente... surely not...' / 'To the Crawlers...?'), 113-114 (grief-stricken verb omission), 132 & 134 (anguished self-interruption), 185 ('You two...'), 190-192 (awestruck unfinished relative clauses), 213 & 215 (shy stammering), 228 ('Well spoken.'), 232 ('Under your lead.'), 236 (impersonal 'Thanks be to...'), 237-238, 241-242, 244-248, 251 (ritual invocation and vow clauses).",
+        "Line 10: Kept glossary epithet 'Snow Blossom of the North Wall' verbatim despite より ('from') syntax suggesting a poetic origin phrase as well as Sharon's epithet.",
+        "Lines 61, 63, 70: Kept Orphes gender-neutral (singular 'they' / 'that voice and figure') because glossary and wiki do not confirm Orphes's gender.",
+        "Line 113: Preserved literal subterranean conduit imagery of 墨色の暗渠; handed off to editorial pass for poetic flow without flattening to generic 'abyss'.",
+        "Line 156: Preserved literal steed/thoroughbred imagery of 愛しい優駿めが; handed off to editorial pass to ensure human-prodigy readability.",
+        "Lines 237-238: Rendered unmarked 幼子 and 精霊 as plural ('young ones', 'spirits'); singular remains possible.",
+        "Lines 239, 244, 250: Used collective 'we' / 'Let us' for the vow following Denehia's 心を束ねようぞ (line 231), while keeping line 236 impersonal ('Thanks be to...') because individual vs. choral speaker assignment is not explicit in the input.",
+        "Line 242: Rendered わだつみ as poetic 'the sea' parallel to line 241's sky, rather than proper noun 'Watatsumi'."
+      ],
+      "follow_up": [
+        "Editorial pass to refine poetic flow on line 113 (暗渠) without flattening imagery.",
+        "Editorial pass to refine human-metaphor clarity on line 156 (優駿) and smooth line 19-20 tail repetition."
+      ]
+    },
+    "editorial": {
+      "rows_examined": 256,
+      "edits": [
+        {
+          "line": 13,
+          "before": "...I truly think I am happy.",
+          "after": "...I truly feel happy.",
+          "reason": "Replaced stiff literal 'think I am happy' with natural epistolary 'feel happy'."
+        },
+        {
+          "line": 19,
+          "before": "What might you be doing right now, I wonder?",
+          "after": "What might you be doing right now?",
+          "reason": "Removed redundant tail ', I wonder?' so lines 19 and 20 do not end identically; 'might' already carries だろうか."
+        },
+        {
+          "line": 48,
+          "before": "...You haven't changed a bit since back then.",
+          "after": "...You haven't changed at all since then.",
+          "reason": "Raised casual 'a bit' to Palmyra's refined register and avoided repeating 'back then' right before line 51."
+        },
+        {
+          "line": 54,
+          "before": "You journeyed through a world swirling with chaos, and yes,",
+          "after": "You journeyed through a world swirling with chaos—yes,",
+          "reason": "Replaced awkward 'and yes,' with an em-dash pause matching Palmyra's breathless spoken cadence."
+        },
+        {
+          "line": 62,
+          "before": "you can't imagine how happy that makes me.",
+          "after": "there is no telling how glad that makes me.",
+          "reason": "Distinguished the protagonist's understated voice from Palmyra's identical 'you can't imagine how happy' phrasing in line 53."
+        },
+        {
+          "line": 76,
+          "before": "Hee, you sound just like",
+          "after": "Hehe, you sound just like",
+          "reason": "Replaced unnatural English laugh interjection 'Hee,' with natural soft laugh 'Hehe,' fitting Palmyra."
+        },
+        {
+          "line": 82,
+          "before": "Hehe, truly.",
+          "after": "Haha, truly.",
+          "reason": "Varied laugh interjection from line 76 so Palmyra's warm ふふ does not repeat 76 verbatim."
+        },
+        {
+          "line": 106,
+          "before": "Relying only on the memories left in my heart,",
+          "after": "Relying only on the memories lingering in my heart,",
+          "reason": "Replaced repeated 'left' (echoing lines 102 and 108) with 'lingering', fitting 心に残る."
+        },
+        {
+          "line": 113,
+          "before": "Royal Sente—into an ink-black underground channel...",
+          "after": "Royal Sente—into an ink-black sunken channel...",
+          "reason": "Replaced clinical 'underground channel' with poetic 'sunken channel' while preserving 暗渠 imagery."
+        },
+        {
+          "line": 134,
+          "before": "With all the strength I possessed, with my whole soul, did I...!",
+          "after": "With all the strength I possessed, with my whole soul, I...!",
+          "reason": "Matched the raw spoken self-interruption of わたくしは……！ instead of awkward 'did I...!'."
+        },
+        {
+          "line": 156,
+          "before": "My dear fine steed.",
+          "after": "Ah, my dear thoroughbred.",
+          "reason": "Improved clarity and warmth of 愛しい優駿めが so the human-prodigy metaphor reads naturally in English rather than sounding literally equine."
+        },
+        {
+          "line": 159,
+          "before": "The baton of the Four Great Schools weighs heavy on these old bones.",
+          "after": "The baton of the Four Great Schools weighs heavy on this old frame.",
+          "reason": "Distinguished 老体 ('this old frame') from 老骨 ('these old bones') in line 178 to avoid repetition."
+        },
+        {
+          "line": 160,
+          "before": "Yet even so, so long as Innocentia still held",
+          "after": "Yet even so, as long as Innocentia still held",
+          "reason": "Eliminated awkward 'so, so' collision."
+        },
+        {
+          "line": 196,
+          "before": "I—I've always,",
+          "after": "I—I've always...",
+          "reason": "Replaced awkward mid-verb comma ('always, wanted') with a breathless ellipsis matching Cecilis's flustered speech."
+        },
+        {
+          "line": 218,
+          "before": "Please, guide me...!",
+          "after": "Please guide me...!",
+          "reason": "Removed stiff comma after 'Please' so Ilion's line sounds natural and earnest."
+        },
+        {
+          "line": 247,
+          "before": "That we shall become the shield guarding our homeland.",
+          "after": "To become the shield that guards our homeland.",
+          "reason": "Used solemn infinitival vow syntax matching 〜ことを, removing hanging 'That we shall' and preserving speaker-number ambiguity."
+        },
+        {
+          "line": 248,
+          "before": "That we shall seek it, and see it through.",
+          "after": "To seek it, and to see it through.",
+          "reason": "Matched parallel infinitival vow syntax of line 247 and source 求め、貫くことを。"
+        }
+      ],
+      "uncertainties": [
+        "Line 76 & 82: Soft laughs くす and ふふ rendered as 'Hehe,' and 'Haha,' to fit natural spoken English without repeating the same laugh six lines apart; sent to accuracy recheck to verify tone against ふふ.",
+        "Line 113: 'sunken channel' balances the distinctive 暗渠 (subterranean conduit) imagery with Palmyra's elegiac voice; sent to accuracy recheck.",
+        "Line 156: 'Ah, my dear thoroughbred.' improves human-metaphor clarity for 優駿; sent to accuracy recheck to verify whether 'Ah,' oversteps the source.",
+        "Lines 247-248: Infinitival vow syntax ('To become...', 'To seek...') improves solemn cadence and removes forced pronoun choice; sent to accuracy recheck."
+      ],
+      "follow_up": [
+        "Accuracy recheck of all 17 substantive editorial edits (with surrounding context) before final proofreading."
+      ]
+    },
+    "recheck": {
+      "rows_examined": 45,
+      "edits": [
+        {
+          "line": 156,
+          "before": "Ah, my dear thoroughbred.",
+          "after": "My dear thoroughbred.",
+          "reason": "Removed added interjection 'Ah,' not present in 愛しい優駿めが。 while keeping the clearer English metaphor 'thoroughbred'."
+        }
+      ],
+      "uncertainties": [
+        "Line 82: Verified 'Haha, truly.' for ふふ、ほんとうに。; slightly warmer/broader than closed-mouth ふふ, accepted as idiomatic English variation alongside line 76's 'Hehe,'.",
+        "Line 113: Verified 'ink-black sunken channel' preserves 墨色の暗渠 without flattening imagery or inventing a verb.",
+        "Lines 247-248: Verified infinitival vow clauses match Japanese 〜ことを。 more faithfully than the Stage 1 'That we shall...' wording."
+      ],
+      "follow_up": [
+        "Proceed to final proofreading and dry-run glossary/placeholder/name check script across all 256 rows."
+      ]
+    },
+    "proofreading": {
+      "rows_examined": 256,
+      "edits": [
+        {
+          "line": 31,
+          "before": "To my dear friend",
+          "after": "To my dear friend,",
+          "reason": "Added trailing comma to link the epistolary salutation smoothly into line 32 without changing wording."
+        },
+        {
+          "line": 32,
+          "before": "If you will allow me to call you that...",
+          "after": "if you will allow me to call you that...",
+          "reason": "Lowercased initial 'if' to match continuation after the comma added on line 31."
+        },
+        {
+          "line": 76,
+          "before": "Hehe, you sound just like",
+          "after": "Hehe, that's just like Lord Robary's",
+          "reason": "Glossary dry-run check flagged ロバリー missing on row 76 due to cross-row shift to row 77; restored Lord Robary to row 76 matching source boundary and re-verified accuracy against source."
+        },
+        {
+          "line": 77,
+          "before": "Lord Robary.",
+          "after": "way of speaking.",
+          "reason": "Aligned with row 76 so 口ぶりですわね。 remains on row 77 matching source boundary; re-verified accuracy against source."
+        }
+      ],
+      "uncertainties": [
+        "Lines 29 vs. 18: Retained double em-dash '——' on line 29 (matching four-character Japanese ────) versus single em-dash '—' elsewhere (matching two-character ──).",
+        "No remaining glossary, CJK, whitespace, or formatting anomalies after re-running the dry-run glossary script following all proofreading edits."
+      ],
+      "follow_up": [
+        "Re-verified accuracy and proofreading of lines 31-32 and 76-77 after edits; final dry-run glossary check passed with 0 mismatches."
+      ]
+    }
+  },
+  "rows": [
+    {
+      "line": 1,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 0,
+      "target": "How many times have I written to you now, I wonder?"
+    },
+    {
+      "line": 2,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 1,
+      "target": "Palmyra, whom I still thought of as a child,"
+    },
+    {
+      "line": 3,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 2,
+      "target": "has grown into a fine mage who guides the younger students by the hand."
+    },
+    {
+      "line": 4,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 3,
+      "target": "Even Ilion, who used to open books only to close them again,"
+    },
+    {
+      "line": 5,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 4,
+      "target": "now spends all his time shut away in the library."
+    },
+    {
+      "line": 6,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 5,
+      "target": "And Cecilis—the one I told about you on that stormy night—yes,"
+    },
+    {
+      "line": 7,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 6,
+      "target": "how her eyes lit up at the tales of our travels."
+    },
+    {
+      "line": 8,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 7,
+      "target": "And this year too, a new breath of life is coming forth."
+    },
+    {
+      "line": 9,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 8,
+      "target": "From the Land of Dawn where fate is spun: Carrot Winfy."
+    },
+    {
+      "line": 10,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 9,
+      "target": "From the Snow Blossom of the North Wall, buried in darkness: Sharon Freispid."
+    },
+    {
+      "line": 11,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 10,
+      "target": "Overcoming every hardship, ready to stake their very selves on the academy,"
+    },
+    {
+      "line": 12,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 11,
+      "target": "they will walk onward, I suppose."
+    },
+    {
+      "line": 13,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 12,
+      "target": "...I truly feel happy."
+    },
+    {
+      "line": 14,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 13,
+      "target": "To be able to weave words like this, and to have someone to send them to—"
+    },
+    {
+      "line": 15,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 14,
+      "target": "how wonderful it is."
+    },
+    {
+      "line": 16,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 15,
+      "target": "And I want to protect them."
+    },
+    {
+      "line": 17,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 16,
+      "target": "These young ones, just about to spread their wings—"
+    },
+    {
+      "line": 18,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 17,
+      "target": "these jewel-like buds, as yet unseen—"
+    },
+    {
+      "line": 19,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 18,
+      "target": "What might you be doing right now?"
+    },
+    {
+      "line": 20,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 19,
+      "target": "Have you touched this letter with those warm hands, I wonder?"
+    },
+    {
+      "line": 21,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 20,
+      "target": "Right now, only your words strike my heart."
+    },
+    {
+      "line": 22,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 21,
+      "target": "We parted, drenched in the rain."
+    },
+    {
+      "line": 23,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 22,
+      "target": "At the end, you told me to call on you if I was ever in trouble."
+    },
+    {
+      "line": 24,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 23,
+      "target": ""
+    },
+    {
+      "line": 25,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 24,
+      "target": "I have never once forgotten the look in your eyes that day."
+    },
+    {
+      "line": 26,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 25,
+      "target": "Just one glimpse would be enough."
+    },
+    {
+      "line": 27,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 26,
+      "target": "In the forest of holy stars, where angels' bells ring—just one more time."
+    },
+    {
+      "line": 28,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 27,
+      "target": "Yes."
+    },
+    {
+      "line": 29,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 28,
+      "target": "——I want to see you."
+    },
+    {
+      "line": 30,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 29,
+      "target": ""
+    },
+    {
+      "line": 31,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 30,
+      "target": "To my dear friend,"
+    },
+    {
+      "line": 32,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 31,
+      "target": "if you will allow me to call you that..."
+    },
+    {
+      "line": 33,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 32,
+      "target": ""
+    },
+    {
+      "line": 34,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 33,
+      "target": "From your old friend, Orphes Romanova"
+    },
+    {
+      "line": 35,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 37,
+      "target": "Welcome back..."
+    },
+    {
+      "line": 36,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 38,
+      "target": "...!"
+    },
+    {
+      "line": 37,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 39,
+      "target": "Truly..."
+    },
+    {
+      "line": 38,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 40,
+      "target": "I'm so glad you're safe..."
+    },
+    {
+      "line": 39,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 41,
+      "target": "You're..."
+    },
+    {
+      "line": 40,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 42,
+      "target": "I wanted to see you..."
+    },
+    {
+      "line": 41,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 43,
+      "target": "Oh, I have waited for you with all my heart..."
+    },
+    {
+      "line": 42,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 44,
+      "target": "...Palmyra? Is that you?"
+    },
+    {
+      "line": 43,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 45,
+      "target": "Yes..."
+    },
+    {
+      "line": 44,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 46,
+      "target": "..."
+    },
+    {
+      "line": 45,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 47,
+      "target": "I hardly recognized you..."
+    },
+    {
+      "line": 46,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 48,
+      "target": "It has already been nine years, after all."
+    },
+    {
+      "line": 47,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 49,
+      "target": "..."
+    },
+    {
+      "line": 48,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 50,
+      "target": "...You haven't changed at all since then."
+    },
+    {
+      "line": 49,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 51,
+      "target": "Though..."
+    },
+    {
+      "line": 50,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 52,
+      "target": "No—you've grown even nobler"
+    },
+    {
+      "line": 51,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 53,
+      "target": "than you were back then."
+    },
+    {
+      "line": 52,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 54,
+      "target": "..."
+    },
+    {
+      "line": 53,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 55,
+      "target": "You can't imagine how happy this makes me..."
+    },
+    {
+      "line": 54,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 56,
+      "target": "You journeyed through a world swirling with chaos—yes,"
+    },
+    {
+      "line": 55,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 57,
+      "target": "you made it across, didn't you?"
+    },
+    {
+      "line": 56,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 58,
+      "target": "I came to fulfill a vow."
+    },
+    {
+      "line": 57,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 59,
+      "target": "Even after overcoming countless perils,"
+    },
+    {
+      "line": 58,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 60,
+      "target": "you don't let a hint of that hardship show..."
+    },
+    {
+      "line": 59,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 61,
+      "target": "You're just the same as back then."
+    },
+    {
+      "line": 60,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 62,
+      "target": "You still smile like that, as if it were nothing at all."
+    },
+    {
+      "line": 61,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 63,
+      "target": "To have someone write in a letter that they want to see an old friend—"
+    },
+    {
+      "line": 62,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 64,
+      "target": "there is no telling how glad that makes me."
+    },
+    {
+      "line": 63,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 65,
+      "target": "Just reading it brings that voice and figure vividly to mind."
+    },
+    {
+      "line": 64,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 66,
+      "target": "It was a letter full of dear, familiar words."
+    },
+    {
+      "line": 65,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 67,
+      "target": "..."
+    },
+    {
+      "line": 66,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 68,
+      "target": "...I often read about you."
+    },
+    {
+      "line": 67,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 69,
+      "target": "Even with one of Elmenas's finest talents right there,"
+    },
+    {
+      "line": 68,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 70,
+      "target": "Orphe never touched on"
+    },
+    {
+      "line": 69,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 71,
+      "target": "just how lofty that peak truly was."
+    },
+    {
+      "line": 70,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 72,
+      "target": "What did they say...?"
+    },
+    {
+      "line": 71,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 73,
+      "target": "That you support the children who gather at Innocentia"
+    },
+    {
+      "line": 72,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 74,
+      "target": "and lead them well."
+    },
+    {
+      "line": 73,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 75,
+      "target": "Still, a single word about how graceful"
+    },
+    {
+      "line": 74,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 76,
+      "target": "you are wouldn't have hurt..."
+    },
+    {
+      "line": 75,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 77,
+      "target": "or so I thought."
+    },
+    {
+      "line": 76,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 78,
+      "target": "Hehe, that's just like Lord Robary's"
+    },
+    {
+      "line": 77,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 79,
+      "target": "way of speaking."
+    },
+    {
+      "line": 78,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 80,
+      "target": "Now there's a name from the past."
+    },
+    {
+      "line": 79,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 81,
+      "target": "That impudent rascal with the pointed tail—"
+    },
+    {
+      "line": 80,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 82,
+      "target": "he's still doing well, I take it?"
+    },
+    {
+      "line": 81,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 83,
+      "target": "Royal Sente really is forgiving."
+    },
+    {
+      "line": 82,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 84,
+      "target": "Haha, truly."
+    },
+    {
+      "line": 83,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 85,
+      "target": "Right here, right now,"
+    },
+    {
+      "line": 84,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 86,
+      "target": "it feels just like we're back in those days."
+    },
+    {
+      "line": 85,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 87,
+      "target": "..."
+    },
+    {
+      "line": 86,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 88,
+      "target": "Elmenas now stands on the brink of death."
+    },
+    {
+      "line": 87,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 89,
+      "target": "The clear high skies are veiled in an unseen darkness,"
+    },
+    {
+      "line": 88,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 90,
+      "target": "and the fledglings, their wings torn away,"
+    },
+    {
+      "line": 89,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 91,
+      "target": "tremble in unspeakable dread."
+    },
+    {
+      "line": 90,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 92,
+      "target": "Palmyra...?"
+    },
+    {
+      "line": 91,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 93,
+      "target": "I am truly, deeply sorry."
+    },
+    {
+      "line": 92,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 94,
+      "target": "The great deed you achieved—"
+    },
+    {
+      "line": 93,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 95,
+      "target": "I dragged it through the mud."
+    },
+    {
+      "line": 94,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 96,
+      "target": "The Shield of Purity that everyone loved—"
+    },
+    {
+      "line": 95,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 97,
+      "target": "I could not protect it."
+    },
+    {
+      "line": 96,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 98,
+      "target": "What did you say...?"
+    },
+    {
+      "line": 97,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 99,
+      "target": "What on earth—no, it can't be."
+    },
+    {
+      "line": 98,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 100,
+      "target": "..."
+    },
+    {
+      "line": 99,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 101,
+      "target": "The reason you're here is..."
+    },
+    {
+      "line": 100,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 102,
+      "target": "..."
+    },
+    {
+      "line": 101,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 103,
+      "target": "Because for Elmenas, this is"
+    },
+    {
+      "line": 102,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 104,
+      "target": "one of the few strongholds left..."
+    },
+    {
+      "line": 103,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 105,
+      "target": "What little remains of"
+    },
+    {
+      "line": 104,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 106,
+      "target": "our sun-dappled home..."
+    },
+    {
+      "line": 105,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 107,
+      "target": "Impossible."
+    },
+    {
+      "line": 106,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 108,
+      "target": "Relying only on the memories lingering in my heart,"
+    },
+    {
+      "line": 107,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 109,
+      "target": "I made my way here."
+    },
+    {
+      "line": 108,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 110,
+      "target": "Leaving the crumbling central school behind."
+    },
+    {
+      "line": 109,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 111,
+      "target": "Royal Sente... surely not..."
+    },
+    {
+      "line": 110,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 112,
+      "target": "..."
+    },
+    {
+      "line": 111,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 113,
+      "target": "To the Crawlers...?"
+    },
+    {
+      "line": 112,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 114,
+      "target": "Our glorious academy—Elmenas's central school,"
+    },
+    {
+      "line": 113,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 115,
+      "target": "Royal Sente—into an ink-black sunken channel..."
+    },
+    {
+      "line": 114,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 116,
+      "target": "Both Master Orphe and Master Sylvis..."
+    },
+    {
+      "line": 115,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 117,
+      "target": "..."
+    },
+    {
+      "line": 116,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 118,
+      "target": "Together with the guardians of Elmenas,"
+    },
+    {
+      "line": 117,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 119,
+      "target": "some departed into the chaos, and others"
+    },
+    {
+      "line": 118,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 120,
+      "target": "into a world of turmoil."
+    },
+    {
+      "line": 119,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 121,
+      "target": "..."
+    },
+    {
+      "line": 120,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 122,
+      "target": "And they haven't returned..."
+    },
+    {
+      "line": 121,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 123,
+      "target": "Is that what you're telling me, Palmyra?"
+    },
+    {
+      "line": 122,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 124,
+      "target": "..."
+    },
+    {
+      "line": 123,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 125,
+      "target": "The sacred land of Elmenas is where the supreme sages gather."
+    },
+    {
+      "line": 124,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 126,
+      "target": "You're saying that academy has been buried in chaos?"
+    },
+    {
+      "line": 125,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 127,
+      "target": "That is..."
+    },
+    {
+      "line": 126,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 128,
+      "target": "the unvarnished truth."
+    },
+    {
+      "line": 127,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 129,
+      "target": "No matter how desperately I wish not to believe it."
+    },
+    {
+      "line": 128,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 130,
+      "target": "I'm truly..."
+    },
+    {
+      "line": 129,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 131,
+      "target": "I'm truly sorry..."
+    },
+    {
+      "line": 130,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 132,
+      "target": "Palmyra..."
+    },
+    {
+      "line": 131,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 133,
+      "target": "...When I think of you—back then,"
+    },
+    {
+      "line": 132,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 134,
+      "target": "if only I had done more..."
+    },
+    {
+      "line": 133,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 135,
+      "target": "Did I truly give it my all...?"
+    },
+    {
+      "line": 134,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 136,
+      "target": "With all the strength I possessed, with my whole soul, I...!"
+    },
+    {
+      "line": 135,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 137,
+      "target": "...It's all right, Palmyra."
+    },
+    {
+      "line": 136,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 138,
+      "target": "But,"
+    },
+    {
+      "line": 137,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 139,
+      "target": "the names carved upon the Shield of Purity have been scattered..."
+    },
+    {
+      "line": 138,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 140,
+      "target": "What's done is done."
+    },
+    {
+      "line": 139,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 141,
+      "target": "We can just start over."
+    },
+    {
+      "line": 140,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 142,
+      "target": "That's all there is to it."
+    },
+    {
+      "line": 141,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 143,
+      "target": "..."
+    },
+    {
+      "line": 142,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 144,
+      "target": "Thank you."
+    },
+    {
+      "line": 143,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 145,
+      "target": "...!!"
+    },
+    {
+      "line": 144,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 146,
+      "target": "Our precious, most precious beacon has been lit."
+    },
+    {
+      "line": 145,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 147,
+      "target": "And here you stand now,"
+    },
+    {
+      "line": 146,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 148,
+      "target": "right before our eyes."
+    },
+    {
+      "line": 147,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 149,
+      "target": "..."
+    },
+    {
+      "line": 148,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 150,
+      "target": "Father..."
+    },
+    {
+      "line": 149,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 151,
+      "target": "You have grown splendidly."
+    },
+    {
+      "line": 150,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 152,
+      "target": "..."
+    },
+    {
+      "line": 151,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 153,
+      "target": "M-Master..."
+    },
+    {
+      "line": 152,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 154,
+      "target": "Truly, what a blessing this is."
+    },
+    {
+      "line": 153,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 155,
+      "target": "..."
+    },
+    {
+      "line": 154,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 156,
+      "target": "I'm home..."
+    },
+    {
+      "line": 155,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 157,
+      "target": "I have returned."
+    },
+    {
+      "line": 156,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 158,
+      "target": "My dear thoroughbred."
+    },
+    {
+      "line": 157,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 159,
+      "target": "How glad I am that we meet again."
+    },
+    {
+      "line": 158,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 160,
+      "target": "..."
+    },
+    {
+      "line": 159,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 161,
+      "target": "The baton of the Four Great Schools weighs heavy on this old frame."
+    },
+    {
+      "line": 160,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 162,
+      "target": "Yet even so, as long as Innocentia still held"
+    },
+    {
+      "line": 161,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 163,
+      "target": "a flame of hope, I could not lay it down."
+    },
+    {
+      "line": 162,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 164,
+      "target": "Thinking that Romanova, too, believed in you"
+    },
+    {
+      "line": 163,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 165,
+      "target": "and entrusted it to me, I could not lay it down."
+    },
+    {
+      "line": 164,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 166,
+      "target": "Master..."
+    },
+    {
+      "line": 165,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 167,
+      "target": "Will you accept it..."
+    },
+    {
+      "line": 166,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 168,
+      "target": "the very name of guide?"
+    },
+    {
+      "line": 167,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 169,
+      "target": "No..."
+    },
+    {
+      "line": 168,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 170,
+      "target": "I cannot possibly accept it."
+    },
+    {
+      "line": 169,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 171,
+      "target": "...!"
+    },
+    {
+      "line": 170,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 172,
+      "target": "..."
+    },
+    {
+      "line": 171,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 173,
+      "target": "..."
+    },
+    {
+      "line": 172,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 174,
+      "target": "I will only hold it in safekeeping."
+    },
+    {
+      "line": 173,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 175,
+      "target": "Until the day Orphe returns."
+    },
+    {
+      "line": 174,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 176,
+      "target": "...Every day has felt like a thousand years."
+    },
+    {
+      "line": 175,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 177,
+      "target": "I have heard those words well."
+    },
+    {
+      "line": 176,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 178,
+      "target": "It is you, Master..."
+    },
+    {
+      "line": 177,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 179,
+      "target": "I have put far too heavy a burden on you."
+    },
+    {
+      "line": 178,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 180,
+      "target": "Now, now, that is far too much for these old bones."
+    },
+    {
+      "line": 179,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 181,
+      "target": "Words of appreciation"
+    },
+    {
+      "line": 180,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 182,
+      "target": "belong to these children instead."
+    },
+    {
+      "line": 181,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 183,
+      "target": "Come now, step forward, both of you."
+    },
+    {
+      "line": 182,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 184,
+      "target": "..."
+    },
+    {
+      "line": 183,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 185,
+      "target": "Yes, Elder Master..."
+    },
+    {
+      "line": 184,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 186,
+      "target": "Yes."
+    },
+    {
+      "line": 185,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 187,
+      "target": "You two..."
+    },
+    {
+      "line": 186,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 188,
+      "target": "You're safe."
+    },
+    {
+      "line": 187,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 189,
+      "target": "You really are safe."
+    },
+    {
+      "line": 188,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 190,
+      "target": "...Thank goodness."
+    },
+    {
+      "line": 189,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 191,
+      "target": "..."
+    },
+    {
+      "line": 190,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 192,
+      "target": "You're the one..."
+    },
+    {
+      "line": 191,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 193,
+      "target": "whose name stands first on the Shield of Purity..."
+    },
+    {
+      "line": 192,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 194,
+      "target": "who went on that long, truly long journey..."
+    },
+    {
+      "line": 193,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 195,
+      "target": "...You're Cecilis, aren't you?"
+    },
+    {
+      "line": 194,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 196,
+      "target": "Just as I imagined, you have wonderful eyes."
+    },
+    {
+      "line": 195,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 197,
+      "target": "Ah..."
+    },
+    {
+      "line": 196,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 198,
+      "target": "I—I've always..."
+    },
+    {
+      "line": 197,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 199,
+      "target": "wanted to meet you..."
+    },
+    {
+      "line": 198,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 200,
+      "target": "I've been hoping I could."
+    },
+    {
+      "line": 199,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 201,
+      "target": "Yes."
+    },
+    {
+      "line": 200,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 202,
+      "target": "Ever since I decided to return to Elmenas,"
+    },
+    {
+      "line": 201,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 203,
+      "target": "I've been hoping the same."
+    },
+    {
+      "line": 202,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 204,
+      "target": "Master..."
+    },
+    {
+      "line": 203,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 205,
+      "target": "You worked so hard to make it here safely."
+    },
+    {
+      "line": 204,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 206,
+      "target": "That alone is something to be proud of."
+    },
+    {
+      "line": 205,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 207,
+      "target": "Th-th-thank you so much...!"
+    },
+    {
+      "line": 206,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 208,
+      "target": "I'm glad I got to meet you."
+    },
+    {
+      "line": 207,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 209,
+      "target": "...Yes!"
+    },
+    {
+      "line": 208,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 210,
+      "target": "And you're Ilion."
+    },
+    {
+      "line": 209,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 211,
+      "target": "Ilion Vinat."
+    },
+    {
+      "line": 210,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 212,
+      "target": "..."
+    },
+    {
+      "line": 211,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 213,
+      "target": "It's nice to meet you...!"
+    },
+    {
+      "line": 212,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 214,
+      "target": "It's nice to meet you too."
+    },
+    {
+      "line": 213,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 215,
+      "target": "I, um, I..."
+    },
+    {
+      "line": 214,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 216,
+      "target": "..."
+    },
+    {
+      "line": 215,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 217,
+      "target": "I, I..."
+    },
+    {
+      "line": 216,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 218,
+      "target": "...Let's do our best, together."
+    },
+    {
+      "line": 217,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 219,
+      "target": "...Yes."
+    },
+    {
+      "line": 218,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 220,
+      "target": "Please guide me...!"
+    },
+    {
+      "line": 219,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 221,
+      "target": "..."
+    },
+    {
+      "line": 220,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 222,
+      "target": "..."
+    },
+    {
+      "line": 221,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 223,
+      "target": "It's going to be all right, Palmyra."
+    },
+    {
+      "line": 222,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 224,
+      "target": "We have these children."
+    },
+    {
+      "line": 223,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 225,
+      "target": "We have you here with us."
+    },
+    {
+      "line": 224,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 226,
+      "target": "And the Elder Master is here too."
+    },
+    {
+      "line": 225,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 227,
+      "target": "The Shield of Purity still stands."
+    },
+    {
+      "line": 226,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 228,
+      "target": "...Yes."
+    },
+    {
+      "line": 227,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 229,
+      "target": "..."
+    },
+    {
+      "line": 228,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 230,
+      "target": "Well spoken."
+    },
+    {
+      "line": 229,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 231,
+      "target": "..."
+    },
+    {
+      "line": 230,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 232,
+      "target": "Master..."
+    },
+    {
+      "line": 231,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 233,
+      "target": "Let us bind our hearts as one."
+    },
+    {
+      "line": 232,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 234,
+      "target": "Under your lead."
+    },
+    {
+      "line": 233,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 235,
+      "target": "..."
+    },
+    {
+      "line": 234,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 236,
+      "target": "..."
+    },
+    {
+      "line": 235,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 237,
+      "target": "..."
+    },
+    {
+      "line": 236,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 238,
+      "target": "Thanks be to the noble Wings of the Heavens."
+    },
+    {
+      "line": 237,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 239,
+      "target": "O young ones dwelling at the world's end."
+    },
+    {
+      "line": 238,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 240,
+      "target": "O spirits of clear eyes."
+    },
+    {
+      "line": 239,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 241,
+      "target": "Across eternity, we now fulfill this vow."
+    },
+    {
+      "line": 240,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 242,
+      "target": "..."
+    },
+    {
+      "line": 241,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 243,
+      "target": "From beyond the clear high skies."
+    },
+    {
+      "line": 242,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 244,
+      "target": "From the dim abyss of the sea."
+    },
+    {
+      "line": 243,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 245,
+      "target": "..."
+    },
+    {
+      "line": 244,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 246,
+      "target": "By the faith we hold."
+    },
+    {
+      "line": 245,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 247,
+      "target": "Even if it proves an endless,"
+    },
+    {
+      "line": 246,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 248,
+      "target": "arduous road."
+    },
+    {
+      "line": 247,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 249,
+      "target": "To become the shield that guards our homeland."
+    },
+    {
+      "line": 248,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 250,
+      "target": "To seek it, and to see it through."
+    },
+    {
+      "line": 249,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 251,
+      "target": "..."
+    },
+    {
+      "line": 250,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 252,
+      "target": "Let us believe."
+    },
+    {
+      "line": 251,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 253,
+      "target": "By the spirit dwelling in this academy at the world's end..."
+    },
+    {
+      "line": 252,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 254,
+      "target": "May this vow endure forever."
+    },
+    {
+      "line": 253,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 255,
+      "target": "From the bottom of my heart..."
+    },
+    {
+      "line": 254,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 256,
+      "target": "for your return,"
+    },
+    {
+      "line": 255,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 257,
+      "target": "for your saving hand..."
+    },
+    {
+      "line": 256,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 258,
+      "target": "I offer you my deepest gratitude."
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "model": "gemini-4-hydrogen-high",
+  "mode": "pipeline",
+  "source_language": "ja",
+  "target_language": "en",
+  "source_sha256": "b3d82619adb2a645b5b39eb4fb8eb9e88eed06b18350a0b613a0c548c3cfd2aa",
+  "glossary_sha256": "45f4e7f6fbe2cc362ef6f27d33d8287be84f4e4bdaf88b7feb1f46e290fb7bab",
+  "translation_sha256": "46d8731479ead54fcc0bb27ec8612ebc22594e07ba8080c41b0a023e4c313eb4",
+  "groundwork": {
+    "model": "gemini-4-hydrogen-high",
+    "sources": [
+      "work/pipelines/Pipeline.md",
+      "work/input/srw4-stage38-41.ja.json",
+      "work/glossary/srw4-stage38-41.en.json",
+      "Web search verification: General Juuma (獣魔将軍) confirmed from Mazinger Z vs. the Great General of Darkness (Mycenae Empire Seven Generals)",
+      "Web search verification: SRW4 8-personality protagonist/rival system (male/female x 4 personality archetypes) for protagonist_variant voice calibration"
+    ],
+    "characters": {
+      "speakers_verified": 48,
+      "notes": [
+        "Mapped all 48 unique speaker labels directly to glossary 'en' forms (e.g., リョウ -> Ryo per 'Commonly shortened to Ryo', 技術者 -> Engineer, 獣魔将軍 -> General Juuma).",
+        "Maintained distinct personality voices across all protagonist_variant rows ({PLAYER} and {RIVAL}: earnest/polite, casual/slangy, cutesy/bubbly, stern/cool, theatrical/romantic) without assuming unestablished third-person gender.",
+        "Preserved character-specific registers: Drake (archaic/lordly), Mashymre (theatrical/devoted), Rakan (gruff), Garrison (deferential butler), Jeryll (manic), Koji/Yazan (rough), Bright/Gato (formal military)."
+      ]
+    },
+    "terms": {
+      "enforced_glossary_spellings": [
+        "Wil Wiph (not Will Wisp)",
+        "Tesla Leicht Institute (not Tesla Reich / Tesla-Leicht)",
+        "Neo DC / the DC",
+        "the surface world (for 地上 in Byston Well context)",
+        "Billbine, Leprechaun, Gea Garing, Gran Garan, Hyaku Shiki, Grendizer, Gespenst, Getter Robo G / G, Dragon",
+        "Minovsky particles, Minovsky interference waves, interference-wave radar",
+        "anti-G belts, aura power, Aura Converter, grow/growing/grown to giant size, colony drop, point of no return, refit",
+        "Commodore Blex, Vice Admiral Kowen, Lieutenant Quattro, Captain Bright, Sir Mashymre, Lady Haman, Sir Rakan, Dr. {FATHER}"
+      ]
+    },
+    "uncertainties": [
+      "Stage 38-41 message table mixes space and Earth route branches (Stage 39 is in space with AEUG, Stage 40 returns to Colorado Springs/Tesla Leicht Institute, Stage 41 is in space at the point of no return); resolved scene continuity by checking adjacent lines.",
+      "Row 48 ('しかし、それでは！') and Row 59 ('ちいっ、こんな所で………') are conditional/cut-off combat lines; resolved by checking surrounding Stage 39 battle context (rows 47-62).",
+      "Row 139 ('{RIVAL}「こまりましたねぇ〜。{PLAYER}と戦う事になるなんて、思ってなかったですよぉ〜」'): ambiguous between direct address and monologue; rendered with '{PLAYER}' preserved directly so both readings work cleanly."
+    ],
+    "constraints": [
+      "One-row-in, one-row-out across all 200 rows; exact (line, table, slot) preservation.",
+      "Exact \\n-separated line count per row matching source text boxes, formatted as 'Speaker: text'.",
+      "Exact verbatim preservation and per-row counts of placeholders {PLAYER}, {RIVAL}, {FATHER}, {PLAYER_NAME}.",
+      "Restore Japanese pro-drop subjects/verbs where established by context while keeping deliberate fragments and trailing ellipses.",
+      "Strict benchmark isolation: no access to reference, other outputs, comparison, or archive directories."
+    ]
+  },
+  "draft_review": [
+    {
+      "slice": "1-80",
+      "first_line": 1,
+      "last_line": 80,
+      "rows_examined": 80,
+      "decisions": [
+        "Row 4: Preserved deliberate subordinate-clause fragment continuing Torres's line in row 3.",
+        "Row 20: Kept Drake's archaic/lordly register and ensured 'draw the enemy's attention' without adding ungrounded gunfire imagery.",
+        "Row 26: Translated 地上 as 'the surface world' per glossary Byston Well convention.",
+        "Row 41: Checked rows 38-45 to clarify Fa's intercepted transmission refers to Quattro's active engagement ahead.",
+        "Row 47: Rendered Quattro's 'すまない' to Duke as 'I appreciate it...' (gratitude/apology for putting him in danger) rather than a cold refusal.",
+        "Row 69: Rendered both ブライト大佐 and ブライト艦長 (row 74) as 'Captain Bright' per Gundam naval rank glossary convention.",
+        "Row 80: Checked slice 2 (rows 81-83) to confirm Gilliam's arrival and battle continuity."
+      ],
+      "uncertainties": [
+        "Row 59-62: Conditional defeat/retreat sequence in Stage 39; verified tone fits Quattro and Duke being overwhelmed prior to Londo Bell's arrival."
+      ]
+    },
+    {
+      "slice": "81-160",
+      "first_line": 81,
+      "last_line": 160,
+      "rows_examined": 80,
+      "decisions": [
+        "Row 84: Used exact glossary phrase 'stripped of your military status in the Federation Forces' for 軍籍を剥奪された.",
+        "Row 99: Translated Kappei's 'おっちゃん' as 'mister' and preserved his blunt 'you're a guy, aren't ya?' without softening.",
+        "Rows 105-110 & 114-124: Differentiated all protagonist_variant rows across polite, warm, sporty-casual (っス/オヤジ), cutesy (～ますぅ/お父様), and stern/cool voices without assuming unestablished gender.",
+        "Rows 121-124: Preserved the distinction between お義父様 ('father-in-law') in 121 and 未来の父上 ('future father-in-law') in 123.",
+        "Rows 134-142: Kept the 6 rival/protagonist variants distinct (gentle regret, theatrical Romeo & Juliet, deadpan chill, cutesy sing-song, rough slang, stern warrior, duty-bound).",
+        "Row 153 & 155: Preserved {FATHER} and {PLAYER_NAME} verbatim while keeping Dr. {FATHER}'s quoted birthday message natural."
+      ],
+      "uncertainties": [
+        "Row 139: Ambiguous whether {RIVAL} is speaking aloud to themselves or directly to {PLAYER}; kept '{PLAYER}' in third/direct-friendly phrasing."
+      ]
+    },
+    {
+      "slice": "161-200",
+      "first_line": 161,
+      "last_line": 200,
+      "rows_examined": 40,
+      "decisions": [
+        "Row 165: Matched General Juuma's bombastic villain tone without softening.",
+        "Rows 168-170: Distinguished polite ('Good idea. Well then, I'll be right back.'), casual-sporty ('Yeah, s'pose so. I'm headin' out for a bit.'), and cutesy ('Okaaay~ Well then, I'll be right baaack~').",
+        "Row 171: Rendered ドラゴン as 'Dragon' per glossary note that Ryo greets it like an old friend.",
+        "Row 175: Aligned all 6 \\n-separated text boxes with exact speakers (Sho, Cham, Sho, Engineer, Cham, Sho) and kept Cham's 地上 as 'the surface world'.",
+        "Rows 177-186: Used glossary terms 'aura power' and 'grow/growing/grown to giant size' consistently for Jeryll's Hyper transformation.",
+        "Rows 192-200: Used 'point of no return' for 阻止限界点 and formal soldierly voice for Anavel Gato."
+      ],
+      "uncertainties": [
+        "Row 175 line 2: 'the surface world' vs 'Upper Earth' — chose 'the surface world' to stay consistent with row 26 and the primary glossary term."
+      ]
+    }
+  ],
+  "draft_name_fixes": [
+    "Dry-run scan across all 200 rows verified 0 occurrences of unapproved variants ('Will Wisp', 'Tesla Reich', 'Tesla-Leicht', 'Ryoma', 'Upper Earth', 'Brigadier General', 'Neue DC', 'Jerril', 'Jerid', 'Mashmer', 'Londo-Bell').",
+    "Verified all 48 speaker labels match glossary 'en' entries (including Ryo for リョウ and General Juuma for 獣魔将軍)."
+  ],
+  "review": {
+    "accuracy": {
+      "rows_examined": 200,
+      "edits": [
+        {
+          "line": 1,
+          "reason": "Restored subject and verb in Fa's final sentence ('Beginning countdown.' -> 'I'm starting the countdown.') per pro-drop rule."
+        },
+        {
+          "line": 20,
+          "reason": "Changed 'draw the enemy's fire' to 'draw the enemy's attention' to avoid adding ungrounded gunfire detail to 敵をひきつけさせよ."
+        },
+        {
+          "line": 23,
+          "reason": "Changed 'in advance' to 'go ahead and contact' to reflect 連絡を取っておきましょう without adding unstated timing."
+        },
+        {
+          "line": 25,
+          "reason": "Changed 'They're running away!' to 'They ran away!' to match completed past tense 逃げてったぁ！."
+        },
+        {
+          "line": 31,
+          "reason": "Tightened 'You've got some nerve saying that!!' to 'What arrogant nonsense!!' to match 勝手な事をっ！！ directly."
+        },
+        {
+          "line": 47,
+          "reason": "Changed Quattro's 'My apologies...' to 'I appreciate it...' to match すまない when accepting Duke's help."
+        },
+        {
+          "line": 78,
+          "reason": "Changed 'Did I make it in time?!' to 'Looks like I made it in time!' matching source punctuation '！' rather than '！？'."
+        },
+        {
+          "line": 84,
+          "reason": "Changed 'while I was away' to 'since I last saw you' for しばらく見ないうちに."
+        },
+        {
+          "line": 97,
+          "reason": "Changed 'offering some friendly advice' to 'advising you as a friend' for 友として忠告しているだけさ."
+        },
+        {
+          "line": 101,
+          "reason": "Removed ungrounded profanity 'Damn straight' -> 'Obviously!' for Kappei's あったりまえでしょ."
+        },
+        {
+          "line": 124,
+          "reason": "Tightened blunt reply to 'Who is?!' matching 誰がだ！ echoing 未来の父上."
+        },
+        {
+          "line": 132,
+          "reason": "Changed 'overhauling' to 'readjusting' for 再調整."
+        },
+        {
+          "line": 155,
+          "reason": "Changed 'waiting over in Warehouse 3' to 'apparently he left it in Warehouse 3' for おいてあるそうです."
+        },
+        {
+          "line": 189,
+          "reason": "Restored subject and verb ('Switching to...' -> 'I'm switching to interference-wave radar.')."
+        },
+        {
+          "line": 191,
+          "reason": "Removed unstated 'the radar' comparison ('beat the radar' -> 'Guess the naked eye was faster.')."
+        }
+      ],
+      "uncertainties": [
+        "Row 4 (kept fragment): 'Provided we don't run into any enemy resistance, that is.' intentionally preserves Japanese fragment continuing row 3.",
+        "Row 11 (kept callout): 'Radar contact!' kept as standard terse bridge alert.",
+        "Row 48 (kept interruption): 'But if I leave you—!' preserves interrupted protest.",
+        "Row 65 (kept vocative): 'Everyone from Londo Bell!' kept as natural exclamation.",
+        "Row 71 (kept fragment): 'To stop Neo DC's colony drop... as a member of the AEUG.' preserves fragment answering row 70.",
+        "Row 139: '{RIVAL}' reference to '{PLAYER}' kept name-based to remain valid whether read as monologue or direct address."
+      ],
+      "follow_up": "All 15 accuracy edits applied cleanly; deliberate fragments and kept callouts flagged and verified against scene context."
+    },
+    "editorial": {
+      "rows_examined": 200,
+      "edits": [
+        {
+          "line": 35,
+          "reason": "Changed 'fly it' to 'use it' for 使えそうもない to echo Marvel's question in row 34."
+        },
+        {
+          "line": 45,
+          "reason": "Smoothed 'before long, too' to 'soon too' for natural spoken rhythm."
+        },
+        {
+          "line": 89,
+          "reason": "Changed stiff 'have you given no thought to' to natural 'don't you have any intention of'."
+        },
+        {
+          "line": 121,
+          "reason": "Changed 'oughta' to 'ought to pay my respects' to better match the cutesy-flirty register of お義父様に、ごあいさつ."
+        },
+        {
+          "line": 169,
+          "reason": "Adjusted casual-sporty voice to 'Yeah, s'pose so. I'm headin' out for a bit.' to preserve そうっスね distinct from rows 168 and 170."
+        },
+        {
+          "line": 175,
+          "reason": "Tightened Engineer's line 4 from 'It's ready to go!' to 'It's ready!' for rapid-fire dialogue pacing."
+        },
+        {
+          "line": 184,
+          "reason": "Changed 'let myself get swallowed' to 'get swallowed up' to preserve passive force without implying intent."
+        },
+        {
+          "line": 186,
+          "reason": "Removed added 'I promise' so Sho's reassurance stays tight and faithful to 制御してみせる."
+        }
+      ],
+      "uncertainties": [
+        "Row 143: Rendered Todd's battle cry 'うおおおおおおおおっ！！！' as 'UOOOOOOOOHHH!!!' to match SRW/anime convention."
+      ],
+      "follow_up": "8 substantive editorial edits sent to accuracy recheck."
+    },
+    "recheck": {
+      "rows_examined": 8,
+      "edits": [],
+      "uncertainties": [],
+      "follow_up": "All 8 substantive editorial edits (rows 35, 45, 89, 121, 169, 175, 184, 186) rechecked against Japanese source; meaning, direction, and register verified accurate."
+    },
+    "proofreading": {
+      "rows_examined": 200,
+      "edits": [
+        {
+          "line": 189,
+          "reason": "Adjusted 'Minovsky particle density' to 'The density of Minovsky particles' to match the exact glossary term 'Minovsky particles'."
+        }
+      ],
+      "uncertainties": [],
+      "follow_up": "Full punctuation, spelling, speaker-label, placeholder, line-count, CJK-residual, and dry-run glossary checks passed across all 200 rows with 0 warnings and 0 errors."
+    }
+  }
+}

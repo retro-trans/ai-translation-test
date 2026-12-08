@@ -1,0 +1,1687 @@
+{
+ "game": "Dai-4-ji Super Robot Taisen (Super Robot Wars 4, SNES, 1995)",
+ "source_language": "ja",
+ "source_rom": "Dai-4-ji Super Robot Taisen (Japan).sfc",
+ "coverage": "Stage 38 onward, 200 messages (stages 38-41)",
+ "notes": [
+  "One row = one in-game message (a string from the message table). A message can span several text boxes; each box is on its own line in \"source\", always written as Speaker「text」.",
+  "Keep the Speaker「...」 shape in the translation: translate the speaker name, then the line, one output line per source line.",
+  "Placeholders are filled in by the game and must be kept unchanged: {PLAYER} = protagonist's name (chosen by the player; male or female, with one of several personality types), {RIVAL} = the rival's name (a former friend now with the Titans; the rival's sex and personality depend on the protagonist), {FATHER} = protagonist's father (used as \"{FATHER}博士\" = Dr. {FATHER}), {PLAYER_NAME} = protagonist name variant.",
+  "Rows marked protagonist_variant are spoken by {PLAYER} or {RIVAL}. A run of such rows usually holds alternative versions of the same moment; the game shows only the one that matches the chosen protagonist. Each variant has its own voice (polite, casual, cutesy, stern...): keep them distinct.",
+  "The message table is not strictly in play order: a few battle lines and conditional lines sit between scenes.",
+  "… in runs (………) is the game's ellipsis; ＝ joins first and last names (ブライト＝ノア). 我々 and the like use 々.",
+  "A human English translation of the same lines exists for scoring. Translators must not read work/input/reference/."
+ ],
+ "sections": [
+  {
+   "stage": 38,
+   "title_ja": "ティターンズ台頭",
+   "title_en_fan": "Rise of the Titans",
+   "first_line": 1,
+   "last_line": 37,
+   "lines": 37
+  },
+  {
+   "stage": 39,
+   "title_ja": "エゥーゴとの接触",
+   "title_en_fan": "Contact with the AEUG",
+   "first_line": 38,
+   "last_line": 103,
+   "lines": 66
+  },
+  {
+   "stage": 40,
+   "title_ja": "ハイパージェリル",
+   "title_en_fan": "Hyper Jeryll",
+   "first_line": 104,
+   "last_line": 187,
+   "lines": 84
+  },
+  {
+   "stage": 41,
+   "title_ja": "強襲！阻止限界点",
+   "title_en_fan": "Assault! The Point of No Return",
+   "first_line": 188,
+   "last_line": 200,
+   "lines": 13
+  }
+ ],
+ "rows": [
+  {
+   "line": 1,
+   "stage": 38,
+   "table": 12,
+   "slot": 103,
+   "speaker": "ブライト",
+   "source": "ブライト「ファ、秒読みに入ってくれ」\nファ「了解。システムオールグリーン、総員、耐Ｇベルトを着用してください。秒読みに入ります」"
+  },
+  {
+   "line": 2,
+   "stage": 38,
+   "table": 12,
+   "slot": 104,
+   "speaker": "{RIVAL}",
+   "source": "{RIVAL}「{PLAYER}………君と戦わなきゃ、ならないなんて………」",
+   "protagonist_variant": true
+  },
+  {
+   "line": 3,
+   "stage": 38,
+   "table": 12,
+   "slot": 105,
+   "speaker": "トーレス",
+   "source": "トーレス「最終軌道修正完了。このままの進路で進めば十分間に合いますね」"
+  },
+  {
+   "line": 4,
+   "stage": 38,
+   "table": 12,
+   "slot": 106,
+   "speaker": "神宮寺",
+   "source": "神宮寺「敵の抵抗が無ければ、な」"
+  },
+  {
+   "line": 5,
+   "stage": 38,
+   "table": 12,
+   "slot": 107,
+   "speaker": "忍",
+   "source": "忍「やれやれだぜ。ノイエＤＣってのは、どれくらいの戦力があるんだ？」"
+  },
+  {
+   "line": 6,
+   "stage": 38,
+   "table": 12,
+   "slot": 108,
+   "speaker": "アムロ",
+   "source": "アムロ「情報によれば、戦艦が１１、巡洋艦４８、モビルスーツなどのロボット兵器が、１５００機前後といった所らしいな」"
+  },
+  {
+   "line": 7,
+   "stage": 38,
+   "table": 12,
+   "slot": 109,
+   "speaker": "コウ",
+   "source": "コウ「うわっ、すごい兵力じゃないですか！？」"
+  },
+  {
+   "line": 8,
+   "stage": 38,
+   "table": 12,
+   "slot": 110,
+   "speaker": "ニナ",
+   "source": "ニナ「どこに、そんなお金があったのかしら………」"
+  },
+  {
+   "line": 9,
+   "stage": 38,
+   "table": 12,
+   "slot": 111,
+   "speaker": "アムロ",
+   "source": "アムロ「補給要員なども含め、兵員は５万人弱だが、実質的な戦力値は、はっきりしない。一体で戦局を左右するようなロボットが、いるかもしれないからね」"
+  },
+  {
+   "line": 10,
+   "stage": 38,
+   "table": 12,
+   "slot": 112,
+   "speaker": "雅人",
+   "source": "雅人「そっかあ、やだなあ、そんな化け物みたいなのと、当たりたくないなあ」"
+  },
+  {
+   "line": 11,
+   "stage": 38,
+   "table": 12,
+   "slot": 113,
+   "speaker": "マリア",
+   "source": "マリア「レーダーに反応！えっ！？なにこれ………うそっ！すごくおっきいわよ、これ！？グラン・ガランとおんなじ………いえ、それ以上あるわ！」"
+  },
+  {
+   "line": 12,
+   "stage": 38,
+   "table": 12,
+   "slot": 114,
+   "speaker": "マーベル",
+   "source": "マーベル「まさか………ウィル・ウィプスかゲア・ガリング？」"
+  },
+  {
+   "line": 13,
+   "stage": 38,
+   "table": 12,
+   "slot": 115,
+   "speaker": "万丈",
+   "source": "万丈「コースは？」"
+  },
+  {
+   "line": 14,
+   "stage": 38,
+   "table": 12,
+   "slot": 116,
+   "speaker": "マリア",
+   "source": "マリア「進行コース上ね。このままだと、５分後に接触するわ」"
+  },
+  {
+   "line": 15,
+   "stage": 38,
+   "table": 12,
+   "slot": 117,
+   "speaker": "万丈",
+   "source": "万丈「総員戦闘配置！ミノフスキー粒子戦闘濃度散布！」"
+  },
+  {
+   "line": 16,
+   "stage": 38,
+   "table": 12,
+   "slot": 118,
+   "speaker": "マーベル",
+   "source": "マーベル「ウィル・ウィプス！！」"
+  },
+  {
+   "line": 17,
+   "stage": 38,
+   "table": 12,
+   "slot": 119,
+   "speaker": "ショウ",
+   "source": "ショウ「やはりドレイク軍だったか！」"
+  },
+  {
+   "line": 18,
+   "stage": 38,
+   "table": 12,
+   "slot": 120,
+   "speaker": "チャム",
+   "source": "チャム「ショウ！アレ見て、アレ！ビルバインよ！！」"
+  },
+  {
+   "line": 19,
+   "stage": 38,
+   "table": 12,
+   "slot": 121,
+   "speaker": "ショウ",
+   "source": "ショウ「何っ！？どういう事だ？なぜビルバインがドレイクの手に………」"
+  },
+  {
+   "line": 20,
+   "stage": 38,
+   "table": 12,
+   "slot": 122,
+   "speaker": "ドレイク",
+   "source": "ドレイク「ショウ＝ザマか………やはりロンド＝ベルとやらと、行動をともにしておったか。だが、今あやつらと事をかまえるのは得策ではないな」\nドレイク「聖戦士達の部隊に敵をひきつけさせよ！その間に撤退する！」"
+  },
+  {
+   "line": 21,
+   "stage": 38,
+   "table": 12,
+   "slot": 123,
+   "speaker": "フェイ",
+   "source": "フェイ「どうだい、アレン？ビルバインに乗ってみた感想は？」"
+  },
+  {
+   "line": 22,
+   "stage": 38,
+   "table": 12,
+   "slot": 124,
+   "speaker": "アレン",
+   "source": "アレン「ふん、まだ調整があまいな。ショウのくせが残っている。オーラコンバーターも、微調整が必要だな」"
+  },
+  {
+   "line": 23,
+   "stage": 38,
+   "table": 12,
+   "slot": 125,
+   "speaker": "ギャリソン",
+   "source": "ギャリソン「では、研究所に、連絡を取っておきましょう」"
+  },
+  {
+   "line": 24,
+   "stage": 38,
+   "table": 12,
+   "slot": 126,
+   "speaker": "ドレイク",
+   "source": "ドレイク「今はまだ時がきておらぬ。我々にはもう少し時間が必要なのだ」"
+  },
+  {
+   "line": 25,
+   "stage": 38,
+   "table": 12,
+   "slot": 127,
+   "speaker": "チャム",
+   "source": "チャム「やったぁ！逃げてったぁ！」"
+  },
+  {
+   "line": 26,
+   "stage": 38,
+   "table": 12,
+   "slot": 128,
+   "speaker": "ショウ",
+   "source": "ショウ「ドレイクめ、本当に地上を手にいれるつもりなのか………」"
+  },
+  {
+   "line": 27,
+   "stage": 38,
+   "table": 12,
+   "slot": 129,
+   "speaker": "ニナ",
+   "source": "ニナ「ミノフスキー干渉波に反応！すぐ近くです！」"
+  },
+  {
+   "line": 28,
+   "stage": 38,
+   "table": 12,
+   "slot": 130,
+   "speaker": "ヤザン",
+   "source": "ヤザン「近くでドンパチやってるってんで見にきたが………大当たりだったな！」"
+  },
+  {
+   "line": 29,
+   "stage": 38,
+   "table": 12,
+   "slot": 131,
+   "speaker": "カミーユ",
+   "source": "カミーユ「ティターンズ！」"
+  },
+  {
+   "line": 30,
+   "stage": 38,
+   "table": 12,
+   "slot": 132,
+   "speaker": "ジャマイカン",
+   "source": "ジャマイカン「反逆者ロンド＝ベルに告ぐ！無意味な抵抗はやめて投降しろ！」"
+  },
+  {
+   "line": 31,
+   "stage": 38,
+   "table": 12,
+   "slot": 133,
+   "speaker": "カミーユ",
+   "source": "カミーユ「勝手な事をっ！！」"
+  },
+  {
+   "line": 32,
+   "stage": 38,
+   "table": 12,
+   "slot": 134,
+   "speaker": "ジャマイカン",
+   "source": "ジャマイカン「………どうやら説得はムダのようだな。では実力行使に移る！！」"
+  },
+  {
+   "line": 33,
+   "stage": 38,
+   "table": 12,
+   "slot": 135,
+   "speaker": "ギャリソン",
+   "source": "ギャリソン「ゲッターチームのみなさんに、よい知らせがございますぞ」"
+  },
+  {
+   "line": 34,
+   "stage": 38,
+   "table": 12,
+   "slot": 136,
+   "speaker": "マーベル",
+   "source": "マーベル「どう、ショウ？ビルバインは使えそう？」"
+  },
+  {
+   "line": 35,
+   "stage": 38,
+   "table": 12,
+   "slot": 137,
+   "speaker": "ショウ",
+   "source": "ショウ「オーラコンバーターの調整とか、かなりいじくってあるな………これはすぐには使えそうもない」"
+  },
+  {
+   "line": 36,
+   "stage": 38,
+   "table": 12,
+   "slot": 138,
+   "speaker": "ギャリソン",
+   "source": "ギャリソン「でしたら、テスラ＝ライヒ研究所で、調整をお願いすればいかがですかな？」"
+  },
+  {
+   "line": 37,
+   "stage": 38,
+   "table": 12,
+   "slot": 139,
+   "speaker": "ショウ",
+   "source": "ショウ「そうだな………そうするしかなさそうだ」"
+  },
+  {
+   "line": 38,
+   "stage": 39,
+   "table": 12,
+   "slot": 140,
+   "speaker": "ブライト",
+   "source": "ブライト「トーレス、ノイエＤＣの動きはどうなっている？」"
+  },
+  {
+   "line": 39,
+   "stage": 39,
+   "table": 12,
+   "slot": 141,
+   "speaker": "トーレス",
+   "source": "トーレス「電波妨害のため、くわしい情報はわかりません。予定通りであれば、１０時間後に接触するはずですが………」"
+  },
+  {
+   "line": 40,
+   "stage": 39,
+   "table": 12,
+   "slot": 142,
+   "speaker": "ブライト",
+   "source": "ブライト「敵の動きがつかめないというのは、気になるな」"
+  },
+  {
+   "line": 41,
+   "stage": 39,
+   "table": 12,
+   "slot": 143,
+   "speaker": "ファ",
+   "source": "ファ「交戦記録らしき無線を傍受！進行方向のようです！」"
+  },
+  {
+   "line": 42,
+   "stage": 39,
+   "table": 12,
+   "slot": 144,
+   "speaker": "ブライト",
+   "source": "ブライト「何だ？」"
+  },
+  {
+   "line": 43,
+   "stage": 39,
+   "table": 12,
+   "slot": 145,
+   "speaker": "クワトロ",
+   "source": "クワトロ「何とか第１波は撃退できたが、いつ第２波が来るかわからんな」"
+  },
+  {
+   "line": 44,
+   "stage": 39,
+   "table": 12,
+   "slot": 146,
+   "speaker": "ギリアム",
+   "source": "ギリアム「うむ、このままでは全滅の可能性もある」"
+  },
+  {
+   "line": 45,
+   "stage": 39,
+   "table": 12,
+   "slot": 147,
+   "speaker": "クワトロ",
+   "source": "クワトロ「デューク君、君は我々エゥーゴとは無関係だ。これ以上、君を危険にさらすわけにはいかない。まもなくロンド＝ベルもきてくれる。さがっていたまえ」"
+  },
+  {
+   "line": 46,
+   "stage": 39,
+   "table": 12,
+   "slot": 148,
+   "speaker": "デューク",
+   "source": "デューク「水くさい事を言わないでください。仮にも一緒に戦った事のある、仲間じゃないですか。最後まで手伝いますよ」"
+  },
+  {
+   "line": 47,
+   "stage": 39,
+   "table": 12,
+   "slot": 149,
+   "speaker": "クワトロ",
+   "source": "クワトロ「すまない………。ギリアム、今のうちに本隊と連絡を取ってくれ。急げばまだ間に合うはずだ」"
+  },
+  {
+   "line": 48,
+   "stage": 39,
+   "table": 12,
+   "slot": 150,
+   "speaker": "ギリアム",
+   "source": "ギリアム「しかし、それでは！」"
+  },
+  {
+   "line": 49,
+   "stage": 39,
+   "table": 12,
+   "slot": 151,
+   "speaker": "クワトロ",
+   "source": "クワトロ「我々の機体の中では、君のゲシュペンストが、もっとも足が早く、通信能力も高い。君が行くのがもっとも生き残る可能性の高い選択なのだ」"
+  },
+  {
+   "line": 50,
+   "stage": 39,
+   "table": 12,
+   "slot": 152,
+   "speaker": "ギリアム",
+   "source": "ギリアム「………わかった。できるだけ無理をするなよ。すぐに、本隊を連れてもどって来る！」"
+  },
+  {
+   "line": 51,
+   "stage": 39,
+   "table": 12,
+   "slot": 153,
+   "speaker": "クワトロ",
+   "source": "クワトロ「さて、はたしてどれだけ時間があるか………」"
+  },
+  {
+   "line": 52,
+   "stage": 39,
+   "table": 12,
+   "slot": 154,
+   "speaker": "ひかる",
+   "source": "ひかる「来ました！１１時の方向！！」"
+  },
+  {
+   "line": 53,
+   "stage": 39,
+   "table": 12,
+   "slot": 155,
+   "speaker": "クワトロ",
+   "source": "クワトロ「ちっ、さすがに早いな！」"
+  },
+  {
+   "line": 54,
+   "stage": 39,
+   "table": 12,
+   "slot": 156,
+   "speaker": "マシュマー",
+   "source": "マシュマー「何！？こんな少数の部隊だったのか！これは、あなどれんぞ」"
+  },
+  {
+   "line": 55,
+   "stage": 39,
+   "table": 12,
+   "slot": 157,
+   "speaker": "ゴットン",
+   "source": "ゴットン「ありゃあ、百式ですよ、マシュマー様！」"
+  },
+  {
+   "line": 56,
+   "stage": 39,
+   "table": 12,
+   "slot": 158,
+   "speaker": "マシュマー",
+   "source": "マシュマー「うむ、さすがは赤い彗星………というわけか。だが、これ以上はやらせん。わがノイエＤＣの大義のためにも、ハマーン様のためにも！！」"
+  },
+  {
+   "line": 57,
+   "stage": 39,
+   "table": 12,
+   "slot": 159,
+   "speaker": "デューク",
+   "source": "デューク「ひかるさん、君は無理をせずに、我々のサポートにまわってくれ」"
+  },
+  {
+   "line": 58,
+   "stage": 39,
+   "table": 12,
+   "slot": 160,
+   "speaker": "ひかる",
+   "source": "ひかる「了解」"
+  },
+  {
+   "line": 59,
+   "stage": 39,
+   "table": 12,
+   "slot": 161,
+   "speaker": "クワトロ",
+   "source": "クワトロ「ちいっ、こんな所で………」"
+  },
+  {
+   "line": 60,
+   "stage": 39,
+   "table": 12,
+   "slot": 162,
+   "speaker": "デューク",
+   "source": "デューク「クワトロ大尉！？」"
+  },
+  {
+   "line": 61,
+   "stage": 39,
+   "table": 12,
+   "slot": 163,
+   "speaker": "デューク",
+   "source": "デューク「しまった！？」"
+  },
+  {
+   "line": 62,
+   "stage": 39,
+   "table": 12,
+   "slot": 164,
+   "speaker": "クワトロ",
+   "source": "クワトロ「むう！作戦失敗か………これではコロニー落としは阻止できん………」"
+  },
+  {
+   "line": 63,
+   "stage": 39,
+   "table": 12,
+   "slot": 165,
+   "speaker": "ブライト",
+   "source": "ブライト「あれは………百式！？クワトロ大尉なのか！？」"
+  },
+  {
+   "line": 64,
+   "stage": 39,
+   "table": 12,
+   "slot": 166,
+   "speaker": "コウ",
+   "source": "コウ「グレンダイザーもいる！」"
+  },
+  {
+   "line": 65,
+   "stage": 39,
+   "table": 12,
+   "slot": 167,
+   "speaker": "デューク",
+   "source": "デューク「ロンド＝ベルのみんな！」"
+  },
+  {
+   "line": 66,
+   "stage": 39,
+   "table": 12,
+   "slot": 168,
+   "speaker": "マシュマー",
+   "source": "マシュマー「何っ！？ロンド＝ベルめ、これほど早く宇宙に出ているとは………全員できるだけ時間を稼げ！作戦を成功させるためにも！」"
+  },
+  {
+   "line": 67,
+   "stage": 39,
+   "table": 12,
+   "slot": 169,
+   "speaker": "クワトロ",
+   "source": "クワトロ「ロンド＝ベル………すでに連邦軍を、離れたという事だが………」"
+  },
+  {
+   "line": 68,
+   "stage": 39,
+   "table": 12,
+   "slot": 170,
+   "speaker": "ブライト",
+   "source": "ブライト「クワトロ大尉、聞こえますか？ロンド＝ベル指揮官、ブライト＝ノアです」"
+  },
+  {
+   "line": 69,
+   "stage": 39,
+   "table": 12,
+   "slot": 171,
+   "speaker": "クワトロ",
+   "source": "クワトロ「私はすでに大尉ではないよ、ブライト大佐」"
+  },
+  {
+   "line": 70,
+   "stage": 39,
+   "table": 12,
+   "slot": 172,
+   "speaker": "ブライト",
+   "source": "ブライト「それは、私も同じ事です。あなたは、なぜここに？」"
+  },
+  {
+   "line": 71,
+   "stage": 39,
+   "table": 12,
+   "slot": 173,
+   "speaker": "クワトロ",
+   "source": "クワトロ「ノイエＤＣのコロニー落としを阻止するために………エゥーゴの一員として」"
+  },
+  {
+   "line": 72,
+   "stage": 39,
+   "table": 12,
+   "slot": 174,
+   "speaker": "アムロ",
+   "source": "アムロ「エゥーゴ！？」"
+  },
+  {
+   "line": 73,
+   "stage": 39,
+   "table": 12,
+   "slot": 175,
+   "speaker": "ブライト",
+   "source": "ブライト「では、目的は同じというわけですね。協力していただけますか？」"
+  },
+  {
+   "line": 74,
+   "stage": 39,
+   "table": 12,
+   "slot": 176,
+   "speaker": "クワトロ",
+   "source": "クワトロ「断る理由などないよ、ブライト艦長」"
+  },
+  {
+   "line": 75,
+   "stage": 39,
+   "table": 12,
+   "slot": 177,
+   "speaker": "ラカン",
+   "source": "ラカン「マシュマー、何をやっている！貴様一人でこの大部隊を相手にするつもりか！？危ないのであれば、素直に救援を頼め！」"
+  },
+  {
+   "line": 76,
+   "stage": 39,
+   "table": 12,
+   "slot": 178,
+   "speaker": "マシュマー",
+   "source": "マシュマー「ラカン殿か………かたじけない」"
+  },
+  {
+   "line": 77,
+   "stage": 39,
+   "table": 12,
+   "slot": 179,
+   "speaker": "ラカン",
+   "source": "ラカン「マシュマーめ、一人で先走りすぎなのだ………この作戦の重要さが、わかっているのか？」"
+  },
+  {
+   "line": 78,
+   "stage": 39,
+   "table": 12,
+   "slot": 180,
+   "speaker": "ギリアム",
+   "source": "ギリアム「間に合ったか！」"
+  },
+  {
+   "line": 79,
+   "stage": 39,
+   "table": 12,
+   "slot": 181,
+   "speaker": "クワトロ",
+   "source": "クワトロ「ギリアムか！」"
+  },
+  {
+   "line": 80,
+   "stage": 39,
+   "table": 12,
+   "slot": 182,
+   "speaker": "アムロ",
+   "source": "アムロ「ギリアム？甲児くんの言っていた、エゥーゴのメンバーか………不思議と、知っているような名前だな」"
+  },
+  {
+   "line": 81,
+   "stage": 39,
+   "table": 12,
+   "slot": 183,
+   "speaker": "ギリアム",
+   "source": "ギリアム「ロンド＝ベルの諸君、我々エゥーゴが、お手伝いさせてもらう！」"
+  },
+  {
+   "line": 82,
+   "stage": 39,
+   "table": 12,
+   "slot": 184,
+   "speaker": "ラカン",
+   "source": "ラカン「ちい、エゥーゴまで出て来るとは………」"
+  },
+  {
+   "line": 83,
+   "stage": 39,
+   "table": 12,
+   "slot": 185,
+   "speaker": "ブライト",
+   "source": "ブライト「いかん、時間がかかりすぎだ！急げ、コロニー落としの阻止が、間に合わなくなる！」"
+  },
+  {
+   "line": 84,
+   "stage": 39,
+   "table": 12,
+   "slot": 186,
+   "speaker": "クワトロ",
+   "source": "クワトロ「しばらく見ないうちに、ロンド＝ベルも変わったものだな。連邦軍の軍籍を、剥奪されたと聞いたが？」"
+  },
+  {
+   "line": 85,
+   "stage": 39,
+   "table": 12,
+   "slot": 187,
+   "speaker": "ブライト",
+   "source": "ブライト「今の連邦軍は、ジャミトフのかいらいとなってしまっています。今の我々には、こうするしか………」"
+  },
+  {
+   "line": 86,
+   "stage": 39,
+   "table": 12,
+   "slot": 188,
+   "speaker": "クワトロ",
+   "source": "クワトロ「では、我々エゥーゴが援助しよう。補給などはまかせていただきたい」"
+  },
+  {
+   "line": 87,
+   "stage": 39,
+   "table": 12,
+   "slot": 189,
+   "speaker": "ブライト",
+   "source": "ブライト「いいのですか？」"
+  },
+  {
+   "line": 88,
+   "stage": 39,
+   "table": 12,
+   "slot": 190,
+   "speaker": "クワトロ",
+   "source": "クワトロ「過去はどうあれ、少なくとも今は同志だ。それに、今大事なことは、ノイエＤＣのコロニー落としを阻止する事」\nクワトロ「そのためには、君達ロンド＝ベルの協力が必要なのだ」"
+  },
+  {
+   "line": 89,
+   "stage": 39,
+   "table": 12,
+   "slot": 191,
+   "speaker": "アムロ",
+   "source": "アムロ「………クワトロ大尉、あなたはロンド＝ベルにもどる気はないのか？」"
+  },
+  {
+   "line": 90,
+   "stage": 39,
+   "table": 12,
+   "slot": 192,
+   "speaker": "クワトロ",
+   "source": "クワトロ「………アムロ君か。私は一度はロンド＝ベルを離れた身だ。いまさらそんな事はできんよ」"
+  },
+  {
+   "line": 91,
+   "stage": 39,
+   "table": 12,
+   "slot": 193,
+   "speaker": "ギリアム",
+   "source": "ギリアム「我々エゥーゴに遠慮しての事なら、心配はいらないぞ。ロンド＝ベルが同志である以上、協力はおしまないつもりだからな」\nギリアム「これは、ブレックス准将のお考えでもあるのだ」"
+  },
+  {
+   "line": 92,
+   "stage": 39,
+   "table": 12,
+   "slot": 194,
+   "speaker": "ブライト",
+   "source": "ブライト「ブレックス准将！？では、エゥーゴはブレックス准将が参加しておられるのか？」"
+  },
+  {
+   "line": 93,
+   "stage": 39,
+   "table": 12,
+   "slot": 195,
+   "speaker": "ギリアム",
+   "source": "ギリアム「参加？いや、ブレックス准将こそ、エゥーゴの推進者であり、提唱者だ。コーウェン中将と共に、連邦軍内の改革を進めておられたのだが………」\nギリアム「ブレックス准将は、ジャミトフによって、失脚させられ、コロニー守備隊へまわされたのだ。そして今、コーウェン中将までもが………」"
+  },
+  {
+   "line": 94,
+   "stage": 39,
+   "table": 12,
+   "slot": 196,
+   "speaker": "ブライト",
+   "source": "ブライト「そうか、コーウェン中将は、それでブレックス准将を頼れと………」"
+  },
+  {
+   "line": 95,
+   "stage": 39,
+   "table": 12,
+   "slot": 197,
+   "speaker": "ギリアム",
+   "source": "ギリアム「我々エゥーゴは、連邦政府の浄化を目的としているが、今は、ＤＣとノイエＤＣ、それに謎の異星人の手から、地球を守らねばならない」\nギリアム「そのためにも、君達ロンド＝ベルに協力はおしまないつもりだ」"
+  },
+  {
+   "line": 96,
+   "stage": 39,
+   "table": 12,
+   "slot": 198,
+   "speaker": "クワトロ",
+   "source": "クワトロ「私にロンド＝ベルに入れと？」"
+  },
+  {
+   "line": 97,
+   "stage": 39,
+   "table": 12,
+   "slot": 199,
+   "speaker": "ギリアム",
+   "source": "ギリアム「強制するつもりはないし、私にそんな権利もないが、ね。ただ、友として忠告しているだけさ。ロンド＝ベルで、何があったかは知らない」\nギリアム「しかし、それは彼らの責任ではないだろう？それに、さっき君は、彼らの事を同志だといった。君にとってもロンド＝ベルは、本来の居場所ではないのか？」"
+  },
+  {
+   "line": 98,
+   "stage": 39,
+   "table": 12,
+   "slot": 200,
+   "speaker": "クワトロ",
+   "source": "クワトロ「………」"
+  },
+  {
+   "line": 99,
+   "stage": 39,
+   "table": 12,
+   "slot": 201,
+   "speaker": "勝平",
+   "source": "勝平「なんか知らないけどさ、男のくせにウジウジしてんじゃないよ、おっちゃん。オレ達がいいって言ってんじゃんか。素直になりなって」"
+  },
+  {
+   "line": 100,
+   "stage": 39,
+   "table": 12,
+   "slot": 202,
+   "speaker": "クワトロ",
+   "source": "クワトロ「フ………言いたい事をいうな」"
+  },
+  {
+   "line": 101,
+   "stage": 39,
+   "table": 12,
+   "slot": 203,
+   "speaker": "勝平",
+   "source": "勝平「あったりまえでしょ。それが若いっていう事なの」"
+  },
+  {
+   "line": 102,
+   "stage": 39,
+   "table": 12,
+   "slot": 204,
+   "speaker": "クワトロ",
+   "source": "クワトロ「いまさら………という気はするが、一緒に戦わせてもらえるか？」"
+  },
+  {
+   "line": 103,
+   "stage": 39,
+   "table": 12,
+   "slot": 205,
+   "speaker": "ブライト",
+   "source": "ブライト「喜んで。歓迎しますよ、クワトロ大尉」"
+  },
+  {
+   "line": 104,
+   "stage": 40,
+   "table": 12,
+   "slot": 206,
+   "speaker": "ビューティ",
+   "source": "ビューティ「もうすぐコロラドスプリングスよ」"
+  },
+  {
+   "line": 105,
+   "stage": 40,
+   "table": 12,
+   "slot": 207,
+   "speaker": "{PLAYER}",
+   "source": "{PLAYER}「父さん、元気にしてるかな………」",
+   "protagonist_variant": true
+  },
+  {
+   "line": 106,
+   "stage": 40,
+   "table": 12,
+   "slot": 208,
+   "speaker": "{PLAYER}",
+   "source": "{PLAYER}「お父さん、元気かしら」",
+   "protagonist_variant": true
+  },
+  {
+   "line": 107,
+   "stage": 40,
+   "table": 12,
+   "slot": 209,
+   "speaker": "{PLAYER}",
+   "source": "{PLAYER}「オヤジ、元気でやってるかな」",
+   "protagonist_variant": true
+  },
+  {
+   "line": 108,
+   "stage": 40,
+   "table": 12,
+   "slot": 210,
+   "speaker": "{PLAYER}",
+   "source": "{PLAYER}「お父様、お元気かしら」",
+   "protagonist_variant": true
+  },
+  {
+   "line": 109,
+   "stage": 40,
+   "table": 12,
+   "slot": 211,
+   "speaker": "{PLAYER}",
+   "source": "{PLAYER}「久しぶりだな………」",
+   "protagonist_variant": true
+  },
+  {
+   "line": 110,
+   "stage": 40,
+   "table": 12,
+   "slot": 212,
+   "speaker": "{PLAYER}",
+   "source": "{PLAYER}「ふ、久しぶりね」",
+   "protagonist_variant": true
+  },
+  {
+   "line": 111,
+   "stage": 40,
+   "table": 12,
+   "slot": 213,
+   "speaker": "ギャリソン",
+   "source": "ギャリソン「連絡はいれておきましたので、用意はできていると思います」"
+  },
+  {
+   "line": 112,
+   "stage": 40,
+   "table": 12,
+   "slot": 214,
+   "speaker": "万丈",
+   "source": "万丈「さて、着いた着いた。ちょっとあいさつして来る。{PLAYER}、君も父上に、あいさつくらいしておいたほうがいいんじゃないか？」"
+  },
+  {
+   "line": 113,
+   "stage": 40,
+   "table": 12,
+   "slot": 215,
+   "speaker": "リョウ",
+   "source": "リョウ「オレ達も行こう。ゲッターロボＧを受け取らないとな」"
+  },
+  {
+   "line": 114,
+   "stage": 40,
+   "table": 12,
+   "slot": 216,
+   "speaker": "{PLAYER}",
+   "source": "{PLAYER}「そうですね。ついでですからね、顔を出してきますよ」",
+   "protagonist_variant": true
+  },
+  {
+   "line": 115,
+   "stage": 40,
+   "table": 12,
+   "slot": 217,
+   "speaker": "{PLAYER}",
+   "source": "{PLAYER}「そうですね。お父さんにあいさつぐらいしてきます」",
+   "protagonist_variant": true
+  },
+  {
+   "line": 116,
+   "stage": 40,
+   "table": 12,
+   "slot": 218,
+   "speaker": "{PLAYER}",
+   "source": "{PLAYER}「そうスね。オヤジにあいさつぐらい、してきたほうがいいでしょうね」",
+   "protagonist_variant": true
+  },
+  {
+   "line": 117,
+   "stage": 40,
+   "table": 12,
+   "slot": 219,
+   "speaker": "{PLAYER}",
+   "source": "{PLAYER}「は〜い。お父様にごあいさつしてきますぅ」",
+   "protagonist_variant": true
+  },
+  {
+   "line": 118,
+   "stage": 40,
+   "table": 12,
+   "slot": 220,
+   "speaker": "{PLAYER}",
+   "source": "{PLAYER}「そうですね。父に顔ぐらいは、見せておきましょう」",
+   "protagonist_variant": true
+  },
+  {
+   "line": 119,
+   "stage": 40,
+   "table": 12,
+   "slot": 221,
+   "speaker": "{RIVAL}",
+   "source": "{RIVAL}「私もおじゃましていいですかぁ？」",
+   "protagonist_variant": true
+  },
+  {
+   "line": 120,
+   "stage": 40,
+   "table": 12,
+   "slot": 222,
+   "speaker": "{PLAYER}",
+   "source": "{PLAYER}「？なぜだ？」",
+   "protagonist_variant": true
+  },
+  {
+   "line": 121,
+   "stage": 40,
+   "table": 12,
+   "slot": 223,
+   "speaker": "{RIVAL}",
+   "source": "{RIVAL}「だってぇ………私もお義父様に、ごあいさつしておかないとぉ………」",
+   "protagonist_variant": true
+  },
+  {
+   "line": 122,
+   "stage": 40,
+   "table": 12,
+   "slot": 224,
+   "speaker": "{PLAYER}",
+   "source": "{PLAYER}「誰がお義父様だ！」",
+   "protagonist_variant": true
+  },
+  {
+   "line": 123,
+   "stage": 40,
+   "table": 12,
+   "slot": 225,
+   "speaker": "{RIVAL}",
+   "source": "{RIVAL}「オレも行くよ。未来の父上にあいさつしとかなきゃね」",
+   "protagonist_variant": true
+  },
+  {
+   "line": 124,
+   "stage": 40,
+   "table": 12,
+   "slot": 226,
+   "speaker": "{PLAYER}",
+   "source": "{PLAYER}「誰がだ！」",
+   "protagonist_variant": true
+  },
+  {
+   "line": 125,
+   "stage": 40,
+   "table": 12,
+   "slot": 227,
+   "speaker": "万丈",
+   "source": "万丈「さて、着いた着いた。ちょっとあいさつして来る」"
+  },
+  {
+   "line": 126,
+   "stage": 40,
+   "table": 12,
+   "slot": 228,
+   "speaker": "ジェリル",
+   "source": "ジェリル「アッハハハハハハハ！！」"
+  },
+  {
+   "line": 127,
+   "stage": 40,
+   "table": 12,
+   "slot": 229,
+   "speaker": "ショウ",
+   "source": "ショウ「あ、オレも行くよ。ビルバインの様子、見ておきたい」"
+  },
+  {
+   "line": 128,
+   "stage": 40,
+   "table": 12,
+   "slot": 230,
+   "speaker": "チャム",
+   "source": "チャム「あたしも！」"
+  },
+  {
+   "line": 129,
+   "stage": 40,
+   "table": 12,
+   "slot": 231,
+   "speaker": "万丈",
+   "source": "万丈「あそこで、オーラバトラーを宇宙でも使えるように改造してもらうつもりだ」"
+  },
+  {
+   "line": 130,
+   "stage": 40,
+   "table": 12,
+   "slot": 232,
+   "speaker": "ベンケイ",
+   "source": "ベンケイ「なんだ？よい知らせって？」"
+  },
+  {
+   "line": 131,
+   "stage": 40,
+   "table": 12,
+   "slot": 233,
+   "speaker": "ギャリソン",
+   "source": "ギャリソン「テスラ＝ライヒ研究所に、日本の早乙女研究所から、ゲッターロボＧがとどけられた、との事です」"
+  },
+  {
+   "line": 132,
+   "stage": 40,
+   "table": 12,
+   "slot": 234,
+   "speaker": "リョウ",
+   "source": "リョウ「そうか、Ｇの再調整が終了したのか！」"
+  },
+  {
+   "line": 133,
+   "stage": 40,
+   "table": 12,
+   "slot": 235,
+   "speaker": "ハヤト",
+   "source": "ハヤト「これで少しは、やりやすくなるな」"
+  },
+  {
+   "line": 134,
+   "stage": 40,
+   "table": 12,
+   "slot": 236,
+   "speaker": "{RIVAL}",
+   "source": "{RIVAL}「{PLAYER}………まさか、あなたと戦う事になるなんてね………」",
+   "protagonist_variant": true
+  },
+  {
+   "line": 135,
+   "stage": 40,
+   "table": 12,
+   "slot": 237,
+   "speaker": "{RIVAL}",
+   "source": "{RIVAL}「おお、愛しの{PLAYER}よ、君と戦わなきゃならないなんて………まるでロミオとジュリエット」",
+   "protagonist_variant": true
+  },
+  {
+   "line": 136,
+   "stage": 40,
+   "table": 12,
+   "slot": 238,
+   "speaker": "{PLAYER}",
+   "source": "{PLAYER}「………？なんだ？」",
+   "protagonist_variant": true
+  },
+  {
+   "line": 137,
+   "stage": 40,
+   "table": 12,
+   "slot": 239,
+   "speaker": "洸",
+   "source": "洸「どうした、{PLAYER}？震えてるのか？」"
+  },
+  {
+   "line": 138,
+   "stage": 40,
+   "table": 12,
+   "slot": 240,
+   "speaker": "{PLAYER}",
+   "source": "{PLAYER}「まさか。ちょっと寒気がしただけだ」",
+   "protagonist_variant": true
+  },
+  {
+   "line": 139,
+   "stage": 40,
+   "table": 12,
+   "slot": 241,
+   "speaker": "{RIVAL}",
+   "source": "{RIVAL}「こまりましたねぇ〜。{PLAYER}と戦う事になるなんて、思ってなかったですよぉ〜」",
+   "protagonist_variant": true
+  },
+  {
+   "line": 140,
+   "stage": 40,
+   "table": 12,
+   "slot": 242,
+   "speaker": "{RIVAL}",
+   "source": "{RIVAL}「まいったな、{PLAYER}がいるんだろ、あっちにゃ。やりにくいぜ、まったく」",
+   "protagonist_variant": true
+  },
+  {
+   "line": 141,
+   "stage": 40,
+   "table": 12,
+   "slot": 243,
+   "speaker": "{RIVAL}",
+   "source": "{RIVAL}「{PLAYER}………敵味方になってしまったがこうなった以上、手加減はせんぞ」",
+   "protagonist_variant": true
+  },
+  {
+   "line": 142,
+   "stage": 40,
+   "table": 12,
+   "slot": 244,
+   "speaker": "{RIVAL}",
+   "source": "{RIVAL}「{PLAYER}、ほんとは戦いたくはないが………これも任務だ、許せ」",
+   "protagonist_variant": true
+  },
+  {
+   "line": 143,
+   "stage": 40,
+   "table": 12,
+   "slot": 245,
+   "speaker": "トッド",
+   "source": "トッド「うおおおおおおおおっ！！！」"
+  },
+  {
+   "line": 144,
+   "stage": 40,
+   "table": 13,
+   "slot": 0,
+   "speaker": "万丈",
+   "source": "万丈「………ふうん、それじゃほとんど問題はないわけだ」"
+  },
+  {
+   "line": 145,
+   "stage": 40,
+   "table": 13,
+   "slot": 1,
+   "speaker": "技術者",
+   "source": "技術者「はい。オーラバトラーというのは、意外と汎用性に富んでいますから、小規模の改造ですむわけです」"
+  },
+  {
+   "line": 146,
+   "stage": 40,
+   "table": 13,
+   "slot": 2,
+   "speaker": "万丈",
+   "source": "万丈「ＯＫ、それじゃ早いとこすましてくれ。ところでこちらに{FATHER}博士がおられるはずだが、どちらにいけばいいのかな？」"
+  },
+  {
+   "line": 147,
+   "stage": 40,
+   "table": 13,
+   "slot": 3,
+   "speaker": "技術者",
+   "source": "技術者「{FATHER}博士でしたら、研究室にこもりっきりですよ。ああなったら、地震がおきても出てきません」"
+  },
+  {
+   "line": 148,
+   "stage": 40,
+   "table": 13,
+   "slot": 4,
+   "speaker": "{PLAYER}",
+   "source": "{PLAYER}「やっぱりそうですか。そんな事だろうと思いましたけどね」",
+   "protagonist_variant": true
+  },
+  {
+   "line": 149,
+   "stage": 40,
+   "table": 13,
+   "slot": 5,
+   "speaker": "{PLAYER}",
+   "source": "{PLAYER}「うふふ、変わらないわね、お父さんたら」",
+   "protagonist_variant": true
+  },
+  {
+   "line": 150,
+   "stage": 40,
+   "table": 13,
+   "slot": 6,
+   "speaker": "{PLAYER}",
+   "source": "{PLAYER}「そんな事だろうと思った」",
+   "protagonist_variant": true
+  },
+  {
+   "line": 151,
+   "stage": 40,
+   "table": 13,
+   "slot": 7,
+   "speaker": "{PLAYER}",
+   "source": "{PLAYER}「あらぁ、やっぱりそうなんですかぁ。変わりませんねぇ、お父様」",
+   "protagonist_variant": true
+  },
+  {
+   "line": 152,
+   "stage": 40,
+   "table": 13,
+   "slot": 8,
+   "speaker": "{PLAYER}",
+   "source": "{PLAYER}「やはりな。相変わらずだ」",
+   "protagonist_variant": true
+  },
+  {
+   "line": 153,
+   "stage": 40,
+   "table": 13,
+   "slot": 9,
+   "speaker": "技術者",
+   "source": "技術者「ああ、そう言えば、{FATHER}博士から、{PLAYER_NAME}さんに、プレゼントがあるそうですよ」"
+  },
+  {
+   "line": 154,
+   "stage": 40,
+   "table": 13,
+   "slot": 10,
+   "speaker": "{PLAYER}",
+   "source": "{PLAYER}「プレゼント？」",
+   "protagonist_variant": true
+  },
+  {
+   "line": 155,
+   "stage": 40,
+   "table": 13,
+   "slot": 11,
+   "speaker": "技術者",
+   "source": "技術者「今日はお前の誕生日だから、特別のプレゼントを用意した………とおっしゃってました。３番倉庫においてあるそうです」"
+  },
+  {
+   "line": 156,
+   "stage": 40,
+   "table": 13,
+   "slot": 12,
+   "speaker": "{PLAYER}",
+   "source": "{PLAYER}「え？倉庫に？」",
+   "protagonist_variant": true
+  },
+  {
+   "line": 157,
+   "stage": 40,
+   "table": 13,
+   "slot": 13,
+   "speaker": "技術者",
+   "source": "技術者「見てのお楽しみだそうですよ」"
+  },
+  {
+   "line": 158,
+   "stage": 40,
+   "table": 13,
+   "slot": 14,
+   "speaker": "万丈",
+   "source": "万丈「行ってみたらどうだ？」"
+  },
+  {
+   "line": 159,
+   "stage": 40,
+   "table": 13,
+   "slot": 15,
+   "speaker": "鉄也",
+   "source": "鉄也「どうだった？何とかなりそうなのか？」"
+  },
+  {
+   "line": 160,
+   "stage": 40,
+   "table": 13,
+   "slot": 16,
+   "speaker": "万丈",
+   "source": "万丈「ああ、そんなに時間はかからないらしい。これなら宇宙にでても、それほど戦力の低下の心配を、しなくてすみそうだ」"
+  },
+  {
+   "line": 161,
+   "stage": 40,
+   "table": 13,
+   "slot": 17,
+   "speaker": "ビューティ",
+   "source": "ビューティ「レーダーに反応よ！敵が来るわ！」"
+  },
+  {
+   "line": 162,
+   "stage": 40,
+   "table": 13,
+   "slot": 18,
+   "speaker": "ショウ",
+   "source": "ショウ「しまった、まだビルバインは使えない！」"
+  },
+  {
+   "line": 163,
+   "stage": 40,
+   "table": 13,
+   "slot": 19,
+   "speaker": "万丈",
+   "source": "万丈「まあいいさ。ゆっくり休んでてくれ」"
+  },
+  {
+   "line": 164,
+   "stage": 40,
+   "table": 13,
+   "slot": 20,
+   "speaker": "ショウ",
+   "source": "ショウ「そうも行かない。換装がすみしだい、オレも出撃する！」"
+  },
+  {
+   "line": 165,
+   "stage": 40,
+   "table": 13,
+   "slot": 21,
+   "speaker": "獣魔将軍",
+   "source": "獣魔将軍「ロンド＝ベルめ、今度はこの前のようにはいかんぞ！わが精鋭の力を思い知れ！！」"
+  },
+  {
+   "line": 166,
+   "stage": 40,
+   "table": 13,
+   "slot": 22,
+   "speaker": "甲児",
+   "source": "甲児「ありゃあ、この前の獣魔将軍とかいうヤツだぜ」"
+  },
+  {
+   "line": 167,
+   "stage": 40,
+   "table": 13,
+   "slot": 23,
+   "speaker": "豹馬",
+   "source": "豹馬「相変わらず、しょぼい軍勢連れてきたなあ。ま、かるくお相手してあげましょ」"
+  },
+  {
+   "line": 168,
+   "stage": 40,
+   "table": 13,
+   "slot": 24,
+   "speaker": "{PLAYER}",
+   "source": "{PLAYER}「そうですね。じゃ、ちょっと行ってきます」",
+   "protagonist_variant": true
+  },
+  {
+   "line": 169,
+   "stage": 40,
+   "table": 13,
+   "slot": 25,
+   "speaker": "{PLAYER}",
+   "source": "{PLAYER}「そうっスね。ちょっと行ってきます」",
+   "protagonist_variant": true
+  },
+  {
+   "line": 170,
+   "stage": 40,
+   "table": 13,
+   "slot": 26,
+   "speaker": "{PLAYER}",
+   "source": "{PLAYER}「は〜い。じゃ、行ってきますねぇ〜」",
+   "protagonist_variant": true
+  },
+  {
+   "line": 171,
+   "stage": 40,
+   "table": 13,
+   "slot": 27,
+   "speaker": "リョウ",
+   "source": "リョウ「やっともどって来たな、ドラゴンが」"
+  },
+  {
+   "line": 172,
+   "stage": 40,
+   "table": 13,
+   "slot": 28,
+   "speaker": "甲児",
+   "source": "甲児「なんだ！？今度はオーラバトラーかよ！？」"
+  },
+  {
+   "line": 173,
+   "stage": 40,
+   "table": 13,
+   "slot": 29,
+   "speaker": "マーベル",
+   "source": "マーベル「ドレイク軍！」"
+  },
+  {
+   "line": 174,
+   "stage": 40,
+   "table": 13,
+   "slot": 30,
+   "speaker": "ジェリル",
+   "source": "ジェリル「アハハハハ、見つけたよ、ロンド＝ベル！！あんたらの墓場に、似合いの場所だねぇ」"
+  },
+  {
+   "line": 175,
+   "stage": 40,
+   "table": 13,
+   "slot": 31,
+   "speaker": "ショウ",
+   "source": "ショウ「レプラカーン！ジェリル＝クチビか！？それにしてはこのオーラ力は………」\nチャム「ジェリルも、地上でパワーアップしてるの！？」\nショウ「ビルバインは、まだなのか！？」\n技術者「用意できました！」\nチャム「ショウ、急いで！！」\nショウ「わかってる！」"
+  },
+  {
+   "line": 176,
+   "stage": 40,
+   "table": 13,
+   "slot": 32,
+   "speaker": "技術者",
+   "source": "技術者「それと、今使っておられるゲッターロボは、こちらで預からせていただきます。よろしいでしょうか？」"
+  },
+  {
+   "line": 177,
+   "stage": 40,
+   "table": 13,
+   "slot": 33,
+   "speaker": "ショウ",
+   "source": "ショウ「何だ！？レプラカーンが………巨大にみえる！？ジェリルのオーラ力が、増大している証拠なのか！？」"
+  },
+  {
+   "line": 178,
+   "stage": 40,
+   "table": 13,
+   "slot": 35,
+   "speaker": "ジェリル",
+   "source": "ジェリル「なめるんじゃないよ！フフフ………ハァーッハッハ！敵が小さく見えるって事は………あたしが勝つという事だ！！」"
+  },
+  {
+   "line": 179,
+   "stage": 40,
+   "table": 13,
+   "slot": 36,
+   "speaker": "マーベル",
+   "source": "マーベル「本当に………巨大化しているの！？」"
+  },
+  {
+   "line": 180,
+   "stage": 40,
+   "table": 13,
+   "slot": 37,
+   "speaker": "兵士",
+   "source": "兵士「くっ、ここまでか！ひけっ！」"
+  },
+  {
+   "line": 181,
+   "stage": 40,
+   "table": 13,
+   "slot": 38,
+   "speaker": "ショウ",
+   "source": "ショウ「錯覚じゃない………本当に巨大化していた………オーラ力は、あんな化け物をも生み出すのか………」"
+  },
+  {
+   "line": 182,
+   "stage": 40,
+   "table": 13,
+   "slot": 39,
+   "speaker": "マーベル",
+   "source": "マーベル「極限までふくれあがった、憎悪のオーラ力を制御できなくなった時、ああいう形をとるのだとしたら………」"
+  },
+  {
+   "line": 183,
+   "stage": 40,
+   "table": 13,
+   "slot": 40,
+   "speaker": "チャム",
+   "source": "チャム「ねえ、ショウ………ショウもあんなになっちゃうの？」"
+  },
+  {
+   "line": 184,
+   "stage": 40,
+   "table": 13,
+   "slot": 41,
+   "speaker": "ショウ",
+   "source": "ショウ「………オレだって例外じゃないさ………憎しみのオーラに取りこまれれば………」"
+  },
+  {
+   "line": 185,
+   "stage": 40,
+   "table": 13,
+   "slot": 42,
+   "speaker": "チャム",
+   "source": "チャム「いやよ！ショウはあんなになんないで！！」"
+  },
+  {
+   "line": 186,
+   "stage": 40,
+   "table": 13,
+   "slot": 43,
+   "speaker": "ショウ",
+   "source": "ショウ「だいじょうぶさ、チャム………オレはオーラ力を制御してみせる」"
+  },
+  {
+   "line": 187,
+   "stage": 40,
+   "table": 13,
+   "slot": 44,
+   "speaker": "甲児",
+   "source": "甲児「………ますますとんでもねえな、オーラバトラーってのは」"
+  },
+  {
+   "line": 188,
+   "stage": 41,
+   "table": 13,
+   "slot": 45,
+   "speaker": "ブライト",
+   "source": "ブライト「そろそろ予定時間になるな。ファ、レーダーに反応は？」"
+  },
+  {
+   "line": 189,
+   "stage": 41,
+   "table": 13,
+   "slot": 46,
+   "speaker": "ファ",
+   "source": "ファ「ミノフスキー粒子の濃度が、かなり高くなってますね。干渉波レーダーに切り替えます」"
+  },
+  {
+   "line": 190,
+   "stage": 41,
+   "table": 13,
+   "slot": 47,
+   "speaker": "コウ",
+   "source": "コウ「見えた！あのコロニーじゃないのか！？」"
+  },
+  {
+   "line": 191,
+   "stage": 41,
+   "table": 13,
+   "slot": 48,
+   "speaker": "キース",
+   "source": "キース「肉眼の方が早かったみたいだ」"
+  },
+  {
+   "line": 192,
+   "stage": 41,
+   "table": 13,
+   "slot": 49,
+   "speaker": "ブライト",
+   "source": "ブライト「総員戦闘配置！阻止限界点、到達予測時間は？」"
+  },
+  {
+   "line": 193,
+   "stage": 41,
+   "table": 13,
+   "slot": 50,
+   "speaker": "猿丸",
+   "source": "猿丸「３時間後だったんですが………どうも予測より、コロニーの加速度がついているようです。もう一度計算しなおして見ます」"
+  },
+  {
+   "line": 194,
+   "stage": 41,
+   "table": 13,
+   "slot": 51,
+   "speaker": "ブライト",
+   "source": "ブライト「頼む。計算違いか………気になるな」"
+  },
+  {
+   "line": 195,
+   "stage": 41,
+   "table": 13,
+   "slot": 52,
+   "speaker": "勝平",
+   "source": "勝平「まだ時間はあるんだろ。あせる必要、なかったんじゃないの」"
+  },
+  {
+   "line": 196,
+   "stage": 41,
+   "table": 13,
+   "slot": 53,
+   "speaker": "恵子",
+   "source": "恵子「わからないわよ。あれだけ加速度がついていては、コロニーをとめるのは大変だと思うわ」"
+  },
+  {
+   "line": 197,
+   "stage": 41,
+   "table": 13,
+   "slot": 54,
+   "speaker": "ガトー",
+   "source": "ガトー「ロンド＝ベルか………とうとう敵味方となったわけだな………」"
+  },
+  {
+   "line": 198,
+   "stage": 41,
+   "table": 13,
+   "slot": 55,
+   "speaker": "ニナ",
+   "source": "ニナ「まさか………ガトー！？」"
+  },
+  {
+   "line": 199,
+   "stage": 41,
+   "table": 13,
+   "slot": 56,
+   "speaker": "コウ",
+   "source": "コウ「ガトーだって！？どうして！？」"
+  },
+  {
+   "line": 200,
+   "stage": 41,
+   "table": 13,
+   "slot": 57,
+   "speaker": "ガトー",
+   "source": "ガトー「聞こえているか、ロンド＝ベルの諸君。私はアナベル＝ガトー。かつては君達とともに、戦った事もある」"
+  }
+ ]
+}

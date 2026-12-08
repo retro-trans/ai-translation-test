@@ -1,0 +1,335 @@
+{
+  "draft_review": [
+    {
+      "first_line": 1,
+      "last_line": 80,
+      "rows_examined": 80,
+      "decisions": [
+        {
+          "line": 8,
+          "decision": "Narrator is Celica; restored first-person subject."
+        },
+        {
+          "line": 17,
+          "decision": "Rendered her leaning toward Celica explicitly from the surrounding action."
+        },
+        {
+          "line": 19,
+          "decision": "Kept the distinction from magic deprivation and retained the Graveyard of the Gods terminology."
+        },
+        {
+          "line": 29,
+          "decision": "Made Celica’s desire to touch her explicit from context."
+        },
+        {
+          "line": 45,
+          "decision": "Preserved the conflicting urge and reluctance without softening."
+        },
+        {
+          "line": 48,
+          "decision": "Kept Luna Clear’s unfinished statement as a fragment; next narration says the remainder was inaudible."
+        },
+        {
+          "line": 54,
+          "decision": "Translated the explicit invitation after she says her feelings are settled."
+        },
+        {
+          "line": 66,
+          "decision": "“Wait” is a direct interruption; following lines show Celica stopping."
+        }
+      ],
+      "uncertainties": [
+        {
+          "line": 4,
+          "uncertainty": "Opening setstr payload is runtime text with legacy glyph encoding; kept the payload as a translated title placeholder."
+        },
+        {
+          "line": 7,
+          "uncertainty": "System string contains legacy-encoded text and a non-readable portion; rendered the readable functional label and marked the remainder."
+        }
+      ]
+    },
+    {
+      "first_line": 81,
+      "last_line": 160,
+      "rows_examined": 80,
+      "decisions": [
+        "Restored first-person subjects from Celica’s narration and preserved Luna’s repeated requests to wait as an explicit pause because of pain.",
+        "Rendered the intimate euphemisms and explicit physical details directly; retained vocalizations and unfinished phrasing."
+      ],
+      "uncertainties": [
+        "Rows 95–107 contain breathy vocalizations with little lexical content; rendered them as close English vocal sounds.",
+        "Row 142 uses 亀頭 (glans); rendered it colloquially as “head of my cock” to preserve the explicit register."
+      ]
+    },
+    {
+      "first_line": 161,
+      "last_line": 222,
+      "rows_examined": 62,
+      "decisions": [
+        "Rows 161–163: Luna explicitly says the pain is expected but asks Celica to be gentler; Celica agrees and resumes gradually while kissing her.",
+        "Rows 175–178: retained the distinction between audible pain and Luna’s expressed willingness; her permission is not rewritten as lack of pain.",
+        "Rows 191–194: rendered the changing tightness as her sex seeming to act of its own accord; Luna then explicitly says Celica may finish inside her.",
+        "Rows 199–200: preserved the source’s inference that the long, faint voice was likely her climax, without stating it as certain.",
+        "Rows 206–210: context identifies Celica as the one with his face buried against her breasts and explains that he wanted to unite with Luna quickly."
+      ],
+      "uncertainties": [
+        {
+          "line": 199,
+          "note": "The narration says her thin, long voice was probably her climax (絶頂に達したであろう); the English keeps that inference tentative."
+        }
+      ]
+    }
+  ],
+  "draft_name_fixes": [
+    113
+  ],
+  "review": {
+    "accuracy": {
+      "rows_examined": 222,
+      "edits": [
+        {
+          "line": 12,
+          "reason": "The source says he takes her lips almost forcefully; it does not say he forces her lips open."
+        },
+        {
+          "line": 23,
+          "reason": "Restores the omitted subject and verb; the preceding question establishes that Celica may be nervous too."
+        },
+        {
+          "line": 37,
+          "reason": "Restores Celica as the subject of the source-elided desire; the draft leaves it as a bare imperative."
+        },
+        {
+          "line": 45,
+          "reason": "The source expresses maddening desire, stronger and more specific than \"so much it hurts.\""
+        },
+        {
+          "line": 63,
+          "reason": "The source says Celica is gazed at by her eyes; the draft incorrectly makes their gazes meet."
+        },
+        {
+          "line": 90,
+          "reason": "The source says he wanted to devour or feast on those places; \"claim\" weakens that force."
+        },
+        {
+          "line": 92,
+          "reason": "The source says she nodded gently; the draft changes the action to holding him tenderly."
+        },
+        {
+          "line": 124,
+          "reason": "The source names her chin, not her cheek."
+        }
+      ],
+      "name_fixes": [],
+      "uncertainties": [
+        {
+          "line": 10,
+          "uncertainty": "Luna Clear trails off after \"That is...\"; kept the line unfinished because the source supplies no completion."
+        },
+        {
+          "line": 14,
+          "uncertainty": "\"Their\" refers to the lips by context; the source names only the soft, springy elasticity, so the anatomical referent is inferred."
+        },
+        {
+          "line": 33,
+          "uncertainty": "The source literally refers to the sound in her chest; \"heartbeat\" is the clear contextual reading, retained."
+        },
+        {
+          "line": 48,
+          "uncertainty": "Luna Clear leaves the clause unfinished; retained the explicit \"I\" and did not invent the omitted predicate."
+        },
+        {
+          "line": 65,
+          "uncertainty": "Retained the source deliberate instrument-list fragment (\"with these eyes, these hands...\") without supplying a predicate."
+        },
+        {
+          "line": 86,
+          "uncertainty": "\"Why?\" is an elliptical reply to Celica asking if she is afraid; the implied question is clear from adjacency and is retained."
+        },
+        {
+          "line": 95,
+          "uncertainty": "Vocalizations have no stable lexical meaning; kept a close English sound rendering."
+        },
+        {
+          "line": 96,
+          "uncertainty": "Retained the deliberate tactile fragment \"Warm... soft...\" as an utterance rather than supplying a verb."
+        },
+        {
+          "line": 101,
+          "uncertainty": "Breathy vocalization only; kept a close English sound rendering."
+        },
+        {
+          "line": 104,
+          "uncertainty": "Breathy vocalization only; kept a close English sound rendering."
+        },
+        {
+          "line": 107,
+          "uncertainty": "A vocalized protest or sound, rather than a fully lexical \"no\"; the draft renders it as \"no,\" retained as a plausible reading."
+        },
+        {
+          "line": 131,
+          "uncertainty": "Celica breaks off mid-sentence; retained the interruption and did not supply a completion."
+        },
+        {
+          "line": 135,
+          "uncertainty": "Celica addresses Luna Clear and trails off; retained the unfinished clause."
+        },
+        {
+          "line": 142,
+          "uncertainty": "The anatomical term means glans; \"head of my cock\" is an explicit colloquial rendering consistent with the surrounding register."
+        },
+        {
+          "line": 199,
+          "uncertainty": "The source says her thin, long voice was probably her climax; the draft keeps the inference tentative."
+        }
+      ],
+      "follow_up": []
+    },
+    "editorial": {
+      "rows_examined": 222,
+      "edits": [
+        {
+          "line": 17,
+          "reason": "Replaces the awkward parenthetical construction with a clear, flowing description while preserving her response and the narrator's sudden arousal."
+        },
+        {
+          "line": 31,
+          "reason": "Makes the tactile image read naturally while keeping the established heartbeat detail."
+        },
+        {
+          "line": 38,
+          "reason": "Uses the natural spoken narrative verb phrase 'reach for' instead of the awkward 'put my hand to.'"
+        },
+        {
+          "line": 51,
+          "reason": "Removes the cumbersome passive ending and keeps the same action and imagery."
+        },
+        {
+          "line": 60,
+          "reason": "Repairs the sentence's awkward coordination while preserving the detail that leads into the next row."
+        },
+        {
+          "line": 63,
+          "reason": "Smooths the literal phrasing without changing who looks at whom or the physical reaction."
+        },
+        {
+          "line": 68,
+          "reason": "Replaces the unnatural fronted participle 'Stopped' with clear narration of the same action."
+        },
+        {
+          "line": 78,
+          "reason": "Uses the natural idiom 'steeling myself' in place of the awkward 'resolving myself.'"
+        },
+        {
+          "line": 132,
+          "reason": "Replaces the stilted 'true feelings were asserting themselves at my crotch' with a natural phrasing that preserves the explicit physical detail and meaning."
+        },
+        {
+          "line": 139,
+          "reason": "Recasts an awkwardly ordered sentence into natural English while preserving the intensity and near-numbing effect."
+        },
+        {
+          "line": 142,
+          "reason": "Removes the clumsy 'and then came the sensation' construction while retaining the sequence and explicit register."
+        },
+        {
+          "line": 160,
+          "reason": "Repairs the awkward 'guilt washed over me that' construction while retaining both the gladness and guilt."
+        },
+        {
+          "line": 169,
+          "reason": "Replaces the unnatural 'lengthened the time I spent moving in and out' with natural phrasing for the same gradual motion."
+        },
+        {
+          "line": 176,
+          "reason": "Smooths the awkward 'eyes ... weren't showing any sign' phrasing without changing the scene's stated distinction between pain and dislike."
+        },
+        {
+          "line": 180,
+          "reason": "Replaces the stilted anatomical phrase 'vaginal flesh, which had been relaxing' with natural wording while preserving the imagery and action."
+        },
+        {
+          "line": 182,
+          "reason": "Makes the relationship between the slickness, tactile softness, and increased pleasure clear and natural."
+        },
+        {
+          "line": 190,
+          "reason": "Corrects the unidiomatic phrase 'rose a pitch.'"
+        },
+        {
+          "line": 199,
+          "reason": "Gives the source's tentative description a complete English sentence while preserving its uncertainty."
+        },
+        {
+          "line": 207,
+          "reason": "Removes the clunky transition 'On top of that' while retaining the narrator's added sources of comfort."
+        },
+        {
+          "line": 217,
+          "reason": "Removes the redundant 'a warm feeling' phrasing without changing the image."
+        }
+      ],
+      "name_fixes": [],
+      "uncertainties": [],
+      "follow_up": []
+    },
+    "recheck": {
+      "rows_examined": 59,
+      "edits": [],
+      "name_fixes": [],
+      "uncertainties": [],
+      "follow_up": []
+    },
+    "proofreading": {
+      "rows_examined": 222,
+      "edits": [
+        {
+          "line": 197,
+          "reason": "Added ‘that’ to repair the comma splice between the result clause and its explanation."
+        }
+      ],
+      "name_fixes": [],
+      "uncertainties": [],
+      "follow_up": []
+    }
+  },
+  "model": "gpt-6-luna",
+  "mode": "pipeline",
+  "source_language": "ja",
+  "target_language": "en",
+  "source_sha256": "33c8e775024f22dbf45e079b5d632b6056d1532c70bfbea7e1c43a1917e0e17f",
+  "glossary_sha256": "0c09721046b9db24a2e130148bdaedeb54ec0d451e6795ce207158855604e32a",
+  "groundwork": {
+    "source_notes": [
+      "SP3904 is a single continuous intimate scene between Celica and Luna Clear, narrated in first person by Celica. Luna is the addressee in dialogue throughout; speech labels identify each speaker.",
+      "The scene moves from Luna's initial nervousness and their first kiss, through mutual undressing and sexual contact, to intercourse, climax, and Celica falling asleep while Luna comforts him.",
+      "Celica's narration alternates between physical description and his unusually strong emotional attachment to Luna. Preserve his uncertainty and urgency without adding explanations.",
+      "Luna is hesitant at first, then explicitly consents to further intimacy. During penetration she asks Celica to wait because it hurts; he pauses and then proceeds more gently. Keep this progression and the distinction between initial consent and her later request for a pause clear.",
+      "The final rows turn quiet and affectionate; retain the contrast with the earlier intensity."
+    ],
+    "speakers_and_context": {
+      "Celica": "Male first-person narrator and speaker, terse and direct; speaks to Luna Clear. The speaker tag is Celica and voice ID 62.",
+      "Luna Clear": "Female speaker and scene partner, the Saint; tender, caring, and at times hesitant. The speaker tag is Luna Clear; voice IDs vary by line.",
+      "scene_context": "Their first kiss and first sexual experience together, per Luna's statement that both loving someone and kissing this way are new to her. Celica's thought about the Graveyard of the Gods explains that divine bodies there do not need magic."
+    },
+    "ambiguities": [
+      "The opening first-person narration does not name its subject in Japanese; speaker/context establishes it as Celica. Restore Celica/I where English grammar requires it.",
+      "At line 14, こうしている is about their current closeness and kissing; retain the broadly stated feeling rather than specifying an emotion the source does not name.",
+      "At line 20, もっと触れあいたい has an implicit subject; context makes it Celica's desire to touch/be close to Luna. Preserve reciprocal intimacy without changing the direction of action.",
+      "Luna's line 12838 ends in an inaudible/unheard remainder in narration immediately afterward. Do not invent the words; keep her line unfinished if the row structure marks it as fragmentary.",
+      "Luna's requests around lines 12878–12880 are a clear request to wait because of pain. Do not render these as flirtation or general hesitation; the next narration says Celica freezes and feels guilt.",
+      "Luna's '好きにして' lines occur after she signals consent and later after initial pain subsides. Preserve the local timing and her stated desire without strengthening it beyond the Japanese."
+    ],
+    "constraints": [
+      "Keep physical source rows 1–3 exactly as written. Preserve indentation, setstr/sys wrappers, and scene ID on rows 4–7 while translating readable Japanese.",
+      "Preserve exact '(voice N): ' tags and their positions. Translate speaker labels using glossary spellings Celica and Luna Clear.",
+      "Translate readable Japanese, including narration, spoken dialogue and vocalizations; retain runtime syntax and identifiers exactly. Keep one row in and one row out, with deliberate fragments and interruptions unfinished.",
+      "Use glossary spellings: Celica, Luna Clear, Graveyard of the Gods (for 神の墓場), and saint. Celica uses he/him in this scene; Luna Clear uses she/her. Do not infer pronouns from names when the referent is unknown.",
+      "No byte or character budget has been established, and game layout is untested. Draft complete meaning first; do not cut sentence endings to fit.",
+      "Text/HTML benchmark only. Do not infer a UI layout or visual fit. Preserve tone and intensity without softening or adding plot details."
+    ],
+    "rows_examined": 222
+  },
+  "translation_sha256": "54f345ae263723ae7e4fef834c93f83e792c99735332e4c7c38773932c9c3ff5"
+}

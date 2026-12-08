@@ -1,0 +1,9 @@
+# Game ROMs are copyrighted: never commit them. Put your own copies in the project root to run the extractors.
+*.sfc
+*.smc
+*.zip
+
+# Local tool settings and caches
+.claude/
+__pycache__/
+*.pyc

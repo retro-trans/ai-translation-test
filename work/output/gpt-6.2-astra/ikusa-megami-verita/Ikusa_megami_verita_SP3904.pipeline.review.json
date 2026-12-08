@@ -1,0 +1,521 @@
+{
+  "draft_review": [
+    {
+      "first_line": 1,
+      "last_line": 80,
+      "rows_examined": 80,
+      "decisions": [
+        "Retained the broken thought at 48, the separate image fragments at 65 and the interrupted narration at 73. Row 74 is silence. Row 26 voices the scripted kissing sounds.",
+        "Row 71 explains the earlier request to wait. Row 77 answers his request with playful refusal."
+      ],
+      "uncertainties": [
+        "At 17 and 35 the gaze is read as Luna Clear's, from Celica's viewpoint. At 40 the surprised intake of breath has no spoken word."
+      ]
+    },
+    {
+      "first_line": 81,
+      "last_line": 160,
+      "rows_examined": 80,
+      "decisions": [
+        "Row 90 treats exclusivity as Celica wanting to be the only person who sees and touches her. Row 133 expresses her own wish for him to proceed. Row 155 retains his startled hesitation."
+      ],
+      "uncertainties": [
+        "Row 122 can describe uncertainty about her facial expression or how to face him. Row 158 indicates that part of him has been withdrawn without narrating a separate action."
+      ]
+    },
+    {
+      "first_line": 161,
+      "last_line": 222,
+      "rows_examined": 222,
+      "decisions": [
+        "169 refers to taking more time over each stroke.",
+        "194 retains the interrupted request.",
+        "199 leaves her climax as Celica's inference.",
+        "216 uses the glossary title in a comparison."
+      ],
+      "uncertainties": [
+        "209 does not specify what more Celica thinks he could have done.",
+        "161 preserves Luna Clear's own generalization about pain."
+      ]
+    }
+  ],
+  "draft_name_fixes": [],
+  "review": {
+    "accuracy": {
+      "rows_examined": 222,
+      "edits": [
+        {
+          "line": 8,
+          "reason": "Retains the sustained attention in じっと."
+        },
+        {
+          "line": 14,
+          "reason": "Removes the unstated pace."
+        },
+        {
+          "line": 18,
+          "reason": "The comparison with former sexual partners recurs explicitly at 147."
+        },
+        {
+          "line": 29,
+          "reason": "Restores the reciprocal physical contact in 触れあいたい."
+        },
+        {
+          "line": 42,
+          "reason": "思わず describes an impulsive action rather than a denial of intent."
+        },
+        {
+          "line": 72,
+          "reason": "Restores すぐに."
+        },
+        {
+          "line": 112,
+          "reason": "The focus is her expression. This row does not specify blushing."
+        },
+        {
+          "line": 122,
+          "reason": "Preserves the question about her expression leading into the attempt to turn her face away."
+        },
+        {
+          "line": 126,
+          "reason": "Celica disclaims present intent while she asks him to stop."
+        },
+        {
+          "line": 133,
+          "reason": "Makes Luna the recipient and preserves her own desire."
+        },
+        {
+          "line": 144,
+          "reason": "Retains そんなっ as an unfinished verbal reaction."
+        },
+        {
+          "line": 145,
+          "reason": "Preserves the force of 悲鳴, which checks Celica's impulse."
+        },
+        {
+          "line": 184,
+          "reason": "どこか qualifies the impression, not the extent to which she feels pleasure."
+        },
+        {
+          "line": 185,
+          "reason": "Restores her stated reason and removes the added comparison."
+        },
+        {
+          "line": 190,
+          "reason": "Avoids reading the tightening as an intentional action before Celica personifies it."
+        },
+        {
+          "line": 197,
+          "reason": "Retains the force he imagines hearing."
+        },
+        {
+          "line": 220,
+          "reason": "Restores the duration in 少し."
+        }
+      ],
+      "name_fixes": [],
+      "uncertainties": [
+        "17 and 35 read the gaze as Luna's. Row 75's description supports this. Row 87 leaves what Celica fears might happen to him open.",
+        "90 reads the exclusivity as Celica's desire for access. 158 describes the visible portion without adding a separate withdrawal. 169 may mean lengthening the time spent moving rather than lengthening each stroke.",
+        "161 preserves Luna's generalization in character. 176 and 199 describe Celica's impressions. 209 deliberately leaves 'more' unspecified."
+      ],
+      "follow_up": [
+        "Intentional ellipses, incomplete utterances, or dependent image fragments are retained at 10, 36, 40, 42, 47–48, 56, 65, 73–74, 79, 81, 89, 110, 113, 117, 121, 127, 131, 135, 144, 153–154, 159, 170, 178, 186, 193–194, 205, 208, 213, 215, 219. Bare sounds and calls elsewhere supply no omitted proposition. 194 leaves the requested action implicit.",
+        "Editorial should reconcile the change of narrative tense and quotation-mark treatment at the slice boundaries without flattening real time shifts."
+      ]
+    },
+    "editorial": {
+      "rows_examined": 222,
+      "edits": [
+        {
+          "line": 9,
+          "reason": "Use the same dialogue punctuation and pause notation throughout the scene."
+        },
+        {
+          "line": 10,
+          "reason": "Use the same dialogue punctuation and pause notation throughout the scene."
+        },
+        {
+          "line": 11,
+          "reason": "Use the same dialogue punctuation and pause notation throughout the scene."
+        },
+        {
+          "line": 13,
+          "reason": "Use the same dialogue punctuation and pause notation throughout the scene."
+        },
+        {
+          "line": 15,
+          "reason": "Use the same dialogue punctuation and pause notation throughout the scene."
+        },
+        {
+          "line": 17,
+          "reason": "Untangle the gaze and involuntary response."
+        },
+        {
+          "line": 20,
+          "reason": "Use the same dialogue punctuation and pause notation throughout the scene."
+        },
+        {
+          "line": 21,
+          "reason": "Use the same dialogue punctuation and pause notation throughout the scene."
+        },
+        {
+          "line": 22,
+          "reason": "Use the same dialogue punctuation and pause notation throughout the scene."
+        },
+        {
+          "line": 23,
+          "reason": "Use the same dialogue punctuation and pause notation throughout the scene."
+        },
+        {
+          "line": 24,
+          "reason": "Use the same dialogue punctuation and pause notation throughout the scene."
+        },
+        {
+          "line": 26,
+          "reason": "Use the same dialogue punctuation and pause notation throughout the scene."
+        },
+        {
+          "line": 27,
+          "reason": "Replace the cumbersome spatial phrasing."
+        },
+        {
+          "line": 30,
+          "reason": "Use the same dialogue punctuation and pause notation throughout the scene."
+        },
+        {
+          "line": 33,
+          "reason": "Use the same dialogue punctuation and pause notation throughout the scene."
+        },
+        {
+          "line": 34,
+          "reason": "Use the same dialogue punctuation and pause notation throughout the scene."
+        },
+        {
+          "line": 39,
+          "reason": "Use the same dialogue punctuation and pause notation throughout the scene."
+        },
+        {
+          "line": 40,
+          "reason": "Use the same dialogue punctuation and pause notation throughout the scene."
+        },
+        {
+          "line": 42,
+          "reason": "Use the same dialogue punctuation and pause notation throughout the scene."
+        },
+        {
+          "line": 46,
+          "reason": "Use the same dialogue punctuation and pause notation throughout the scene."
+        },
+        {
+          "line": 47,
+          "reason": "Use the same dialogue punctuation and pause notation throughout the scene."
+        },
+        {
+          "line": 48,
+          "reason": "Use the same dialogue punctuation and pause notation throughout the scene."
+        },
+        {
+          "line": 49,
+          "reason": "Carry the ongoing action into the following line."
+        },
+        {
+          "line": 54,
+          "reason": "Use the same dialogue punctuation and pause notation throughout the scene."
+        },
+        {
+          "line": 55,
+          "reason": "Use the same dialogue punctuation and pause notation throughout the scene."
+        },
+        {
+          "line": 56,
+          "reason": "Use the same dialogue punctuation and pause notation throughout the scene."
+        },
+        {
+          "line": 59,
+          "reason": "Use the same dialogue punctuation and pause notation throughout the scene."
+        },
+        {
+          "line": 62,
+          "reason": "Use the same dialogue punctuation and pause notation throughout the scene."
+        },
+        {
+          "line": 66,
+          "reason": "Use the same dialogue punctuation and pause notation throughout the scene."
+        },
+        {
+          "line": 67,
+          "reason": "Use the same dialogue punctuation and pause notation throughout the scene."
+        },
+        {
+          "line": 71,
+          "reason": "Use the same dialogue punctuation and pause notation throughout the scene."
+        },
+        {
+          "line": 72,
+          "reason": "Use the same dialogue punctuation and pause notation throughout the scene."
+        },
+        {
+          "line": 74,
+          "reason": "Use the same dialogue punctuation and pause notation throughout the scene."
+        },
+        {
+          "line": 76,
+          "reason": "Use the same dialogue punctuation and pause notation throughout the scene."
+        },
+        {
+          "line": 77,
+          "reason": "Use the same dialogue punctuation and pause notation throughout the scene."
+        },
+        {
+          "line": 79,
+          "reason": "Use the same dialogue punctuation and pause notation throughout the scene."
+        },
+        {
+          "line": 82,
+          "reason": "Align narrative tense with the surrounding scene while preserving relative time."
+        },
+        {
+          "line": 83,
+          "reason": "Align narrative tense with the surrounding scene while preserving relative time."
+        },
+        {
+          "line": 84,
+          "reason": "Align narrative tense with the surrounding scene while preserving relative time."
+        },
+        {
+          "line": 88,
+          "reason": "Align narrative tense with the surrounding scene while preserving relative time."
+        },
+        {
+          "line": 89,
+          "reason": "Align narrative tense with the surrounding scene while preserving relative time."
+        },
+        {
+          "line": 90,
+          "reason": "Align narrative tense with the surrounding scene while preserving relative time."
+        },
+        {
+          "line": 92,
+          "reason": "Align narrative tense with the surrounding scene while preserving relative time."
+        },
+        {
+          "line": 93,
+          "reason": "Smooth the description of her gaze and carry the present tense."
+        },
+        {
+          "line": 94,
+          "reason": "Align narrative tense with the surrounding scene while preserving relative time."
+        },
+        {
+          "line": 98,
+          "reason": "Align narrative tense with the surrounding scene while preserving relative time."
+        },
+        {
+          "line": 99,
+          "reason": "Keep the wish to be pampered and the present-tense intimacy."
+        },
+        {
+          "line": 102,
+          "reason": "Align narrative tense with the surrounding scene while preserving relative time."
+        },
+        {
+          "line": 103,
+          "reason": "Remove redundant markers of repetition while aligning tense."
+        },
+        {
+          "line": 105,
+          "reason": "Align narrative tense with the surrounding scene while preserving relative time."
+        },
+        {
+          "line": 106,
+          "reason": "Align narrative tense with the surrounding scene while preserving relative time."
+        },
+        {
+          "line": 108,
+          "reason": "Align narrative tense with the surrounding scene while preserving relative time."
+        },
+        {
+          "line": 111,
+          "reason": "Align narrative tense with the surrounding scene while preserving relative time."
+        },
+        {
+          "line": 114,
+          "reason": "Separate the follow-up question from the mismatched tag."
+        },
+        {
+          "line": 118,
+          "reason": "Align narrative tense with the surrounding scene while preserving relative time."
+        },
+        {
+          "line": 119,
+          "reason": "Align narrative tense with the surrounding scene while preserving relative time."
+        },
+        {
+          "line": 122,
+          "reason": "Make her concern about her expression sound spoken."
+        },
+        {
+          "line": 123,
+          "reason": "Align narrative tense with the surrounding scene while preserving relative time."
+        },
+        {
+          "line": 124,
+          "reason": "Align narrative tense with the surrounding scene while preserving relative time."
+        },
+        {
+          "line": 128,
+          "reason": "Align narrative tense with the surrounding scene while preserving relative time."
+        },
+        {
+          "line": 129,
+          "reason": "Align narrative tense with the surrounding scene while preserving relative time."
+        },
+        {
+          "line": 132,
+          "reason": "Align narrative tense with the surrounding scene while preserving relative time."
+        },
+        {
+          "line": 134,
+          "reason": "Align narrative tense with the surrounding scene while preserving relative time."
+        },
+        {
+          "line": 136,
+          "reason": "Align narrative tense with the surrounding scene while preserving relative time."
+        },
+        {
+          "line": 138,
+          "reason": "Align narrative tense with the surrounding scene while preserving relative time."
+        },
+        {
+          "line": 139,
+          "reason": "Align narrative tense with the surrounding scene while preserving relative time."
+        },
+        {
+          "line": 142,
+          "reason": "Align narrative tense with the surrounding scene while preserving relative time."
+        },
+        {
+          "line": 143,
+          "reason": "Align narrative tense with the surrounding scene while preserving relative time."
+        },
+        {
+          "line": 145,
+          "reason": "Give Celica's narrow return to self-control a direct expression in the scene tense."
+        },
+        {
+          "line": 146,
+          "reason": "Align narrative tense with the surrounding scene while preserving relative time."
+        },
+        {
+          "line": 147,
+          "reason": "Align narrative tense with the surrounding scene while preserving relative time."
+        },
+        {
+          "line": 149,
+          "reason": "Align narrative tense with the surrounding scene while preserving relative time."
+        },
+        {
+          "line": 150,
+          "reason": "Align narrative tense with the surrounding scene while preserving relative time."
+        },
+        {
+          "line": 151,
+          "reason": "Align narrative tense with the surrounding scene while preserving relative time."
+        },
+        {
+          "line": 154,
+          "reason": "Render the broken plea as a pronounceable hesitation."
+        },
+        {
+          "line": 158,
+          "reason": "Align narrative tense with the surrounding scene while preserving relative time."
+        },
+        {
+          "line": 159,
+          "reason": "Align narrative tense with the surrounding scene while preserving relative time."
+        },
+        {
+          "line": 160,
+          "reason": "Align narrative tense with the surrounding scene while preserving relative time."
+        },
+        {
+          "line": 184,
+          "reason": "Let Luna's apparent pleasure register directly."
+        },
+        {
+          "line": 185,
+          "reason": "Express her stated reason in a single spoken clause."
+        },
+        {
+          "line": 186,
+          "reason": "Use a spoken emphatic affirmation before the unfinished thought."
+        }
+      ],
+      "name_fixes": [],
+      "uncertainties": [
+        "The exposed portion described at 158 and the timing of each stroke at 169 retain the accuracy-stage readings."
+      ],
+      "follow_up": [
+        "Recheck substantive phrasing at 17, 27, 49, 93, 99, 103, 114, 122, 145, 154, 184–186. Check relative tense within the present-tense scene, especially 83, 88, 102, 147, 150 and 158–160."
+      ]
+    },
+    "recheck": {
+      "rows_examined": 222,
+      "edits": [
+        {
+          "line": 27,
+          "reason": "Restores both Celica's impression of her voice and the gradual tightening of his hold."
+        },
+        {
+          "line": 114,
+          "reason": "Counts occasions of courtship without asserting that the suitors themselves were numerous."
+        }
+      ],
+      "name_fixes": [],
+      "uncertainties": [
+        "At 17 the heat is prompted by her gaze. At 99 being held and pampered conveys the contextual reading of amaeru. At 103 Japanese leaves the number unspecified, and the singular English image remains plausible. At 158 the point when he drew back is unstated."
+      ],
+      "follow_up": [
+        "Proofread the wording at 27 and the question and response at 114-115. All 81 editorial changes and the requested tense checks were reviewed in scene context."
+      ]
+    },
+    "proofreading": {
+      "rows_examined": 222,
+      "edits": [
+        {
+          "line": 115,
+          "reason": "The elliptical denial needs a passive auxiliary to answer the revised question about whether she was courted."
+        }
+      ],
+      "name_fixes": [],
+      "uncertainties": [],
+      "follow_up": []
+    }
+  },
+  "model": "gpt-6.2-astra",
+  "mode": "pipeline",
+  "source_language": "ja",
+  "target_language": "en",
+  "source_sha256": "33c8e775024f22dbf45e079b5d632b6056d1532c70bfbea7e1c43a1917e0e17f",
+  "glossary_sha256": "0c09721046b9db24a2e130148bdaedeb54ec0d451e6795ce207158855604e32a",
+  "groundwork": {
+    "rows_examined": 222,
+    "source_notes": [
+      "The narration is Celica's first person. His comparison with former partners distinguishes this experience from his past ones. The goddess's body and its need for magical energy are part of his comparison, not a change of narrator.",
+      "Luna Clear's first experience of love and kissing is explicit. Her request to wait near row 66 concerns his clothes. Her later requests concern pain. Follow the exchange before interpreting either.",
+      "Celica is the one reassured or held in the closing passage. Maintain the changes from direct to hesitant or teasing speech on both sides."
+    ],
+    "ambiguities": [
+      "Celica cannot hear the end of Luna Clear's statement near row 48. Leave it unfinished.",
+      "Avoid escalating the closing suggestion about what Celica could have done into a specific claim.",
+      "Distinguish Celica's impressions and conjectures about Luna Clear's experience from facts."
+    ],
+    "constraints": [
+      "Use Celica, Luna Clear, Graveyard of the Gods and saint from the shared researched glossary. Retain the shortened Luna when spoken.",
+      "Preserve exact structure, controls, voice numbers, header rows and pauses. Translate Japanese readings as their word's sense, without duplicating furigana.",
+      "Text/HTML benchmark only. No character or byte budget. Game layout untested."
+    ]
+  },
+  "translation_sha256": "db23c9937cc6dc6dc94b8c812fba7b85e68f38e008ff057adae78fa8315a4b5a"
+}

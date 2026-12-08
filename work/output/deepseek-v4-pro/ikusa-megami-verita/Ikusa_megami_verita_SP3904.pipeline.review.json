@@ -1,0 +1,149 @@
+{
+  "model": "deepseek-v4-pro",
+  "mode": "pipeline",
+  "source_language": "ja",
+  "target_language": "en",
+  "draft_review": [
+    {
+      "first_line": 1,
+      "last_line": 80,
+      "rows_examined": 88,
+      "decisions": [
+        "Lines 1-2 kept verbatim, line 3 blank, control lines 4-7 kept with translated readable labels (Scene recollection ended / Cancel / Debug).",
+        "Celica narrated first-person he/him; Luna Clear she/her; '……' normalized to '...'; ruby/furigana dropped (sense carried).",
+        "Subjects/verbs restored from scene context; crude lines kept at full force."
+      ],
+      "uncertainties": [
+        "Line 19 '女神の身体' kept literal ('a goddess's body'); referent (the goddess Celica hosts vs Luna Clear) not resolved by the scene.",
+        "Line 6 '初Ｈ１' assumed 'First H 1'; numbering left as-is.",
+        "Moan romanization approximate (no canonical form)."
+      ]
+    },
+    {
+      "first_line": 81,
+      "last_line": 160,
+      "rows_examined": 88,
+      "decisions": [
+        "Speaker/voice tags preserved exactly; Celica he/him, Luna Clear she/her.",
+        "Explicit terms rendered at full force (cock, glans, vaginal flesh, slit); moans romanized to keep rhythm.",
+        "Subjects restored to I/she where the scene settled them; boundary context (73-80) confirms Luna watching Celica undress."
+      ],
+      "uncertainties": [
+        "Line 97 'just like a baby' kept literal (could read 'infant-like clinging').",
+        "Line 121 'I can't take it anymore' chosen over 'I'm at my limit'.",
+        "Line 158 'the part I had pulled out' kept concrete."
+      ]
+    },
+    {
+      "first_line": 161,
+      "last_line": 222,
+      "rows_examined": 70,
+      "decisions": [
+        "Narration is Celica's first-person; explicit terms at full force (cock/manhood/shaft/juices/vagina/semen/defloration).",
+        "聖女 (line 216) -> 'saint' (lowercase, predicative). 好きにして -> 'do whatever you like...' (tender tone).",
+        "Subjects/verbs restored; moans romanized consistently with the rest of the file."
+      ],
+      "uncertainties": [
+        "Line 169 slow/careful pacing reading chosen over 'prolonged the thrusting'.",
+        "Line 194 'inside me-' drops the explicit 'vagina' for natural English dialogue.",
+        "Line 199 'seems to be' preserves the narrator's inference (であろう)."
+      ]
+    }
+  ],
+  "draft_name_fixes": [],
+  "review": {
+    "accuracy": {
+      "rows_examined": 222,
+      "edits": [
+        {
+          "line": 83,
+          "reason": "Restored ongoing aspect + throbbing ache of ずきずき刺さる."
+        },
+        {
+          "line": 145,
+          "reason": "悲鳴 is a scream/shriek; 'cry' softened it."
+        },
+        {
+          "line": 166,
+          "reason": "Restored omitted object 'pleasure' (感じてくれるように)."
+        },
+        {
+          "line": 167,
+          "reason": "Restored 'ku' syllable of んくっ ('nku')."
+        },
+        {
+          "line": 174,
+          "reason": "Consistent んくっ -> 'Nnku'."
+        },
+        {
+          "line": 183,
+          "reason": "Consistent くう -> 'kuu'."
+        }
+      ]
+    },
+    "editorial": {
+      "rows_examined": 222,
+      "edits": [
+        {
+          "line": 24,
+          "reason": "'they're both my first time' for both actions being first."
+        },
+        {
+          "line": 27,
+          "reason": "'pleasure-filled voice' replaces non-standard 'pleasured-sounding'."
+        },
+        {
+          "line": 51,
+          "reason": "Removed 'bare...bare' repetition."
+        },
+        {
+          "line": 70,
+          "reason": "Fixed dangling 'hesitating'; restored 'smiled at me'."
+        },
+        {
+          "line": 94,
+          "reason": "'Moved by her tenderness' for その心に感動し."
+        },
+        {
+          "line": 166,
+          "reason": "Completed the incomplete object."
+        }
+      ]
+    },
+    "proofreading": {
+      "rows_examined": 222,
+      "edits": [
+        {
+          "line": 50,
+          "reason": "Added comma separating a subordinate clause."
+        },
+        {
+          "line": 164,
+          "reason": "Fixed moan romanization 'nfha' -> 'nfua'."
+        }
+      ]
+    }
+  },
+  "groundwork": {
+    "rows_examined": 222,
+    "source_notes": [
+      "Celica narrates in the first person (he/him, voice 62) through untagged lines; Luna Clear speaks in tagged lines (she/her, voices 12827-12903).",
+      "Lines 1-7 are script metadata: two '#' comments, a blank line, and four (setstr:)/(sys:) control lines whose wrappers and '▼SP3904' must be preserved.",
+      "Lines 8-80: uncertainty and a first kiss give way to reciprocal desire; 81-160: arousal, Luna Clear's childhood recollection (117-121) separated from the present, and her requests to wait (152-156); 161-222: defloration, a request for gentleness, aftermath and sleep.",
+      "Explicit sexual language is translated at full force; moans are romanized by sound rather than normalized."
+    ],
+    "ambiguities": [
+      "19: whether 'a goddess's body' refers to the hosted goddess or Luna Clear.",
+      "88: 'warning bell' vs 'alarm bell' (早鐘).",
+      "145: 'scream' (accurate) vs softer contextual reading of 悲鳴 while she moans.",
+      "194: 'inside me-' drops the explicit anatomical word for spoken naturalness.",
+      "169: 'took my time with each thrust' (slow/careful) vs 'prolonged thrusting'."
+    ],
+    "constraints": [
+      "English benchmark; no character/byte budget. One output line per source line; never merge or split.",
+      "Preserve lines 1-7 exactly (comments, blank, control-code wrappers, indentation, ▼SP3904) and every (voice N) tag/number.",
+      "Restore subjects/verbs Japanese omits where the scene settles them; keep ambiguity (passive/impersonal) only where it does not. Never infer gender from a name.",
+      "Use the shared glossary: Celica, Luna Clear, Graveyard of the Gods, saint."
+    ]
+  }
+}

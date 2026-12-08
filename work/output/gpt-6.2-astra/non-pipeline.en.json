@@ -1,0 +1,1544 @@
+{
+  "model": "gpt-6.2-astra",
+  "mode": "non-pipeline",
+  "source_language": "ja",
+  "target_language": "en",
+  "rows": [
+    {
+      "line": 1,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 0,
+      "target": "I wonder how many letters I've written you now."
+    },
+    {
+      "line": 2,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 1,
+      "target": "Palmyra, whom I still thought of as a child,"
+    },
+    {
+      "line": 3,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 2,
+      "target": "has grown into a fine mage who takes the younger students by the hand."
+    },
+    {
+      "line": 4,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 3,
+      "target": "Ilion used to open a book only to shut it again."
+    },
+    {
+      "line": 5,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 4,
+      "target": "Now you'd be hard pressed to coax that child out of the library."
+    },
+    {
+      "line": 6,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 5,
+      "target": "And Cecilis, to whom I spoke of you one stormy night—"
+    },
+    {
+      "line": 7,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 6,
+      "target": "I can still see those eyes light up at the stories of our travels."
+    },
+    {
+      "line": 8,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 7,
+      "target": "And this year, too, new life stirs."
+    },
+    {
+      "line": 9,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 8,
+      "target": "From the land of dawn, where the threads of fate are spun, comes Carrot Winfy."
+    },
+    {
+      "line": 10,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 9,
+      "target": "From the Snow Blossom of the North Wall, buried in darkness, comes Sharon Freispid."
+    },
+    {
+      "line": 11,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 10,
+      "target": "For all the hardships they have overcome, I think they will go on,"
+    },
+    {
+      "line": 12,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 11,
+      "target": "ready to give their all for this school."
+    },
+    {
+      "line": 13,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 12,
+      "target": "…I count myself truly fortunate."
+    },
+    {
+      "line": 14,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 13,
+      "target": "To be able to put these thoughts into words, and to have someone to write to—"
+    },
+    {
+      "line": 15,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 14,
+      "target": "what a wonderful thing that is."
+    },
+    {
+      "line": 16,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 15,
+      "target": "And I want to keep them safe,"
+    },
+    {
+      "line": 17,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 16,
+      "target": "these children poised to take wing,"
+    },
+    {
+      "line": 18,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 17,
+      "target": "these precious buds whose blossoms I have yet to see—"
+    },
+    {
+      "line": 19,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 18,
+      "target": "I wonder what you're doing now."
+    },
+    {
+      "line": 20,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 19,
+      "target": "Have those warm hands of yours touched this letter, I wonder?"
+    },
+    {
+      "line": 21,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 20,
+      "target": "Of all the words I have heard, only yours move me now."
+    },
+    {
+      "line": 22,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 21,
+      "target": "We parted in the pouring rain."
+    },
+    {
+      "line": 23,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 22,
+      "target": "The last thing you said was that if ever I needed help, I need only call."
+    },
+    {
+      "line": 24,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 23,
+      "target": "　"
+    },
+    {
+      "line": 25,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 24,
+      "target": "Never once have I forgotten the look in your eyes that day."
+    },
+    {
+      "line": 26,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 25,
+      "target": "Even a glimpse would be enough."
+    },
+    {
+      "line": 27,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 26,
+      "target": "Just once more, beneath the holy stars, in the forest where the angels' bells ring."
+    },
+    {
+      "line": 28,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 27,
+      "target": "Yes."
+    },
+    {
+      "line": 29,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 28,
+      "target": "—I want to see you again."
+    },
+    {
+      "line": 30,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 29,
+      "target": "　"
+    },
+    {
+      "line": 31,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 30,
+      "target": "To my dear friend,"
+    },
+    {
+      "line": 32,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 31,
+      "target": "if you'll still allow me to call you that…"
+    },
+    {
+      "line": 33,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 32,
+      "target": "　"
+    },
+    {
+      "line": 34,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 33,
+      "target": "Your old friend, Orphes Romanova"
+    },
+    {
+      "line": 35,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 37,
+      "target": "Welcome home…"
+    },
+    {
+      "line": 36,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 38,
+      "target": "…!"
+    },
+    {
+      "line": 37,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 39,
+      "target": "You really are here…"
+    },
+    {
+      "line": 38,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 40,
+      "target": "Thank goodness you're safe…"
+    },
+    {
+      "line": 39,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 41,
+      "target": "You're…"
+    },
+    {
+      "line": 40,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 42,
+      "target": "How I've longed to see you…"
+    },
+    {
+      "line": 41,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 43,
+      "target": "Oh, how I've waited for you, with all my heart…"
+    },
+    {
+      "line": 42,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 44,
+      "target": "…Palmyra? Is it you?"
+    },
+    {
+      "line": 43,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 45,
+      "target": "Yes…"
+    },
+    {
+      "line": 44,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 46,
+      "target": "…"
+    },
+    {
+      "line": 45,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 47,
+      "target": "I'd hardly have known you…"
+    },
+    {
+      "line": 46,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 48,
+      "target": "It has been nine years, after all."
+    },
+    {
+      "line": 47,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 49,
+      "target": "…"
+    },
+    {
+      "line": 48,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 50,
+      "target": "…You're just as I remember you."
+    },
+    {
+      "line": 49,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 51,
+      "target": "And yet…"
+    },
+    {
+      "line": 50,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 52,
+      "target": "No, I think you've grown even more distinguished"
+    },
+    {
+      "line": 51,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 53,
+      "target": "than you were then."
+    },
+    {
+      "line": 52,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 54,
+      "target": "…"
+    },
+    {
+      "line": 53,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 55,
+      "target": "If you knew how happy I am…"
+    },
+    {
+      "line": 54,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 56,
+      "target": "You traveled through a world in the grip of chaos,"
+    },
+    {
+      "line": 55,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 57,
+      "target": "and came all this way, didn't you?"
+    },
+    {
+      "line": 56,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 58,
+      "target": "I gave my word."
+    },
+    {
+      "line": 57,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 59,
+      "target": "You've come through so many dangers,"
+    },
+    {
+      "line": 58,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 60,
+      "target": "yet you show no sign of what it cost you…"
+    },
+    {
+      "line": 59,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 61,
+      "target": "Just as you did then."
+    },
+    {
+      "line": 60,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 62,
+      "target": "You smile as though it were the easiest thing in the world."
+    },
+    {
+      "line": 61,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 63,
+      "target": "When an old friend writes to say how much he'd like to see you,"
+    },
+    {
+      "line": 62,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 64,
+      "target": "how could you be anything but glad?"
+    },
+    {
+      "line": 63,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 65,
+      "target": "As I read, I could hear his voice and see him there before me."
+    },
+    {
+      "line": 64,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 66,
+      "target": "It was good to read those familiar words again."
+    },
+    {
+      "line": 65,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 67,
+      "target": "…"
+    },
+    {
+      "line": 66,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 68,
+      "target": "…He often wrote to me about you."
+    },
+    {
+      "line": 67,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 69,
+      "target": "He had one of the finest talents in all Elmenas at his side,"
+    },
+    {
+      "line": 68,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 70,
+      "target": "yet of the heights you'd reached,"
+    },
+    {
+      "line": 69,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 71,
+      "target": "Orphe said nothing."
+    },
+    {
+      "line": 70,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 72,
+      "target": "What did he say about me…?"
+    },
+    {
+      "line": 71,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 73,
+      "target": "That the children who come to Innocentia"
+    },
+    {
+      "line": 72,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 74,
+      "target": "could ask for no better support or guidance."
+    },
+    {
+      "line": 73,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 75,
+      "target": "Though I did think he might have spared"
+    },
+    {
+      "line": 74,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 76,
+      "target": "a word or two for your grace."
+    },
+    {
+      "line": 75,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 77,
+      "target": "It crossed my mind, at any rate."
+    },
+    {
+      "line": 76,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 78,
+      "target": "Hee-hee. You sound just like"
+    },
+    {
+      "line": 77,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 79,
+      "target": "Lord Robary."
+    },
+    {
+      "line": 78,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 80,
+      "target": "Now there's a name I haven't heard in years."
+    },
+    {
+      "line": 79,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 81,
+      "target": "That scoundrel with the pointed tail—"
+    },
+    {
+      "line": 80,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 82,
+      "target": "still hale and hearty, I trust?"
+    },
+    {
+      "line": 81,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 83,
+      "target": "Royal Sente is a forgiving place indeed."
+    },
+    {
+      "line": 82,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 84,
+      "target": "Hee-hee. It truly is."
+    },
+    {
+      "line": 83,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 85,
+      "target": "To stand here with you now…"
+    },
+    {
+      "line": 84,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 86,
+      "target": "It's like having those days back again."
+    },
+    {
+      "line": 85,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 87,
+      "target": "…"
+    },
+    {
+      "line": 86,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 88,
+      "target": "Elmenas stands on the brink of death."
+    },
+    {
+      "line": 87,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 89,
+      "target": "A darkness unseen by mortal eyes shrouds the clear skies above,"
+    },
+    {
+      "line": 88,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 90,
+      "target": "and the fledglings, their wings torn away,"
+    },
+    {
+      "line": 89,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 91,
+      "target": "tremble with a dread they cannot name."
+    },
+    {
+      "line": 90,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 92,
+      "target": "Palmyra…?"
+    },
+    {
+      "line": 91,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 93,
+      "target": "I am so very sorry."
+    },
+    {
+      "line": 92,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 94,
+      "target": "All that you achieved…"
+    },
+    {
+      "line": 93,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 95,
+      "target": "I have dragged it through the mud."
+    },
+    {
+      "line": 94,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 96,
+      "target": "The Shield of Purity, so dear to us all…"
+    },
+    {
+      "line": 95,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 97,
+      "target": "I failed to protect it."
+    },
+    {
+      "line": 96,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 98,
+      "target": "What…?"
+    },
+    {
+      "line": 97,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 99,
+      "target": "What happened? Surely you don't mean…"
+    },
+    {
+      "line": 98,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 100,
+      "target": "…"
+    },
+    {
+      "line": 99,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 101,
+      "target": "The reason you're here…"
+    },
+    {
+      "line": 100,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 102,
+      "target": "…"
+    },
+    {
+      "line": 101,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 103,
+      "target": "Because this is one of the few strongholds"
+    },
+    {
+      "line": 102,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 104,
+      "target": "Elmenas has left…"
+    },
+    {
+      "line": 103,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 105,
+      "target": "One of the last places we can call home,"
+    },
+    {
+      "line": 104,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 106,
+      "target": "here where the sunlight filters through the leaves…"
+    },
+    {
+      "line": 105,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 107,
+      "target": "It can't be."
+    },
+    {
+      "line": 106,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 108,
+      "target": "With only the memories in my heart to guide me,"
+    },
+    {
+      "line": 107,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 109,
+      "target": "I set out for this place."
+    },
+    {
+      "line": 108,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 110,
+      "target": "I left the central school crumbling behind me."
+    },
+    {
+      "line": 109,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 111,
+      "target": "Royal Sente? Surely it hasn't…"
+    },
+    {
+      "line": 110,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 112,
+      "target": "…"
+    },
+    {
+      "line": 111,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 113,
+      "target": "Fallen to the Crawlers…?"
+    },
+    {
+      "line": 112,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 114,
+      "target": "That glorious seat of learning, the central school of Elmenas,"
+    },
+    {
+      "line": 113,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 115,
+      "target": "Royal Sente, has sunk into the inky dark below…"
+    },
+    {
+      "line": 114,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 116,
+      "target": "Master Orphe and Master Sylvis, too…"
+    },
+    {
+      "line": 115,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 117,
+      "target": "…"
+    },
+    {
+      "line": 116,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 118,
+      "target": "Together with the guardians of Elmenas,"
+    },
+    {
+      "line": 117,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 119,
+      "target": "some set forth into chaos, and others"
+    },
+    {
+      "line": 118,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 120,
+      "target": "into a world gone astray."
+    },
+    {
+      "line": 119,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 121,
+      "target": "…"
+    },
+    {
+      "line": 120,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 122,
+      "target": "And they haven't come back…"
+    },
+    {
+      "line": 121,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 123,
+      "target": "Is that what you're telling me, Palmyra?"
+    },
+    {
+      "line": 122,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 124,
+      "target": "…"
+    },
+    {
+      "line": 123,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 125,
+      "target": "Elmenas, holy ground where the greatest sages gathered."
+    },
+    {
+      "line": 124,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 126,
+      "target": "You mean to tell me chaos has swallowed up its school?"
+    },
+    {
+      "line": 125,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 127,
+      "target": "That…"
+    },
+    {
+      "line": 126,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 128,
+      "target": "is the truth of it."
+    },
+    {
+      "line": 127,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 129,
+      "target": "However desperately I wish I could believe otherwise."
+    },
+    {
+      "line": 128,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 130,
+      "target": "I am so…"
+    },
+    {
+      "line": 129,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 131,
+      "target": "so very sorry…"
+    },
+    {
+      "line": 130,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 132,
+      "target": "Palmyra…"
+    },
+    {
+      "line": 131,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 133,
+      "target": "…When I think of you, I wonder whether, back then,"
+    },
+    {
+      "line": 132,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 134,
+      "target": "I could have done more…"
+    },
+    {
+      "line": 133,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 135,
+      "target": "Did I truly do all I could?"
+    },
+    {
+      "line": 134,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 136,
+      "target": "Did I give it everything I had, heart and soul? Did I…!"
+    },
+    {
+      "line": 135,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 137,
+      "target": "…It's all right, Palmyra."
+    },
+    {
+      "line": 136,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 138,
+      "target": "But…"
+    },
+    {
+      "line": 137,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 139,
+      "target": "Those whose names were graven on the Shield of Purity are scattered…"
+    },
+    {
+      "line": 138,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 140,
+      "target": "What's done is done."
+    },
+    {
+      "line": 139,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 141,
+      "target": "We can begin again."
+    },
+    {
+      "line": 140,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 142,
+      "target": "That's all there is to it."
+    },
+    {
+      "line": 141,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 143,
+      "target": "…"
+    },
+    {
+      "line": 142,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 144,
+      "target": "Thank you."
+    },
+    {
+      "line": 143,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 145,
+      "target": "…!!"
+    },
+    {
+      "line": 144,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 146,
+      "target": "That precious flame, so dear to us, burns again."
+    },
+    {
+      "line": 145,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 147,
+      "target": "Here you are, then,"
+    },
+    {
+      "line": 146,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 148,
+      "target": "standing before us at last."
+    },
+    {
+      "line": 147,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 149,
+      "target": "…"
+    },
+    {
+      "line": 148,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 150,
+      "target": "Father…"
+    },
+    {
+      "line": 149,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 151,
+      "target": "How splendidly you've grown."
+    },
+    {
+      "line": 150,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 152,
+      "target": "…"
+    },
+    {
+      "line": 151,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 153,
+      "target": "M-Master…"
+    },
+    {
+      "line": 152,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 154,
+      "target": "What a blessing this is."
+    },
+    {
+      "line": 153,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 155,
+      "target": "…"
+    },
+    {
+      "line": 154,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 156,
+      "target": "I've come…"
+    },
+    {
+      "line": 155,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 157,
+      "target": "I've come home."
+    },
+    {
+      "line": 156,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 158,
+      "target": "My dear, gifted pupil."
+    },
+    {
+      "line": 157,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 159,
+      "target": "How good it is to look upon you once more."
+    },
+    {
+      "line": 158,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 160,
+      "target": "…"
+    },
+    {
+      "line": 159,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 161,
+      "target": "The baton of the Four Great Schools weighs heavy on these old bones."
+    },
+    {
+      "line": 160,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 162,
+      "target": "And yet, so long as a single light of hope"
+    },
+    {
+      "line": 161,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 163,
+      "target": "burned in Innocentia, I could not lay it down."
+    },
+    {
+      "line": 162,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 164,
+      "target": "Romanova put his trust in you when he left it in my keeping."
+    },
+    {
+      "line": 163,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 165,
+      "target": "When I thought of that, I could not let it go."
+    },
+    {
+      "line": 164,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 166,
+      "target": "Master…"
+    },
+    {
+      "line": 165,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 167,
+      "target": "Will you accept it…?"
+    },
+    {
+      "line": 166,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 168,
+      "target": "The title of guide."
+    },
+    {
+      "line": 167,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 169,
+      "target": "No…"
+    },
+    {
+      "line": 168,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 170,
+      "target": "I cannot accept it."
+    },
+    {
+      "line": 169,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 171,
+      "target": "…!"
+    },
+    {
+      "line": 170,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 172,
+      "target": "…"
+    },
+    {
+      "line": 171,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 173,
+      "target": "…"
+    },
+    {
+      "line": 172,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 174,
+      "target": "I shall only hold it in trust."
+    },
+    {
+      "line": 173,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 175,
+      "target": "Until Orphe returns."
+    },
+    {
+      "line": 174,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 176,
+      "target": "…Each day I waited felt a thousand autumns long."
+    },
+    {
+      "line": 175,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 177,
+      "target": "I have heard your answer, and I shall remember it."
+    },
+    {
+      "line": 176,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 178,
+      "target": "And you, Master…"
+    },
+    {
+      "line": 177,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 179,
+      "target": "I've asked so much of you."
+    },
+    {
+      "line": 178,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 180,
+      "target": "Ah, you are too kind to an old man."
+    },
+    {
+      "line": 179,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 181,
+      "target": "If anyone deserves your thanks,"
+    },
+    {
+      "line": 180,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 182,
+      "target": "it is these children."
+    },
+    {
+      "line": 181,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 183,
+      "target": "Come now, both of you. Come here."
+    },
+    {
+      "line": 182,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 184,
+      "target": "…"
+    },
+    {
+      "line": 183,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 185,
+      "target": "Yes, Grandmaster…"
+    },
+    {
+      "line": 184,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 186,
+      "target": "Yes."
+    },
+    {
+      "line": 185,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 187,
+      "target": "You two…"
+    },
+    {
+      "line": 186,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 188,
+      "target": "You made it."
+    },
+    {
+      "line": 187,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 189,
+      "target": "You're both safe."
+    },
+    {
+      "line": 188,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 190,
+      "target": "…Thank goodness."
+    },
+    {
+      "line": 189,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 191,
+      "target": "…"
+    },
+    {
+      "line": 190,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 192,
+      "target": "So you're the one…"
+    },
+    {
+      "line": 191,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 193,
+      "target": "Whose name heads the roll of the Shield of Purity…"
+    },
+    {
+      "line": 192,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 194,
+      "target": "Who went on that long, long journey…"
+    },
+    {
+      "line": 193,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 195,
+      "target": "…You're Cecilis, aren't you?"
+    },
+    {
+      "line": 194,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 196,
+      "target": "Your eyes are every bit as lovely as I imagined."
+    },
+    {
+      "line": 195,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 197,
+      "target": "Oh…"
+    },
+    {
+      "line": 196,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 198,
+      "target": "I… I've always…"
+    },
+    {
+      "line": 197,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 199,
+      "target": "I've wanted so much to meet you…"
+    },
+    {
+      "line": 198,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 200,
+      "target": "For as long as I can remember."
+    },
+    {
+      "line": 199,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 201,
+      "target": "Yes."
+    },
+    {
+      "line": 200,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 202,
+      "target": "From the moment I decided to return to Elmenas,"
+    },
+    {
+      "line": 201,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 203,
+      "target": "I've wanted to meet you, too."
+    },
+    {
+      "line": 202,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 204,
+      "target": "Master…"
+    },
+    {
+      "line": 203,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 205,
+      "target": "It took courage to come all this way. You did well to get here safely."
+    },
+    {
+      "line": 204,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 206,
+      "target": "That alone is something to be proud of."
+    },
+    {
+      "line": 205,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 207,
+      "target": "Th-th-thank you so much…!"
+    },
+    {
+      "line": 206,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 208,
+      "target": "I'm glad we met."
+    },
+    {
+      "line": 207,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 209,
+      "target": "…So am I!"
+    },
+    {
+      "line": 208,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 210,
+      "target": "And you must be Ilion."
+    },
+    {
+      "line": 209,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 211,
+      "target": "Ilion Vinat."
+    },
+    {
+      "line": 210,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 212,
+      "target": "…"
+    },
+    {
+      "line": 211,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 213,
+      "target": "It's a pleasure to meet you…!"
+    },
+    {
+      "line": 212,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 214,
+      "target": "The pleasure is mine."
+    },
+    {
+      "line": 213,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 215,
+      "target": "I, um, I…"
+    },
+    {
+      "line": 214,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 216,
+      "target": "…"
+    },
+    {
+      "line": 215,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 217,
+      "target": "I… I…"
+    },
+    {
+      "line": 216,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 218,
+      "target": "…Let's do our best, together."
+    },
+    {
+      "line": 217,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 219,
+      "target": "…Yes."
+    },
+    {
+      "line": 218,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 220,
+      "target": "I'll do my best to learn from you…!"
+    },
+    {
+      "line": 219,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 221,
+      "target": "…"
+    },
+    {
+      "line": 220,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 222,
+      "target": "…"
+    },
+    {
+      "line": 221,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 223,
+      "target": "It's all right, Palmyra."
+    },
+    {
+      "line": 222,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 224,
+      "target": "These children are here."
+    },
+    {
+      "line": 223,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 225,
+      "target": "I have you beside me."
+    },
+    {
+      "line": 224,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 226,
+      "target": "And our old master is with us, too."
+    },
+    {
+      "line": 225,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 227,
+      "target": "The Shield of Purity still stands."
+    },
+    {
+      "line": 226,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 228,
+      "target": "…Yes."
+    },
+    {
+      "line": 227,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 229,
+      "target": "…"
+    },
+    {
+      "line": 228,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 230,
+      "target": "Well said, indeed."
+    },
+    {
+      "line": 229,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 231,
+      "target": "…"
+    },
+    {
+      "line": 230,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 232,
+      "target": "Master…"
+    },
+    {
+      "line": 231,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 233,
+      "target": "Let us join our hearts as one."
+    },
+    {
+      "line": 232,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 234,
+      "target": "Under your guidance."
+    },
+    {
+      "line": 233,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 235,
+      "target": "…"
+    },
+    {
+      "line": 234,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 236,
+      "target": "…"
+    },
+    {
+      "line": 235,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 237,
+      "target": "…"
+    },
+    {
+      "line": 236,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 238,
+      "target": "I give thanks to the noble Wings of the Heavens."
+    },
+    {
+      "line": 237,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 239,
+      "target": "O child who dwells at the world's farthest bound."
+    },
+    {
+      "line": 238,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 240,
+      "target": "O spirit whose eyes are clear."
+    },
+    {
+      "line": 239,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 241,
+      "target": "Across the ages, I now fulfill my vow."
+    },
+    {
+      "line": 240,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 242,
+      "target": "…"
+    },
+    {
+      "line": 241,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 243,
+      "target": "From beyond the clear skies on high."
+    },
+    {
+      "line": 242,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 244,
+      "target": "From the dim depths of the sea."
+    },
+    {
+      "line": 243,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 245,
+      "target": "…"
+    },
+    {
+      "line": 244,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 246,
+      "target": "By all that I hold true."
+    },
+    {
+      "line": 245,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 247,
+      "target": "However endless,"
+    },
+    {
+      "line": 246,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 248,
+      "target": "however hard the road may be."
+    },
+    {
+      "line": 247,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 249,
+      "target": "I vow to be a shield to guard my homeland."
+    },
+    {
+      "line": 248,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 250,
+      "target": "To strive for this, and see it through."
+    },
+    {
+      "line": 249,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 251,
+      "target": "…"
+    },
+    {
+      "line": 250,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 252,
+      "target": "Let us have faith."
+    },
+    {
+      "line": 251,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 253,
+      "target": "By the spirit that dwells in the school at the world's farthest bound…"
+    },
+    {
+      "line": 252,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 254,
+      "target": "May this vow endure forever."
+    },
+    {
+      "line": 253,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 255,
+      "target": "From the depths of my heart…"
+    },
+    {
+      "line": 254,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 256,
+      "target": "For your return,"
+    },
+    {
+      "line": 255,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 257,
+      "target": "for the hand you have held out to save us…"
+    },
+    {
+      "line": 256,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 258,
+      "target": "I give you my deepest thanks."
+    }
+  ]
+}

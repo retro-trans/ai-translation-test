@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Translation Test | Comparisons</title>
+<style>
+:root { color-scheme: light dark; --bg:#f4f3ed; --panel:#fffef8; --ink:#212c29; --muted:#4c625b; --line:#d4ded6; --band:#e5eee4; --head:#23463d; --head-ink:#fff; --link:#1c624b; --focus:#457a65; }
+@media (prefers-color-scheme: dark) { :root { --bg:#171e1b; --panel:#202a26; --ink:#edf1eb; --muted:#b4c7bf; --line:#41524b; --band:#293c34; --head:#305044; --link:#a6e0c2; --focus:#9bd3b6; } }
+* { box-sizing:border-box; }
+html, body { height:100%; }
+body { margin:0; display:flex; flex-direction:column; background:var(--bg); color:var(--ink); font:16px/1.5 "Segoe UI",system-ui,sans-serif; }
+header { display:flex; flex-wrap:wrap; align-items:flex-end; gap:.9rem 2.2rem; padding:1rem clamp(16px,3vw,48px); background:var(--panel); border-bottom:1px solid var(--line); }
+h1 { margin:0; font-size:1.35rem; line-height:1.2; }
+h1 span { display:block; color:var(--muted); font-size:.85rem; font-weight:400; margin-top:.2rem; }
+fieldset { border:0; margin:0; padding:0; min-width:0; }
+legend { padding:0; margin-bottom:.35rem; color:var(--muted); font-size:.75rem; letter-spacing:.06em; text-transform:uppercase; }
+.seg { display:inline-flex; flex-wrap:wrap; border:1px solid var(--line); border-radius:6px; overflow:hidden; }
+.seg label { position:relative; }
+.seg input { position:absolute; inset:0; opacity:0; margin:0; cursor:pointer; }
+.seg span { display:block; padding:.4rem .95rem; border-inline-start:1px solid var(--line); line-height:1.25; }
+.seg label:first-child span { border-inline-start:0; }
+.seg small { display:block; color:var(--muted); font-size:.75rem; }
+.seg input:checked + span { background:var(--head); color:var(--head-ink); }
+.seg input:checked + span small { color:inherit; opacity:.8; }
+.seg input:focus-visible + span { outline:2px solid var(--focus); outline-offset:-3px; }
+.seg input:disabled { cursor:not-allowed; }
+.seg input:disabled + span { opacity:.45; }
+.open { margin-inline-start:auto; align-self:center; color:var(--link); font-size:.9rem; text-underline-offset:.18em; }
+iframe { flex:1; width:100%; border:0; background:var(--bg); }
+.open.about + .open { margin-inline-start:0; }
+</style>
+</head>
+<body>
+<header>
+<h1>Translation comparisons<span>Japanese source beside each model's English</span></h1>
+<form id="picker" class="pickers" style="display:contents">
+<fieldset><legend>Script</legend><div class="seg">
+<label><input type="radio" name="script" value="cross-hermit" checked><span>Cross Hermit<small>Letter and first dialogue</small></span></label>
+<label><input type="radio" name="script" value="ikusa-megami-verita-sp3904"><span>Ikusa Megami Verita<small>Scene SP3904</small></span></label>
+<label><input type="radio" name="script" value="srw4-stage38-41"><span>Super Robot Wars 4<small>Stages 38–41, with human reference</small></span></label>
+</div></fieldset>
+<fieldset><legend>Run</legend><div class="seg">
+<label><input type="radio" name="run" value="non-pipeline" checked><span>Non-pipeline</span></label>
+<label><input type="radio" name="run" value="pipeline"><span>Pipeline</span></label>
+</div></fieldset>
+</form>
+<a class="open about" href="pipeline.html" target="view">What is the pipeline?</a>
+<a class="open" id="open" href="cross-hermit-non-pipeline.html" target="_blank" rel="noopener">Open on its own page ↗</a>
+</header>
+<iframe id="view" name="view" src="cross-hermit-non-pipeline.html" title="Comparison"></iframe>
+<script type="application/json" id="pages">{"cross-hermit": {"title": "Cross Hermit", "modes": {"non-pipeline": "cross-hermit-non-pipeline.html", "pipeline": "cross-hermit-pipeline.html"}}, "ikusa-megami-verita-sp3904": {"title": "Ikusa Megami Verita", "modes": {"non-pipeline": "ikusa-megami-verita-sp3904-non-pipeline.html", "pipeline": "ikusa-megami-verita-sp3904-pipeline.html"}}, "srw4-stage38-41": {"title": "Super Robot Wars 4", "modes": {"non-pipeline": "srw4-stage38-41-non-pipeline.html", "pipeline": "srw4-stage38-41-pipeline.html"}}}</script>
+<script>
+(() => {
+  const pages = JSON.parse(document.getElementById('pages').textContent);
+  const form = document.getElementById('picker');
+  const frame = document.getElementById('view');
+  const open = document.getElementById('open');
+  function show() {
+    const project = form.elements.script.value;
+    const modes = pages[project].modes;
+    for (const r of form.elements.run) r.disabled = !modes[r.value];
+    if (!modes[form.elements.run.value]) {
+      const first = [...form.elements.run].find(r => !r.disabled);
+      if (first) first.checked = true;
+    }
+    const mode = form.elements.run.value;
+    const file = modes[mode];
+    if (frame.getAttribute('src') !== file) frame.src = file;
+    frame.title = pages[project].title + ', ' + mode + ' comparison';
+    open.href = file;
+    try { history.replaceState(null, '', '#' + project + '/' + mode); } catch (e) {}
+  }
+  const [project, mode] = decodeURIComponent(location.hash.slice(1)).split('/');
+  if (pages[project]) form.elements.script.value = project;
+  if (mode) form.elements.run.value = mode;
+  form.addEventListener('change', show);
+  show();
+})();
+</script>
+</body>
+</html>

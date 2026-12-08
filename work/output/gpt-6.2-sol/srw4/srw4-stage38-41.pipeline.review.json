@@ -1,0 +1,1411 @@
+{
+  "draft_review": [
+    {
+      "first_line": 1,
+      "last_line": 80,
+      "rows_examined": 80,
+      "decisions": [
+        {
+          "line": 2,
+          "note": "Kept the rival's hesitation inside the sentence and avoided fixing a gender."
+        },
+        {
+          "line": 47,
+          "note": "Read the apologetic acknowledgment as Quattro replying to Duke before addressing Gilliam."
+        },
+        {
+          "line": 49,
+          "note": "Used survival language inclusive of the group, since getting Gilliam through and bringing help back both matter."
+        },
+        {
+          "lines": [
+            69,
+            70,
+            74
+          ],
+          "note": "Captain is the gloss for both Bright's old rank and shipboard title. Bright's reply mirrors Quattro's correction, while Quattro resumes using Captain as a title in 74."
+        }
+      ],
+      "uncertainties": [
+        {
+          "lines": [
+            23,
+            33
+          ],
+          "note": "The lines do not identify whom Garrison is addressing. Preserved the references to the Institute and the Getter Team."
+        },
+        {
+          "lines": [
+            48,
+            59,
+            67
+          ],
+          "note": "Kept the interrupted objection and the unfinished thoughts without supplying an outcome."
+        },
+        {
+          "line": 61,
+          "note": "Duke's startled outcry has no stated cause within the box."
+        },
+        {
+          "line": 65,
+          "note": "Read Duke's shout as greeting the arriving force, without naming an individual."
+        }
+      ]
+    },
+    {
+      "first_line": 81,
+      "last_line": 160,
+      "rows_examined": 80,
+      "decisions": [
+        {
+          "lines": [
+            85,
+            93,
+            94,
+            98,
+            102
+          ],
+          "note": "Preserved unfinished thoughts, trailing speech and silence without supplying missing outcomes. Bright's slip back to Lieutenant at 103 mirrors Amuro's title at 89."
+        },
+        {
+          "lines": [
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            114,
+            115,
+            116,
+            117,
+            118
+          ],
+          "note": "Varied Dad, the old man and Father plus phrasing and hesitations to reflect distinct voices. Kept the time-since-last-visit remarks impersonal."
+        },
+        {
+          "lines": [
+            119,
+            120,
+            121,
+            122,
+            123,
+            124
+          ],
+          "note": "Used future father-in-law to preserve the implicit courtship joke, with a drawn-out delivery in the coy version and a quick retort in the breezy version."
+        },
+        {
+          "lines": [
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142
+          ],
+          "note": "Retained distinct rival attitudes and the player/Akira aside, using the label assigned to 洸 in the glossary."
+        },
+        {
+          "lines": [
+            113,
+            132
+          ],
+          "note": "Used the literal glossary en value Ryoma (Ryo) in the speaker label."
+        },
+        {
+          "lines": [
+            153,
+            154,
+            155,
+            156,
+            157
+          ],
+          "note": "Kept the Engineer as the speaker delivering the father's message and retained the pause. Used Warehouse 3 for the numbered storage building."
+        }
+      ],
+      "uncertainties": [
+        {
+          "lines": [
+            109,
+            110
+          ],
+          "note": "No exact person or elapsed time is stated. In 110 the repeated syllable reads as hesitation or a brief laugh."
+        },
+        {
+          "lines": [
+            129,
+            145
+          ],
+          "note": "Japanese leaves the count of Aura Battlers unstated. The English uses a team-level plural, with the action around Billbine confirming at least that unit."
+        }
+      ]
+    },
+    {
+      "first_line": 161,
+      "last_line": 200,
+      "rows_examined": 40,
+      "decisions": [
+        {
+          "lines": [
+            163,
+            164
+          ],
+          "note": "Banjo tells Sho to rest, and Sho insists he will sortie after the refit. The hardware being swapped is unstated in 164."
+        },
+        {
+          "lines": [
+            167,
+            168,
+            169,
+            170
+          ],
+          "note": "Hyoma uses mock courtesy. The player replies in polite, casual, and cutesy versions respectively, all with the same breezy commitment to head out."
+        },
+        {
+          "lines": [
+            171
+          ],
+          "note": "Used the exact benchmark speaker label Ryoma (Ryo), and rendered Dragon as the direct address suggested by the inverted word order."
+        },
+        {
+          "lines": [
+            175,
+            177,
+            178,
+            179,
+            181
+          ],
+          "note": "Sho trails off mid-deduction in 175. At first he describes the Leprechaun's apparent size, while Jeryll talks about enemies looking small. The characters subsequently establish its actual growth."
+        },
+        {
+          "lines": [
+            182,
+            184
+          ],
+          "note": "Preserved Marvel's unfinished conditional and Sho's trailing hypothetical. In 184, being consumed by an aura of hatred uses the first-person speaker identified immediately before the conditional."
+        },
+        {
+          "lines": [
+            188,
+            192,
+            193,
+            194,
+            196
+          ],
+          "note": "Kept the first reference to the scheduled time general. The existing three-hour projection was to the point of no return, and the new concern is greater acceleration, which Keiko connects to difficulty stopping the colony."
+        },
+        {
+          "lines": [
+            198,
+            199
+          ],
+          "note": "Preserved Nina's recognition pause and Kou's abbreviated question, which does not identify the specific explanation he wants."
+        }
+      ],
+      "uncertainties": [
+        {
+          "lines": [
+            164
+          ],
+          "note": "The equipment swap is unnamed in this box. 'The refit' preserves the reference without specifying its parts."
+        },
+        {
+          "lines": [
+            171
+          ],
+          "note": "The returning Dragon could be addressed or spoken about. Its placement after a pause-like inversion suits Ryoma greeting it here."
+        },
+        {
+          "lines": [
+            194
+          ],
+          "note": "Bright voices the possibility of a calculation error as an elliptical thought. The hesitation remains in English."
+        },
+        {
+          "lines": [
+            199
+          ],
+          "note": "Kou's 'Why!?' could ask why Gato is present or why he is on the opposing side."
+        }
+      ]
+    }
+  ],
+  "draft_name_fixes": [],
+  "review": {
+    "accuracy": {
+      "rows_examined": 200,
+      "edits": [
+        {
+          "line": 1,
+          "reason": "Restore the reported system state and Fa's own countdown action."
+        },
+        {
+          "line": 3,
+          "reason": "Restore the bridge report's subject and retain the trajectory correction."
+        },
+        {
+          "line": 5,
+          "reason": "Shinobu sounds weary, and the question concerns the size of the force."
+        },
+        {
+          "line": 17,
+          "reason": "Sho is identifying the forces in front of him."
+        },
+        {
+          "line": 28,
+          "reason": "Restore Yazan as the subject; the source of his information remains unstated."
+        },
+        {
+          "line": 31,
+          "reason": "Kamille protests the unilateral demand rather than questioning Jamaican's identity or status."
+        },
+        {
+          "line": 39,
+          "reason": "The source does not identify whose jamming it is, and Torres leaves his reservation explicit but unfinished."
+        },
+        {
+          "line": 40,
+          "reason": "Bright says their ability to track the enemy is compromised, without claiming they have no information at all."
+        },
+        {
+          "line": 49,
+          "reason": "Keep the survival beneficiary open while still stating who is supposed to go."
+        },
+        {
+          "line": 61,
+          "reason": "Preserve a startled reaction to a setback without making Duke ask a question."
+        },
+        {
+          "line": 62,
+          "reason": "Quattro is coming to a rueful conclusion, not asking his allies for an answer."
+        },
+        {
+          "line": 65,
+          "reason": "Keep Duke's recognition and avoid adding a separate claim about arrival on time."
+        },
+        {
+          "line": 69,
+          "reason": "Use the surname to suggest military address before Quattro switches to Bright's shipboard title at 74. Captain is fixed for both Japanese titles in the glossary."
+        },
+        {
+          "line": 75,
+          "reason": "Restore Rakan's rebuke that Mashymre should just ask for help."
+        },
+        {
+          "line": 80,
+          "reason": "Avoid assigning a specific group of listeners to Koji's previous remark."
+        },
+        {
+          "line": 92,
+          "reason": "Preserve Bright's repeated rank and name, and the idea of Blex taking part."
+        },
+        {
+          "line": 93,
+          "reason": "Distinguish proposing and championing the AEUG from a claim of formally founding it."
+        },
+        {
+          "line": 99,
+          "reason": "Keep the gendered jab and Kappei's criticism of Quattro's indecision."
+        },
+        {
+          "line": 106,
+          "reason": "This is a colloquial, feminine-inflected branch without an unusually formal health inquiry."
+        },
+        {
+          "line": 107,
+          "reason": "Restore the player as the subject while retaining the casual term for their father."
+        },
+        {
+          "line": 108,
+          "reason": "Keep the polite family title and the source's wondering rather than turning it into a wish."
+        },
+        {
+          "line": 110,
+          "reason": "The initial kana is a stammer, not a chuckle."
+        },
+        {
+          "line": 117,
+          "reason": "Preserve the affectation at both ends of this protagonist variant."
+        },
+        {
+          "line": 118,
+          "reason": "The idiom means to put in an appearance, not to grant the father a chance to see the speaker."
+        },
+        {
+          "line": 127,
+          "reason": "Sho volunteers to go with Banjo from the same location."
+        },
+        {
+          "line": 128,
+          "reason": "Restore Cham's established intention to go along."
+        },
+        {
+          "line": 139,
+          "reason": "Keep the rival's cutesy drawl and present the remark as personal distress."
+        },
+        {
+          "line": 142,
+          "reason": "The rival invokes duty, without specifying orders from another person."
+        },
+        {
+          "line": 148,
+          "reason": "The protagonist confirms an expectation about their father, instead of simply acknowledging news."
+        },
+        {
+          "line": 149,
+          "reason": "The protagonist is replying to the engineer about Dad, who is still in his lab."
+        },
+        {
+          "line": 151,
+          "reason": "Retain the player's prior expectation and the drawn-out register."
+        },
+        {
+          "line": 152,
+          "reason": "Restore the father as subject and the verb in the second thought."
+        },
+        {
+          "line": 155,
+          "reason": "Keep the father's directly quoted address embedded in the engineer's report and the causal order of his explanation."
+        },
+        {
+          "line": 167,
+          "reason": "Hyoma mocks Juuma directly and casually offers to humor the opposition, without suggesting exercises or hard fighting."
+        },
+        {
+          "line": 169,
+          "reason": "The casual agreement does not amount to emphatic reassurance."
+        },
+        {
+          "line": 171,
+          "reason": "Ryoma comments on the Dragon's return rather than addressing it as a listener."
+        },
+        {
+          "line": 182,
+          "reason": "Keep Marvel's conditional open and avoid imposing a definite controller on the observation."
+        },
+        {
+          "line": 184,
+          "reason": "Remove the added implication that Sho would willingly let it happen."
+        },
+        {
+          "line": 194,
+          "reason": "Restore Bright's tentative question and preserve his concern."
+        }
+      ],
+      "name_fixes": [],
+      "uncertainties": [
+        {
+          "lines": [
+            23,
+            33
+          ],
+          "note": "The addressees are unstated. The Institute and Getter Team are established elsewhere; the text does not identify everyone present in these boxes."
+        },
+        {
+          "lines": [
+            48,
+            49
+          ],
+          "note": "Gilliam's objection stops mid-sentence. The survival rationale could mean his personal odds, the remaining party's odds through rescue, or both; the revised impersonal survival phrase leaves the beneficiary open."
+        },
+        {
+          "lines": [
+            59,
+            61,
+            62,
+            67,
+            85,
+            93
+          ],
+          "note": "Conditional battle events and conversational interruptions are interleaved. The precise immediate setback in 59 and 61 and the missing conclusions in 59, 67, 85 and 93 remain unstated. Line 59 intentionally leaves the unfinished clause's subject and verb unprovided."
+        },
+        {
+          "lines": [
+            69,
+            74
+          ],
+          "note": "The Japanese distinguishes Bright's former military rank from the shipboard title. The glossary prescribes Captain for both. Using the surname with the rank at 69 and the given name with the shipboard title at 74 leaves an audible distinction in address; the rank itself still has the same English form."
+        },
+        {
+          "lines": [
+            109,
+            110
+          ],
+          "note": "It has been a long time, but precisely which encounter or visit the player is measuring from is unstated. The alternate branches differ by the stammer."
+        },
+        {
+          "lines": [
+            120,
+            124
+          ],
+          "note": "The immediate conversation supports wanting to come and the future father-in-law joke. The first line could be a more open challenge; the second repeats the title from the previous box to make its target clear."
+        },
+        {
+          "lines": [
+            136,
+            138
+          ],
+          "note": "The player reacts with a chill after the rival's line. The script does not establish that the protagonist literally heard the rival."
+        },
+        {
+          "lines": [
+            159,
+            164
+          ],
+          "note": "Broad repair context is clear; the exact hardware being discussed or exchanged remains unnamed."
+        },
+        {
+          "lines": [
+            182
+          ],
+          "note": "Marvel's passive clause intentionally does not identify who loses control. The conditional remains unfinished and can stand on its own before Sho's response."
+        },
+        {
+          "lines": [
+            199
+          ],
+          "note": "Kou's why could refer to Gato's presence, allegiance, or both. The short exclamatory question intentionally leaves both the propositional subject and verb implicit."
+        },
+        {
+          "lines": [
+            167
+          ],
+          "note": "Hyoma could be speaking on behalf of the whole team. The revised line selects Hyoma, the speaker and combat pilot, for his taunt without asserting everyone will join in."
+        }
+      ],
+      "follow_up": [
+        {
+          "lines": [
+            4,
+            16,
+            29,
+            52,
+            55,
+            60,
+            65,
+            72,
+            98,
+            126,
+            143,
+            154,
+            156,
+            175,
+            198,
+            199
+          ],
+          "note": "Deliberate elliptical conditions, recognition cries, silence, exclamations, echoed words or interruptions remain. The edited 65 restores the finite recognition clause. The opening recognition fragment in 175 precedes an explicit question, and 198 already supplies 'It can't be'."
+        },
+        {
+          "lines": [
+            6,
+            9,
+            11,
+            15,
+            38,
+            41,
+            52,
+            58,
+            75,
+            78,
+            81,
+            87,
+            102,
+            129,
+            132,
+            139,
+            169,
+            174,
+            180,
+            188,
+            190,
+            192,
+            193,
+            195
+          ],
+          "note": "Where the source omits conversational actors like the reporting bridge crew, the addressed pilot, recognizable opponents, or Institute technicians, the running English supplies subjects or uses ordinary English imperatives, greetings, or conventional acknowledgment where appropriate. Specific individual technicians and the individual who first spotted the colony are not named in the source."
+        }
+      ]
+    },
+    "editorial": {
+      "rows_examined": 200,
+      "edits": [
+        {
+          "line": 7,
+          "reason": "A confirmation tag makes Kou's spontaneous exclamation sound as though he's polling the crew."
+        },
+        {
+          "line": 15,
+          "reason": "Completes the bridge command and aligns it with the same command in row 192."
+        },
+        {
+          "line": 21,
+          "reason": "Fei is asking for Allen's impressions of the controls and Allen's next line gives a pilot's evaluation, so an idiomatic cockpit question fits the exchange."
+        },
+        {
+          "line": 22,
+          "reason": "Removes the clumsy phrasing around Sho's piloting habits and keeps Allen's appraisal of the machine."
+        },
+        {
+          "line": 35,
+          "reason": "Removes the awkward compound and keeps the converter as the example of extensive tampering."
+        },
+        {
+          "line": 49,
+          "reason": "Recasts the stiff survival construction as an explicit explanation of Quattro's order."
+        },
+        {
+          "line": 54,
+          "reason": "Tightens the immediate tactical reaction while retaining the formal register."
+        },
+        {
+          "line": 62,
+          "reason": "Makes the deduction read as a spoken reaction rather than a briefing summary."
+        },
+        {
+          "line": 65,
+          "reason": "Uses a natural collective recognition on the group's arrival."
+        },
+        {
+          "line": 85,
+          "reason": "Removes the repeated now and preserves Bright's deliberately unfinished explanation."
+        },
+        {
+          "line": 86,
+          "reason": "Makes the practical offer sound direct and professional."
+        },
+        {
+          "line": 88,
+          "reason": "Moves the limiting idea into the opening and clears the dangling 'at least' in spoken English."
+        },
+        {
+          "line": 95,
+          "reason": "Resolves the awkward direct address in the second box."
+        },
+        {
+          "line": 99,
+          "reason": "The idiomatic rebuke preserves the blunt, gendered jab in a single natural outburst."
+        },
+        {
+          "line": 119,
+          "reason": "A repeated vowel reads as intentional drawl without suggesting a stutter or syllable break."
+        },
+        {
+          "line": 121,
+          "reason": "Carries the same cutesy drawl as row 119 into the punch line."
+        },
+        {
+          "line": 129,
+          "reason": "Drops a clunky reference to the institute staff already established in the scene and uses an idiomatic technical verb."
+        },
+        {
+          "line": 155,
+          "reason": "Avoids repeating 'He said' and carries the reported wording through the location."
+        },
+        {
+          "line": 157,
+          "reason": "Makes the engineer's quoted tease read naturally as a response to the warehouse question."
+        },
+        {
+          "line": 160,
+          "reason": "Substitutes the crew's tactical vocabulary for the stiff 'fighting power' construction."
+        },
+        {
+          "line": 165,
+          "reason": "Replaces an awkward literal construction with a direct threat in the same forceful register."
+        },
+        {
+          "line": 174,
+          "reason": "The shorter rhetorical taunt gives Jeryll's mockery its spoken bite."
+        },
+        {
+          "line": 178,
+          "reason": "Removes the stiff emphatic construction while preserving her derision and the size imagery."
+        },
+        {
+          "line": 179,
+          "reason": "Replaces the unnatural 'grown to giant size' with a spontaneous reaction while preserving the pause."
+        },
+        {
+          "line": 194,
+          "reason": "Gives Bright a natural expression of skepticism immediately after ordering a recalculation."
+        },
+        {
+          "line": 200,
+          "reason": "Uses a natural ship-to-unit hailing formula while preserving Gato's composed, formal introduction."
+        }
+      ],
+      "name_fixes": [],
+      "uncertainties": [
+        {
+          "lines": [
+            61
+          ],
+          "note": "Source combines alarm and surprise with ！？; verify whether the simple expletive preserves the interrupted realization in this alternate result."
+        },
+        {
+          "lines": [
+            74
+          ],
+          "note": "Captain Bright sounds marked, but the deliberate shift from rank (69) to shipboard address must survive. Left as established in groundwork."
+        },
+        {
+          "lines": [
+            164
+          ],
+          "note": "The hardware being changed remains unspecified, so the generic technical wording was retained."
+        }
+      ],
+      "follow_up": [
+        {
+          "lines": [
+            21,
+            35,
+            49,
+            65,
+            85,
+            155,
+            157,
+            160,
+            194,
+            200
+          ],
+          "note": "Please recheck these wording changes against the source before final proofreading, especially the collective survival rationale at 49, the incomplete rationale at 85, and the degree of certainty in the combat-strength prediction at 160."
+        },
+        {
+          "lines": [
+            56
+          ],
+          "note": "Please review whether 'only the Red Comet could have pulled that off' inserts exclusivity into Mashymre's acknowledgment (さすがは赤い彗星). No editorial override applied."
+        },
+        {
+          "lines": [
+            182
+          ],
+          "note": "Please review whether 'hatred drives it to its limit' asserts causation where the source instead describes swollen aura power already characterized by hatred. Preserve the conditional trailing sentence."
+        }
+      ]
+    },
+    "recheck": {
+      "rows_examined": 29,
+      "edits": [
+        {
+          "line": 21,
+          "reason": "Fei asks for Allen's overall impression after piloting it. The editorial wording narrows that to handling."
+        },
+        {
+          "line": 22,
+          "reason": "Allen says traces of Sho's particular piloting habits remain and that fine-tuning is necessary."
+        },
+        {
+          "line": 35,
+          "reason": "The Aura Converter is an example of the work done. The source gives no sequence or starting point."
+        },
+        {
+          "line": 49,
+          "reason": "The scene favors a collective reading, and the source explicitly frames the choice in terms of survival."
+        },
+        {
+          "line": 56,
+          "reason": "Mashymre recognizes that the feat lives up to the Red Comet's reputation. He makes no claim that nobody else could do it."
+        },
+        {
+          "line": 62,
+          "reason": "The question marker leaves Quattro's first thought as an unsettled realization."
+        },
+        {
+          "line": 65,
+          "reason": "Restore Duke's warm acknowledgment of the people arriving. The source deliberately uses a name followed by a collective address."
+        },
+        {
+          "line": 85,
+          "reason": "Bright says this is their only option under current circumstances, and the source leaves the sentence trailing."
+        },
+        {
+          "line": 88,
+          "reason": "Restore the qualification and Quattro's description of Londo Bell as comrades, which Gilliam quotes back to him in row 97."
+        },
+        {
+          "line": 124,
+          "reason": "The player indignantly rejects the rival's future-in-law claim in this alternate branch. The rhetorical question makes that rejection clear."
+        },
+        {
+          "line": 155,
+          "reason": "The engineer relays where the father says he left the gift. 'Apparently' can make the location sound like an uncertain inference."
+        },
+        {
+          "line": 157,
+          "reason": "The engineer relays the father's playful invitation to discover the gift by looking. Banjo immediately suggests going to see it."
+        },
+        {
+          "line": 160,
+          "reason": "Banjo tentatively expects the refit to reduce concern over how much combat strength they might lose."
+        },
+        {
+          "line": 165,
+          "reason": "The threat explicitly invokes the previous battle, which Koji recognizes in the following row."
+        },
+        {
+          "line": 179,
+          "reason": "Marvel asks whether it has truly transformed into a giant. The editorial version makes it a question of degree."
+        },
+        {
+          "line": 182,
+          "reason": "Marvel tentatively links the transformation to hate-filled aura power swelling to its limit and becoming uncontrollable. The conditional trails off without assigning the transformation an explicit subject."
+        },
+        {
+          "line": 194,
+          "reason": "Bright expresses concern about a possible calculation error. The editorial wording suggests he has independently noticed a discrepancy."
+        },
+        {
+          "line": 200,
+          "reason": "Restore an established radio call with the formal address sustained through Gato's introduction."
+        }
+      ],
+      "name_fixes": [],
+      "uncertainties": [
+        {
+          "lines": [
+            49
+          ],
+          "note": "Japanese leaves the beneficiaries of survival unstated. Gilliam's promise to bring back the main force and Quattro's concern about time favor collective survival."
+        },
+        {
+          "lines": [
+            65
+          ],
+          "note": "Duke may be hailing Londo Bell directly or reacting to their arrival. The collective exclamation preserves both readings and keeps his warmth."
+        },
+        {
+          "lines": [
+            182
+          ],
+          "note": "The transformation's grammatical subject is omitted. 'That's what happens' preserves the ambiguity over what takes the form. 'You' refers generically to whoever loses control of the aura power."
+        }
+      ],
+      "follow_up": []
+    },
+    "proofreading": {
+      "rows_examined": 200,
+      "edits": [
+        {
+          "line": 11,
+          "reason": "Mark the complete question with a question mark while preserving its trailing pause."
+        },
+        {
+          "line": 175,
+          "reason": "Use the three-period ellipsis established elsewhere in the script while preserving the original pauses."
+        },
+        {
+          "line": 177,
+          "reason": "Use the three-period ellipsis established elsewhere in the script while preserving the original pauses."
+        },
+        {
+          "line": 178,
+          "reason": "Use the three-period ellipsis established elsewhere in the script while preserving the original pauses."
+        },
+        {
+          "line": 181,
+          "reason": "Use the three-period ellipsis established elsewhere in the script while preserving the original pauses."
+        },
+        {
+          "line": 183,
+          "reason": "Use the three-period ellipsis established elsewhere in the script while preserving the original pauses."
+        },
+        {
+          "line": 186,
+          "reason": "Use the three-period ellipsis established elsewhere in the script while preserving the original pauses."
+        },
+        {
+          "line": 187,
+          "reason": "Use the three-period ellipsis established elsewhere in the script while preserving the original pauses."
+        },
+        {
+          "line": 193,
+          "reason": "Use the three-period ellipsis established elsewhere in the script while preserving the original pauses."
+        },
+        {
+          "line": 197,
+          "reason": "Use the three-period ellipsis established elsewhere in the script while preserving the original pauses."
+        },
+        {
+          "line": 198,
+          "reason": "Use the three-period ellipsis established elsewhere in the script while preserving the original pauses."
+        }
+      ],
+      "name_fixes": [],
+      "uncertainties": [],
+      "follow_up": []
+    }
+  },
+  "model": "gpt-6.2-sol",
+  "mode": "pipeline",
+  "source_language": "ja",
+  "target_language": "en",
+  "source_sha256": "b3d82619adb2a645b5b39eb4fb8eb9e88eed06b18350a0b613a0c548c3cfd2aa",
+  "glossary_sha256": "45f4e7f6fbe2cc362ef6f27d33d8287be84f4e4bdaf88b7feb1f46e290fb7bab",
+  "groundwork": {
+    "model": "gpt-6.2-sol",
+    "rows_examined": 200,
+    "glossary": "work/glossary/srw4-stage38-41.en.json",
+    "sources": [
+      "work/input/srw4-stage38-41.ja.json",
+      "https://srw.wiki.cre.jp/wiki/%E7%AC%AC4%E6%AC%A1%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E5%A4%A7%E6%88%A6",
+      "https://gcgx.games/srw4/birth.html",
+      "https://www.sunrise-inc.co.jp/international/work/detail.php?cid=39",
+      "https://roboken.sunrise-world.net/reference/detail/?id=1763",
+      "Character name list in the Japanese ROM (file offsets about 0x126400-0x127A00), decoded with tools/srw4_kanji_map.json",
+      "https://tvtropes.org/pmwiki/pmwiki.php/Characters/Superrobotwars4",
+      "https://tropedia.fandom.com/wiki/Super_Robot_Wars_4",
+      "https://superrobotwars.fandom.com/wiki/Super_Robot_Wars",
+      "https://roboken.sunrise-world.net/reference/detail/?id=1675"
+    ],
+    "verification": "Use shared glossary spellings and exact short names. Character list decoded from the ROM is the game source for names. Sunrise uses Show Zama for the anime, while this benchmark fixes Sho, including the speaker label. Retain glossary spellings throughout the run. Spoken style and roles should follow the game's scenes where anime roles differ. The SRW wiki and settings guide confirm selectable gender and personality for protagonist and corresponding variable rival, with earnest, flirtatious, quirky, and cool personality settings. Local register is stronger evidence than trying to assign each unlabeled row to a named default protagonist. All 48 source speaker labels are covered, including names appearing only in secondary boxes. Sunrise confirms Jeryll pilots the Leprechaun and undergoes the giant transformation.",
+    "format": "Text/HTML benchmark without character or byte limits. Use exact speaker labels and Japanese brackets, exact text-box boundaries, and per-box placeholders. No game-layout validation.",
+    "branch_notes": [
+      {
+        "lines": "1–37",
+        "note": "The intercepted vessel is Drake's Wil Wiph and Allen is already piloting Sho's Billbine. Drake intends the Holy Warriors to draw Londo Bell away while he withdraws. Row 23 is an inserted logistics line, and row 33 foreshadows the separate Getter team notification at 130–133. Use the target's interleaved ordering."
+      },
+      {
+        "lines": "38–103",
+        "note": "Quattro is with AEUG and tries to stop Neo DC's colony drop. Duke is helping despite having no affiliation. Results and reinforcements sit together in the table, especially 59–66 and 78–85, and need not be consecutive. At 69–74, preserve Quattro's rank correction, Bright's matching correction, and his shift back to Bright's shipboard title; at 103 Bright deliberately still calls Quattro Lieutenant. Mashymre is chivalric and reverent toward Haman, Rakan harsh and impatient, Kappei blunt and youthful."
+      },
+      {
+        "lines": "104–160",
+        "note": "At Tesla Leicht Institute, 105–110 are alternate visits/lead-ins, 114–118 alternate answers. Preserve Father/Dad, formal and cheerful/cutesy registers, rough casual, and clipped cool. The coy future in-law joke at 119–122 and more breezy variant at 123–124 are independent. The rival's opening remark at 2 and 134–142 include varied hesitation, flirtation, cutesy reluctance, rough style, or duty-bound firmness. Rows 136–138 are protagonist/Hikaru aside. Rows 126 and 143 are inserted exclamations. Rows 148–152 are reactions in different registers. Father is speaking indirectly at 155 via the Engineer reporting his message."
+      },
+      {
+        "lines": "161–187",
+        "note": "At 163 Banjo tells Sho to rest, whereas Sho plans to sort out a changeover and launch. General Juuma's group appears before Drake's troops. Jeryll is openly mocking and then maniacal. Sho and Jeryll initially interpret apparent size change from their own vantage points. Marvel and Sho establish an actual giant transformation. Keep Marvel's conditional and Sho's unfinished hypothetical separate."
+      },
+      {
+        "lines": "188–200",
+        "note": "The crew expected the colony to reach the point of no return in three hours. Sarumaru suspects its acceleration outstripped projections. Gato addresses people he once fought alongside in this game's continuity. Nina's recognition and Kou's shock carry their own pauses."
+      }
+    ],
+    "uncertainties": [
+      {
+        "lines": [
+          23,
+          33
+        ],
+        "note": "Table context locates the Institute and Getter notification eventually, but the immediate conversational addressees are unstated."
+      },
+      {
+        "lines": [
+          48,
+          49
+        ],
+        "note": "Gilliam starts to object without finishing. The survival rationale could be framed around Gilliam's escape and overall rescue odds; maintain context without inventing a referent."
+      },
+      {
+        "lines": [
+          59,
+          61,
+          62,
+          67,
+          85,
+          93
+        ],
+        "note": "Interruptions or unfinished deductions; some come from alternate battle conditions. Do not fill in consequences or missing specifics."
+      },
+      {
+        "lines": [
+          109,
+          110,
+          120,
+          124
+        ],
+        "note": "Sources omit precise objects or repeat rhetorical elliptical retorts. Preserve terse effect while using established father/arrival context wherever warranted."
+      },
+      {
+        "lines": [
+          164
+        ],
+        "note": "Refitting/changeover is stated, but this box does not identify the hardware being swapped."
+      }
+    ],
+    "decisions": [
+      "Stable key terms include Minovsky particles versus Minovsky interference waves; colony drop versus point of no return; Federation Forces versus Federation government; Neo DC versus DC.",
+      "Use Holy Warrior, Aura Battler, aura power, and Aura Converter consistently. Hyper transformation is a scene fact only once Marvel confirms it.",
+      "Sho is earnest and determined; Marvel observes and interprets; Cham is excitable and affectionate. Banjo is confident, calm and matter-of-fact. Garrison is a courteous butler. Fa and Torres use bridge register. Gato is formal and composed. Use established pronouns for identified fixed characters only."
+    ],
+    "speaker_glossary": [
+      {
+        "ja": "{PLAYER}",
+        "en": "{PLAYER}",
+        "type": "placeholder",
+        "pronouns": "he/him or she/her, depending on the chosen protagonist",
+        "role": "Protagonist, a Londo Bell pilot. The player chooses male or female and a personality type. Variants speak politely (ですます), casually (オヤジ, そうっスね), cutesily (お父様, ～ですぅ) or sternly (やはりな). Their father works at the Tesla Leicht Institute."
+      },
+      {
+        "ja": "{RIVAL}",
+        "en": "{RIVAL}",
+        "type": "placeholder",
+        "pronouns": "depends on the protagonist; often the opposite sex, with a romantic or teasing tone",
+        "role": "The protagonist's rival and former comrade, now fighting for the Titans. Their lines also come in personality variants."
+      },
+      {
+        "ja": "ブライト",
+        "en": "Bright",
+        "full_ja": "ブライト＝ノア",
+        "full_en": "Bright Noa",
+        "type": "character",
+        "series": "Mobile Suit Gundam",
+        "pronouns": "he/him",
+        "role": "Captain (艦長, rank 大佐) and commander of Londo Bell. Calm, commanding."
+      },
+      {
+        "ja": "アムロ",
+        "en": "Amuro",
+        "full_ja": "アムロ＝レイ",
+        "full_en": "Amuro Ray",
+        "type": "character",
+        "series": "Mobile Suit Gundam",
+        "pronouns": "he/him",
+        "role": "Veteran Newtype pilot in Londo Bell. Calls Koji 甲児くん."
+      },
+      {
+        "ja": "クワトロ",
+        "en": "Quattro",
+        "full_ja": "クワトロ＝バジーナ",
+        "full_en": "Quattro Bajeena",
+        "type": "character",
+        "series": "Mobile Suit Zeta Gundam",
+        "pronouns": "he/him",
+        "role": "Former Londo Bell member, now with the AEUG; pilots the Hyaku Shiki. Known as the Red Comet (赤い彗星). Formerly a 大尉 (Lieutenant); says he no longer holds that rank. Reserved, dry."
+      },
+      {
+        "ja": "カミーユ",
+        "en": "Kamille",
+        "full_ja": "カミーユ＝ビダン",
+        "full_en": "Kamille Bidan",
+        "type": "character",
+        "series": "Mobile Suit Zeta Gundam",
+        "pronouns": "he/him",
+        "role": "Hot-tempered young Londo Bell pilot who hates the Titans."
+      },
+      {
+        "ja": "ファ",
+        "en": "Fa",
+        "full_en": "Fa Yuiry",
+        "type": "character",
+        "series": "Mobile Suit Zeta Gundam",
+        "pronouns": "she/her",
+        "role": "Bridge operator (radar and communications)."
+      },
+      {
+        "ja": "トーレス",
+        "en": "Torres",
+        "type": "character",
+        "series": "Mobile Suit Zeta Gundam",
+        "pronouns": "he/him",
+        "role": "Bridge operator (navigation and reports)."
+      },
+      {
+        "ja": "コウ",
+        "en": "Kou",
+        "full_ja": "コウ＝ウラキ",
+        "full_en": "Kou Uraki",
+        "type": "character",
+        "series": "Mobile Suit Gundam 0083: Stardust Memory",
+        "pronouns": "he/him",
+        "role": "Young Londo Bell pilot. Gato's former rival."
+      },
+      {
+        "ja": "ニナ",
+        "en": "Nina",
+        "full_ja": "ニナ＝パープルトン",
+        "full_en": "Nina Purpleton",
+        "type": "character",
+        "series": "Mobile Suit Gundam 0083: Stardust Memory",
+        "pronouns": "she/her",
+        "role": "Engineer, also acts as an operator here. Shocked to see Gato."
+      },
+      {
+        "ja": "キース",
+        "en": "Keith",
+        "full_ja": "チャック＝キース",
+        "full_en": "Chuck Keith",
+        "type": "character",
+        "series": "Mobile Suit Gundam 0083: Stardust Memory",
+        "pronouns": "he/him",
+        "role": "Light-hearted pilot, Kou's friend."
+      },
+      {
+        "ja": "ガトー",
+        "en": "Gato",
+        "full_ja": "アナベル＝ガトー",
+        "full_en": "Anavel Gato",
+        "type": "character",
+        "series": "Mobile Suit Gundam 0083: Stardust Memory",
+        "pronouns": "he/him",
+        "role": "Former ally of Londo Bell, now running the colony drop. Formal, idealistic, soldierly speech (私, 諸君)."
+      },
+      {
+        "ja": "ヤザン",
+        "en": "Yazan",
+        "full_ja": "ヤザン＝ゲーブル",
+        "full_en": "Yazan Gable",
+        "type": "character",
+        "series": "Mobile Suit Zeta Gundam",
+        "pronouns": "he/him",
+        "role": "Battle-loving Titans pilot. Rough, mocking speech."
+      },
+      {
+        "ja": "ジャマイカン",
+        "en": "Jamaican",
+        "full_ja": "ジャマイカン＝ダニンガン",
+        "full_en": "Jamaican Daninghan",
+        "type": "character",
+        "series": "Mobile Suit Zeta Gundam",
+        "pronouns": "he/him",
+        "role": "Titans officer. Pompous; calls Londo Bell traitors (反逆者)."
+      },
+      {
+        "ja": "マシュマー",
+        "en": "Mashymre",
+        "full_ja": "マシュマー＝セロ",
+        "full_en": "Mashymre Cello",
+        "type": "character",
+        "series": "Mobile Suit Gundam ZZ",
+        "pronouns": "he/him",
+        "role": "Neo DC commander who sees himself as a knight devoted to Lady Haman (ハマーン様). Grand, theatrical speech."
+      },
+      {
+        "ja": "ゴットン",
+        "en": "Gottn",
+        "full_ja": "ゴットン＝ゴー",
+        "full_en": "Gottn Goh",
+        "type": "character",
+        "series": "Mobile Suit Gundam ZZ",
+        "pronouns": "he/him",
+        "role": "Mashymre's subordinate; addresses him as マシュマー様 (Lord/Sir Mashymre)."
+      },
+      {
+        "ja": "ラカン",
+        "en": "Rakan",
+        "full_ja": "ラカン＝ダカラン",
+        "full_en": "Rakan Dahkaran",
+        "type": "character",
+        "series": "Mobile Suit Gundam ZZ",
+        "pronouns": "he/him",
+        "role": "Neo DC commander. Gruff and blunt toward Mashymre. Mashymre calls him ラカン殿 (Sir Rakan)."
+      },
+      {
+        "ja": "ギリアム",
+        "en": "Gilliam",
+        "full_ja": "ギリアム＝イェーガー",
+        "full_en": "Gilliam Yeager",
+        "type": "character",
+        "series": "Banpresto original (Hero Senki)",
+        "pronouns": "he/him",
+        "role": "AEUG member; pilots the Gespenst. Measured, friendly tone toward Quattro.",
+        "sources": [
+          "https://giantbomb.com/wiki/Characters/Gilliam_Yeager",
+          "https://tropedia.fandom.com/wiki/Super_Robot_Wars_4"
+        ]
+      },
+      {
+        "ja": "ショウ",
+        "en": "Sho",
+        "full_ja": "ショウ＝ザマ",
+        "full_en": "Sho Zama",
+        "type": "character",
+        "series": "Aura Battler Dunbine",
+        "pronouns": "he/him",
+        "role": "Holy Warrior (聖戦士) whose Billbine was stolen by Drake. Earnest."
+      },
+      {
+        "ja": "マーベル",
+        "en": "Marvel",
+        "full_ja": "マーベル＝フローズン",
+        "full_en": "Marvel Frozen",
+        "type": "character",
+        "series": "Aura Battler Dunbine",
+        "pronouns": "she/her",
+        "role": "Aura Battler pilot, Sho's partner."
+      },
+      {
+        "ja": "チャム",
+        "en": "Cham",
+        "full_en": "Cham Huau",
+        "type": "character",
+        "series": "Aura Battler Dunbine",
+        "pronouns": "she/her",
+        "role": "Tiny fairy (Mi-Ferario) who stays with Sho. Childish, excitable speech."
+      },
+      {
+        "ja": "ドレイク",
+        "en": "Drake",
+        "full_ja": "ドレイク＝ルフト",
+        "full_en": "Drake Luft",
+        "type": "character",
+        "series": "Aura Battler Dunbine",
+        "pronouns": "he/him",
+        "role": "Ruler from Byston Well commanding the flagship Wil Wiph. Archaic, lordly speech (おったか, おらぬ, 我々)."
+      },
+      {
+        "ja": "アレン",
+        "en": "Allen",
+        "full_ja": "アレン＝ブレディ",
+        "full_en": "Allen Brady",
+        "type": "character",
+        "series": "Aura Battler Dunbine",
+        "pronouns": "he/him",
+        "role": "Holy Warrior on Drake's side; now flies the captured Billbine."
+      },
+      {
+        "ja": "フェイ",
+        "en": "Fei",
+        "full_ja": "フェイ＝チェンカ",
+        "full_en": "Fei Chenka",
+        "type": "character",
+        "series": "Aura Battler Dunbine",
+        "pronouns": "he/him",
+        "role": "Holy Warrior on Drake's side; Allen's colleague."
+      },
+      {
+        "ja": "ジェリル",
+        "en": "Jeryll",
+        "full_ja": "ジェリル＝クチビ",
+        "full_en": "Jeryll Kuchibi",
+        "type": "character",
+        "series": "Aura Battler Dunbine",
+        "pronouns": "she/her",
+        "role": "Unstable Holy Warrior on Drake's side who pilots the Leprechaun. Her hatred makes her aura power swell and her machine turn 'Hyper' (giant). Manic laughter, taunting (あんたら, あたし)."
+      },
+      {
+        "ja": "トッド",
+        "en": "Todd",
+        "full_ja": "トッド＝ギネス",
+        "full_en": "Todd Guinness",
+        "type": "character",
+        "series": "Aura Battler Dunbine",
+        "pronouns": "he/him",
+        "role": "Holy Warrior on Drake's side. Here only a battle cry."
+      },
+      {
+        "ja": "万丈",
+        "en": "Banjo",
+        "full_ja": "破嵐万丈",
+        "full_en": "Banjo Haran",
+        "type": "character",
+        "series": "Invincible Steel Man Daitarn 3",
+        "pronouns": "he/him",
+        "role": "Wealthy, confident hero; acts as group leader on the ground. Breezy, upbeat speech."
+      },
+      {
+        "ja": "ビューティ",
+        "en": "Beauty",
+        "full_ja": "ビューティフル＝タチバナ",
+        "full_en": "Beautiful Tachibana",
+        "type": "character",
+        "series": "Invincible Steel Man Daitarn 3",
+        "pronouns": "she/her",
+        "role": "Banjo's partner; acts as radar operator here."
+      },
+      {
+        "ja": "ギャリソン",
+        "en": "Garrison",
+        "full_ja": "ギャリソン時田",
+        "full_en": "Garrison Tokida",
+        "type": "character",
+        "series": "Invincible Steel Man Daitarn 3",
+        "pronouns": "he/him",
+        "role": "Banjo's elderly butler. Very polite, formal speech (ございますぞ, ～ですかな). Calls Banjo 万丈様."
+      },
+      {
+        "ja": "甲児",
+        "en": "Koji",
+        "full_ja": "兜甲児",
+        "full_en": "Koji Kabuto",
+        "type": "character",
+        "series": "Mazinger Z",
+        "pronouns": "he/him",
+        "role": "Hot-blooded super robot pilot. Rough, casual speech (～だぜ, ～かよ)."
+      },
+      {
+        "ja": "鉄也",
+        "en": "Tetsuya",
+        "full_ja": "剣鉄也",
+        "full_en": "Tetsuya Tsurugi",
+        "type": "character",
+        "series": "Great Mazinger",
+        "pronouns": "he/him",
+        "role": "Professional, serious super robot pilot."
+      },
+      {
+        "ja": "デューク",
+        "en": "Duke",
+        "full_ja": "デューク＝フリード",
+        "full_en": "Duke Fleed",
+        "type": "character",
+        "series": "UFO Robo Grendizer",
+        "pronouns": "he/him",
+        "role": "Pilot of Grendizer, fighting alongside the AEUG before Londo Bell arrives. Polite and loyal.",
+        "sources": [
+          "https://superrobotwars.fandom.com/wiki/UFO_Robot_Grendizer"
+        ]
+      },
+      {
+        "ja": "マリア",
+        "en": "Maria",
+        "full_ja": "マリア＝フリード",
+        "full_en": "Maria Grace Fleed",
+        "type": "character",
+        "series": "UFO Robo Grendizer",
+        "pronouns": "she/her",
+        "role": "Duke's younger sister; radar operator here. Lively, girlish speech."
+      },
+      {
+        "ja": "ひかる",
+        "en": "Hikaru",
+        "full_ja": "牧場ひかる",
+        "full_en": "Hikaru Makiba",
+        "type": "character",
+        "series": "UFO Robo Grendizer",
+        "pronouns": "she/her",
+        "role": "Support pilot fighting alongside Duke. Duke calls her ひかるさん."
+      },
+      {
+        "ja": "リョウ",
+        "en": "Ryoma (Ryo)",
+        "full_ja": "流竜馬",
+        "full_en": "Ryoma Nagare",
+        "type": "character",
+        "series": "Getter Robo G",
+        "pronouns": "he/him",
+        "role": "Getter Team leader. Commonly shortened to Ryo."
+      },
+      {
+        "ja": "ハヤト",
+        "en": "Hayato",
+        "full_ja": "神隼人",
+        "full_en": "Hayato Jin",
+        "type": "character",
+        "series": "Getter Robo G",
+        "pronouns": "he/him",
+        "role": "Getter Team member; cool and cynical."
+      },
+      {
+        "ja": "ベンケイ",
+        "en": "Benkei",
+        "full_ja": "車弁慶",
+        "full_en": "Benkei Kuruma",
+        "type": "character",
+        "series": "Getter Robo G",
+        "pronouns": "he/him",
+        "role": "Getter Team member; blunt and good-natured."
+      },
+      {
+        "ja": "豹馬",
+        "en": "Hyoma",
+        "full_ja": "葵豹馬",
+        "full_en": "Hyoma Aoi",
+        "type": "character",
+        "series": "Super Electromagnetic Robo Combattler V",
+        "pronouns": "he/him",
+        "role": "Cocky Combattler V pilot."
+      },
+      {
+        "ja": "勝平",
+        "en": "Kappei",
+        "full_ja": "神勝平",
+        "full_en": "Kappei Jin",
+        "type": "character",
+        "series": "Invincible Super Man Zambot 3",
+        "pronouns": "he/him",
+        "role": "Brash boy pilot. Cheeky, slangy speech; calls Quattro おっちゃん (old man / mister)."
+      },
+      {
+        "ja": "恵子",
+        "en": "Keiko",
+        "full_ja": "神北恵子",
+        "full_en": "Keiko Kamikita",
+        "type": "character",
+        "series": "Invincible Super Man Zambot 3",
+        "pronouns": "she/her",
+        "role": "Zambot 3 pilot; more level-headed than Kappei."
+      },
+      {
+        "ja": "忍",
+        "en": "Shinobu",
+        "full_ja": "藤原忍",
+        "full_en": "Shinobu Fujiwara",
+        "type": "character",
+        "series": "Super Beast Machine God Dancouga",
+        "pronouns": "he/him",
+        "role": "Dancouga's hot-headed main pilot. Rough speech (やれやれだぜ)."
+      },
+      {
+        "ja": "雅人",
+        "en": "Masato",
+        "full_ja": "式部雅人",
+        "full_en": "Masato Shikibu",
+        "type": "character",
+        "series": "Super Beast Machine God Dancouga",
+        "pronouns": "he/him",
+        "role": "Dancouga pilot; easygoing, a bit whiny."
+      },
+      {
+        "ja": "洸",
+        "en": "Akira",
+        "full_ja": "ひびき洸",
+        "full_en": "Akira Hibiki",
+        "type": "character",
+        "series": "Brave Raideen",
+        "pronouns": "he/him",
+        "role": "Raideen pilot."
+      },
+      {
+        "ja": "神宮寺",
+        "en": "Jinguji",
+        "full_ja": "神宮寺力",
+        "full_en": "Riki Jinguji",
+        "type": "character",
+        "series": "Brave Raideen",
+        "pronouns": "he/him",
+        "role": "Akira's partner; dry, cautious remark here."
+      },
+      {
+        "ja": "猿丸",
+        "en": "Sarumaru",
+        "full_ja": "猿丸大作",
+        "full_en": "Daisaku Sarumaru",
+        "type": "character",
+        "series": "Brave Raideen",
+        "pronouns": "he/him",
+        "role": "Dr. Sarumaru, the Raideen team's computer whiz and gadget maker. Here he works as a technical operator who calculates the colony's speed and trajectory. Polite.",
+        "sources": [
+          "https://www.tvtropes.org/pmwiki/pmwiki.php/Characters/Raideen",
+          "https://superrobotwars.fandom.com/wiki/Brave_Raideen"
+        ]
+      },
+      {
+        "ja": "獣魔将軍",
+        "en": "General Juuma",
+        "type": "character",
+        "pronouns": "he/him",
+        "role": "Enemy general who has fought Londo Bell before (この前の). Bombastic villain speech. The title literally means 'Beast-Demon General'; romanised forms are usual in English. Source series not verified."
+      },
+      {
+        "ja": "技術者",
+        "en": "Engineer",
+        "type": "character",
+        "pronouns": "he/him",
+        "role": "Unnamed staff member at the Tesla Leicht Institute. Polite."
+      },
+      {
+        "ja": "兵士",
+        "en": "Soldier",
+        "type": "character",
+        "role": "Generic enemy soldier."
+      }
+    ]
+  },
+  "translation_sha256": "f3d5534bf216ad93cb29601257cd466f6a28ce152b6cb2c883745f0465489ccd"
+}

@@ -1,0 +1,589 @@
+{
+  "model": "claude-sonnet-5.5",
+  "mode": "pipeline",
+  "source_language": "ja",
+  "target_language": "en",
+  "source_sha256": "b3d82619adb2a645b5b39eb4fb8eb9e88eed06b18350a0b613a0c548c3cfd2aa",
+  "glossary_sha256": "6f7d53a908d809249b32cdcf839d89c1e990fe4c3341d8bee57805738f7bb286",
+  "groundwork": {
+    "rows_examined": 200,
+    "sources": [
+      "E:/Projects/Translation Test/work/glossary/srw4-stage38-41.en.json (approved glossary)",
+      "Pipeline.md",
+      "Attempted https://superrobotwars.fandom.com/wiki/Gilliam_Yeager: HTTP 402, no research site reachable"
+    ],
+    "characters": [
+      {
+        "name": "Bright Noa",
+        "gender": "male",
+        "personality": "calm, commanding",
+        "role": "Captain of Londo Bell",
+        "sources": [
+          "glossary srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Amuro Ray",
+        "gender": "male",
+        "personality": "composed veteran",
+        "role": "Newtype pilot",
+        "sources": [
+          "glossary srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Quattro Bajeena",
+        "gender": "male",
+        "personality": "reserved, dry",
+        "role": "AEUG, ex-Londo Bell",
+        "sources": [
+          "glossary srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Gilliam Yeager",
+        "gender": "male",
+        "personality": "measured, friendly",
+        "role": "AEUG, Gespenst pilot",
+        "sources": [
+          "glossary srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Mashymre Cello",
+        "gender": "male",
+        "personality": "theatrical, knightly",
+        "role": "Neo DC commander",
+        "sources": [
+          "glossary srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Sho Zama",
+        "gender": "male",
+        "personality": "earnest",
+        "role": "Holy Warrior",
+        "sources": [
+          "glossary srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Cham Huau",
+        "gender": "female",
+        "personality": "childish",
+        "role": "fairy",
+        "sources": [
+          "glossary srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Jeryll Kuchibi",
+        "gender": "female",
+        "personality": "manic, taunting",
+        "role": "Drake-side Holy Warrior",
+        "sources": [
+          "glossary srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Kappei Jin",
+        "gender": "male",
+        "personality": "cheeky",
+        "role": "Zambot 3 pilot",
+        "sources": [
+          "glossary srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Duke Fleed",
+        "gender": "male",
+        "personality": "polite, loyal",
+        "role": "Grendizer pilot",
+        "sources": [
+          "glossary srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Hikaru Makiba",
+        "gender": "female",
+        "personality": "dutiful",
+        "role": "support pilot",
+        "sources": [
+          "glossary srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "{PLAYER}",
+        "gender": "unknown",
+        "personality": "varies by variant",
+        "role": "protagonist",
+        "sources": [
+          "glossary srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "{RIVAL}",
+        "gender": "unknown",
+        "personality": "varies by variant",
+        "role": "rival, Titans",
+        "sources": [
+          "glossary srw4-stage38-41.en.json"
+        ]
+      }
+    ],
+    "source_notes": [
+      "Rows 105-110, 114-118, 134-142, 148-152, 168-170 are protagonist/rival variants; voices kept distinct (polite, casual/old-man, cutesy, stern).",
+      "Row 175 holds six lines with four speakers.",
+      "Row 23 (Garrison, \"contact the Institute\") sits out of play order between Drake lines; kept as a plain statement.",
+      "Gender of {PLAYER}/{RIVAL} unknown, so no pronouns were used for them."
+    ],
+    "ambiguities": [
+      "Row 163: Banjo is read as speaking to Sho (resting while Billbine is refit), per Sho reply in 164.",
+      "Row 49: whose survival is meant is left general (\"the best chance of survival\").",
+      "Rows 89 and 103: glossary rank Lieutenant used for Quattro although he says he no longer holds it.",
+      "Row 168-170: who they answer (probably a sortie call) is not shown; kept as standalone replies."
+    ],
+    "constraints": [
+      "No game build or screen, so no byte or pixel fit check was possible; full lines written.",
+      "Honorifics -san/-kun dropped; names used plainly."
+    ]
+  },
+  "draft_review": [
+    {
+      "first_line": 1,
+      "last_line": 80,
+      "rows_examined": 80,
+      "decisions": [
+        {
+          "lines": [
+            1
+          ],
+          "note": "Fa is addressed by Bright; countdown for launch"
+        },
+        {
+          "lines": [
+            2
+          ],
+          "note": "{RIVAL} line: no pronouns; sentence left trailing"
+        },
+        {
+          "lines": [
+            4
+          ],
+          "note": "Jinguji: \"If the enemy doesn't put up a fight, that is.\" restores the omitted clause"
+        },
+        {
+          "lines": [
+            23
+          ],
+          "note": "Garrison line out of play order; kept as statement"
+        },
+        {
+          "lines": [
+            26
+          ],
+          "note": "地上 rendered as \"surface world\" per glossary"
+        },
+        {
+          "lines": [
+            55
+          ],
+          "note": "Gottn addresses Mashymre as Sir per glossary"
+        }
+      ],
+      "uncertainties": [
+        {
+          "lines": [
+            23
+          ],
+          "note": "Row 23 placement out of order; unsure of context"
+        },
+        {
+          "lines": [
+            4
+          ],
+          "note": "Jinguji line completed with \"that is\"; subject of elided clause"
+        },
+        {
+          "lines": [
+            55
+          ],
+          "note": "Sir vs Lord for Mashymre"
+        }
+      ]
+    },
+    {
+      "first_line": 81,
+      "last_line": 160,
+      "rows_examined": 80,
+      "decisions": [
+        {
+          "lines": [
+            45
+          ],
+          "note": "Quattro to Duke; 君 dropped, name used"
+        },
+        {
+          "lines": [
+            49
+          ],
+          "note": "Survival ambiguity kept general"
+        },
+        {
+          "lines": [
+            57
+          ],
+          "note": "Duke addresses Hikaru; subject restored for the imperative"
+        },
+        {
+          "lines": [
+            69
+          ],
+          "note": "Rank Lieutenant/Captain per glossary"
+        },
+        {
+          "lines": [
+            80
+          ],
+          "note": "Amuro refers to Koji; 甲児くん as Koji"
+        },
+        {
+          "lines": [
+            93
+          ],
+          "note": "Quattro/Blex male per glossary; \"he\" used for Blex"
+        },
+        {
+          "lines": [
+            99
+          ],
+          "note": "Kappei calls Quattro old man; オレ達 = we, the Londo Bell side"
+        },
+        {
+          "lines": [
+            76
+          ],
+          "note": "かたじけない rendered \"I am obliged to you\""
+        }
+      ],
+      "uncertainties": [
+        {
+          "lines": [
+            49
+          ],
+          "note": "Survival referent left general"
+        },
+        {
+          "lines": [
+            89,
+            103
+          ],
+          "note": "Quattro rank kept as Lieutenant though he disclaims it"
+        },
+        {
+          "lines": [
+            99
+          ],
+          "note": "Kappei \"we\" referent inferred"
+        }
+      ]
+    },
+    {
+      "first_line": 161,
+      "last_line": 200,
+      "rows_examined": 40,
+      "decisions": [
+        {
+          "lines": [
+            105
+          ],
+          "note": "Variants 105-110, 114-118, 134-142, 148-152, 168-170 kept distinct in voice"
+        },
+        {
+          "lines": [
+            121
+          ],
+          "note": "お義父様 as father-in-law, 123 future father-in-law"
+        },
+        {
+          "lines": [
+            124
+          ],
+          "note": "誰がだ！ as \"Says who?!\""
+        },
+        {
+          "lines": [
+            153
+          ],
+          "note": "{PLAYER_NAME}さん without honorific"
+        },
+        {
+          "lines": [
+            155
+          ],
+          "note": "Dr. {FATHER} quoted speaking to the protagonist"
+        },
+        {
+          "lines": [
+            163
+          ],
+          "note": "Banjo speaks to Sho"
+        },
+        {
+          "lines": [
+            175
+          ],
+          "note": "Six lines, four speakers, kept in order"
+        },
+        {
+          "lines": [
+            176
+          ],
+          "note": "Engineer speaks to the Getter Team"
+        },
+        {
+          "lines": [
+            190
+          ],
+          "note": "Rows 188-200 read in scene order; Sarumaru 193 about point of no return"
+        }
+      ],
+      "uncertainties": [
+        {
+          "lines": [
+            163
+          ],
+          "note": "Addressee assumed to be Sho"
+        },
+        {
+          "lines": [
+            168,
+            169,
+            170
+          ],
+          "note": "What these answer is unclear"
+        },
+        {
+          "lines": [
+            124
+          ],
+          "note": "\"Says who?!\" voice for stern protagonist"
+        },
+        {
+          "lines": [
+            176
+          ],
+          "note": "Who \"you\" is in the engineer line"
+        }
+      ]
+    }
+  ],
+  "draft_name_fixes": [],
+  "review": {
+    "accuracy": {
+      "rows_examined": 200,
+      "edits": [
+        {
+          "line": 6,
+          "reason": "Restored the omitted verb ('they have') and the hearsay force of rashii."
+        },
+        {
+          "line": 81,
+          "reason": "'Men of' assumed gender for shokun; Londo Bell includes women (Fa, Nina, Keiko)."
+        },
+        {
+          "line": 182,
+          "reason": "Draft made hatred the controller-breaker; source says the hatred aura power, swollen to the limit, becomes uncontrollable."
+        },
+        {
+          "line": 193,
+          "reason": "'It was three hours' left the timeframe unclear; the estimate was three hours from now."
+        },
+        {
+          "line": 200,
+          "reason": "'Men of Londo Bell' assumed gender for shokun; addressed to the whole unit."
+        }
+      ],
+      "name_fixes": [],
+      "uncertainties": [
+        {
+          "lines": [
+            4
+          ],
+          "note": "Jinguji: omitted clause restored as \"If the enemy doesn't put up a fight, that is\"; subject taken as the enemy."
+        },
+        {
+          "lines": [
+            23
+          ],
+          "note": "Garrison line sits out of play order (before the Institute is reached); kept as a plain statement of intent."
+        },
+        {
+          "lines": [
+            49
+          ],
+          "note": "\"Survival\" referent (the group vs. Gilliam) kept general as in the source."
+        },
+        {
+          "lines": [
+            55
+          ],
+          "note": "Sir vs Lord for Mashymre; glossary says Sir."
+        },
+        {
+          "lines": [
+            69,
+            74,
+            89,
+            103
+          ],
+          "note": "Quattro disclaims his rank yet others keep calling him Lieutenant; glossary 大尉 = Lieutenant, 大佐 = Captain, 艦長 = Captain; kept."
+        },
+        {
+          "lines": [
+            99
+          ],
+          "note": "Kappei \"we\" taken as the Londo Bell side."
+        },
+        {
+          "lines": [
+            124
+          ],
+          "note": "\"Says who?!\" for 誰がだ in the stern protagonist voice; alternatives possible."
+        },
+        {
+          "lines": [
+            163
+          ],
+          "note": "Banjo addressee assumed to be Sho."
+        },
+        {
+          "lines": [
+            168,
+            169,
+            170
+          ],
+          "note": "What these protagonist lines answer is unclear; kept as simple acknowledgements."
+        },
+        {
+          "lines": [
+            176
+          ],
+          "note": "Who \"you\" is in the engineer line (Getter team vs. all) is unresolved; kept general."
+        }
+      ],
+      "follow_up": []
+    },
+    "editorial": {
+      "rows_examined": 200,
+      "edits": [
+        {
+          "line": 88,
+          "reason": "'you people' reads as dismissive; kimitachi here is respectful."
+        },
+        {
+          "line": 95,
+          "reason": "'you people' sounds dismissive and 'don't intend to spare any cooperation' is stiff; meaning (we will cooperate fully) kept."
+        },
+        {
+          "line": 103,
+          "reason": "'You're welcome' reads as 'don't mention it' in English; the line is a welcome."
+        },
+        {
+          "line": 122,
+          "reason": "Natural spoken form of the retort, keeps 'who' and the rejection."
+        },
+        {
+          "line": 140,
+          "reason": "Awkward tag question ('isn't that right?') in a casual voice."
+        },
+        {
+          "line": 165,
+          "reason": "'this time won't be like last time' is clumsy as a threat."
+        }
+      ],
+      "name_fixes": [],
+      "uncertainties": [
+        {
+          "lines": [
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            114,
+            115,
+            116,
+            117,
+            118,
+            134,
+            135,
+            139,
+            140,
+            141,
+            142,
+            148,
+            149,
+            150,
+            151,
+            152
+          ],
+          "note": "Protagonist/rival variant voices checked for distinctness; left as drafted except row 140."
+        }
+      ],
+      "follow_up": []
+    },
+    "recheck": {
+      "rows_examined": 200,
+      "edits": [],
+      "name_fixes": [],
+      "uncertainties": [
+        {
+          "lines": [
+            6,
+            81,
+            88,
+            95,
+            103,
+            122,
+            140,
+            165,
+            182,
+            193,
+            200
+          ],
+          "note": "All substantive accuracy and editorial changes re-checked against the Japanese; meaning, direction and force intact."
+        }
+      ],
+      "follow_up": []
+    },
+    "proofreading": {
+      "rows_examined": 200,
+      "edits": [
+        {
+          "line": 164,
+          "reason": "'sortieing' is a non-standard form; also keeps tense/subject plain."
+        }
+      ],
+      "name_fixes": [],
+      "uncertainties": [],
+      "follow_up": [
+        {
+          "lines": [
+            1
+          ],
+          "note": "Name check script dry-run proposed only Ryo -> Ryoma (Ryo) on rows 113, 132, 171; rejected as false positives (glossary full-name form; short label Ryo is correct). No name fixes applied."
+        },
+        {
+          "lines": [
+            105,
+            200
+          ],
+          "note": "Draft draft_review slice ranges and line references (e.g. slice 161-200 citing rows 105-176, mojibake in notes) are internally inconsistent; copied unchanged."
+        }
+      ]
+    }
+  },
+  "translation_sha256": "d509c6c19e850c1bb276ce2d7b8226dde4c126f7ea0c75e483fac82656afd8e5"
+}

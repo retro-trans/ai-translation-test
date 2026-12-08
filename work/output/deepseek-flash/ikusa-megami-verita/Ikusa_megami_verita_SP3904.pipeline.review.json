@@ -1,0 +1,253 @@
+{
+  "model": "deepseek-flash",
+  "mode": "pipeline",
+  "source_language": "ja",
+  "target_language": "en",
+  "draft_review": [
+    {
+      "first_line": 1,
+      "last_line": 80,
+      "rows_examined": 88,
+      "decisions": [
+        "Lines 1-2 verbatim, line 3 blank, control lines 4-7 preserved with translated labels (End Scene Replay / Cancel).",
+        "Celica he/him, Luna Clear she/her; ruby dropped; subjects restored; crude lines at full force.",
+        "Inner-voice present tense vs event narration past tense kept to mirror the source."
+      ],
+      "uncertainties": [
+        "Line 19 'a goddess's body' kept literal.",
+        "Moans/panting romanized by ear; no canonical form.",
+        "Line 21 'When we're like this' vs the more physical 'doing this'."
+      ]
+    },
+    {
+      "first_line": 81,
+      "last_line": 160,
+      "rows_examined": 96,
+      "decisions": [
+        "Speaker/voice tags + numbers preserved exactly (41 tags); one line in/out.",
+        "Explicit terms plain (cock/glans); moans transliterated per-sound to preserve the escalating pattern.",
+        "Celica terse with contractions; narrator he/him first-person past."
+      ],
+      "uncertainties": [
+        "Line 149 'had only been damp (before)' vs 'was merely damp (still)'.",
+        "Line 144 full-width space after '！！' dropped to ASCII.",
+        "Stutter repair markers (em dash) vs Japanese comma."
+      ]
+    },
+    {
+      "first_line": 161,
+      "last_line": 222,
+      "rows_examined": 70,
+      "decisions": [
+        "Boundary 153-160 -> 161 read as Luna reassuring Celica after his guilt-freeze.",
+        "Explicit terms kept at full force; line 194 'inside my pussy' for her demand.",
+        "Subjects restored; line 216 'saint' lowercase (predicative)."
+      ],
+      "uncertainties": [
+        "Line 194 'pussy' register vs sibling 'secret place'.",
+        "Line 209 stamina reading ('should have lasted longer').",
+        "Line 161 'Everyone' gender-neutral vs 'every woman'."
+      ]
+    }
+  ],
+  "draft_name_fixes": [],
+  "review": {
+    "accuracy": {
+      "rows_examined": 222,
+      "edits": [
+        {
+          "line": 8,
+          "reason": "Narration tense made past to match the scene; actor of 抱いた clarified."
+        },
+        {
+          "line": 16,
+          "reason": "Actor of 隙を突いて restored to the narrator (not Luna Clear)."
+        },
+        {
+          "line": 19,
+          "reason": "そもそも = 'in the first place', not 'besides'."
+        },
+        {
+          "line": 24,
+          "reason": "人を好きになる = falling in love, not 'liking someone'."
+        },
+        {
+          "line": 28,
+          "reason": "Sweetness contrast corrected (taste vs heart-melting)."
+        },
+        {
+          "line": 43,
+          "reason": "Removed added 'felt' absent from the source."
+        },
+        {
+          "line": 44,
+          "reason": "Past tense 強くなる一方だ -> 'grew'."
+        },
+        {
+          "line": 45,
+          "reason": "相反する = conflicting; tense made past."
+        },
+        {
+          "line": 63,
+          "reason": "Passive 見つめられた restored; ぞくぞく = shivers."
+        },
+        {
+          "line": 158,
+          "reason": "'nestled' over-soft; 付着 = clinging, not 'smeared'."
+        },
+        {
+          "line": 161,
+          "reason": "Removed added frequency detail ('at least once' -> inevitability only)."
+        },
+        {
+          "line": 175,
+          "reason": "まだ scope fixed (pain still persists)."
+        },
+        {
+          "line": 178,
+          "reason": "強く = 'intensely', not 'hard'."
+        },
+        {
+          "line": 182,
+          "reason": "Perception becomes clear, not the flesh."
+        },
+        {
+          "line": 185,
+          "reason": "から is causal, not inferential."
+        },
+        {
+          "line": 187,
+          "reason": "Redundancy + tense fixed."
+        }
+      ]
+    },
+    "editorial": {
+      "rows_examined": 222,
+      "edits": [
+        {
+          "line": 12,
+          "reason": "唇を奪う -> 'stole' (idiomatic)."
+        },
+        {
+          "line": 14,
+          "reason": "Added object 'them'."
+        },
+        {
+          "line": 17,
+          "reason": "Removed repeated name."
+        },
+        {
+          "line": 25,
+          "reason": "'With that,' for そう言いながら."
+        },
+        {
+          "line": 27,
+          "reason": "Tightened 'put more strength into the arms holding her'."
+        },
+        {
+          "line": 32,
+          "reason": "Reordered for naturalness."
+        },
+        {
+          "line": 35,
+          "reason": "Fixed misplaced 'too'."
+        },
+        {
+          "line": 60,
+          "reason": "Removed redundant 'one single'."
+        },
+        {
+          "line": 67,
+          "reason": "'Huh?' for え？ (matches file convention)."
+        },
+        {
+          "line": 68,
+          "reason": "Replaced stiff passive."
+        },
+        {
+          "line": 72,
+          "reason": "Restored も -> 'too'."
+        },
+        {
+          "line": 116,
+          "reason": "'breasts this finely shaped'."
+        },
+        {
+          "line": 119,
+          "reason": "Clarified the quoted-phrase referent."
+        },
+        {
+          "line": 120,
+          "reason": "'didn't exist back then' (temporal clarity)."
+        },
+        {
+          "line": 142,
+          "reason": "Removed anatomical redundancy."
+        },
+        {
+          "line": 160,
+          "reason": "Smoothed 罪悪感に襲われ."
+        },
+        {
+          "line": 163,
+          "reason": "Fixed 'nodded at her request' + flow."
+        },
+        {
+          "line": 165,
+          "reason": "Removed redundant 'out from'."
+        },
+        {
+          "line": 169,
+          "reason": "'thrust carefully and drew each one out longer'."
+        },
+        {
+          "line": 199,
+          "reason": "声 is the cry: 'the sound of her climax'."
+        },
+        {
+          "line": 207,
+          "reason": "Fixed awkward coordination."
+        },
+        {
+          "line": 217,
+          "reason": "Fixed dangling participle."
+        },
+        {
+          "line": 221,
+          "reason": "Dropped added intensifier 'so'."
+        }
+      ]
+    },
+    "proofreading": {
+      "rows_examined": 222,
+      "edits": [
+        {
+          "line": 186,
+          "reason": "Normalized em-dash spacing 'Kuh—if anything'."
+        }
+      ]
+    }
+  },
+  "groundwork": {
+    "rows_examined": 222,
+    "source_notes": [
+      "Celica narrates in the first person (he/him, voice 62) through untagged lines; Luna Clear speaks in tagged lines (she/her, voices 12827-12903).",
+      "Lines 1-7 are script metadata: two '#' comments, a blank line, and four (setstr:)/(sys:) control lines whose wrappers and '▼SP3904' must be preserved.",
+      "Lines 8-80: uncertainty and a first kiss give way to reciprocal desire; 81-160: arousal, Luna Clear's childhood recollection (117-121) separated from the present, and her requests to wait (152-156); 161-222: defloration, a request for gentleness, aftermath and sleep.",
+      "Explicit sexual language is translated at full force; moans are romanized by sound rather than normalized."
+    ],
+    "ambiguities": [
+      "19: 'a goddess's body' literal; referent unresolved.",
+      "194: 'pussy' register vs sibling 'secret place' (harmonization decision).",
+      "209: stamina reading vs 'I could have done more'.",
+      "161: 'Everyone' vs 'every woman' (gender-neutrality kept).",
+      "144: full-width space after '！！' dropped."
+    ],
+    "constraints": [
+      "English benchmark; no character/byte budget. One output line per source line; never merge or split.",
+      "Preserve lines 1-7 exactly (comments, blank, control-code wrappers, indentation, ▼SP3904) and every (voice N) tag/number.",
+      "Restore subjects/verbs Japanese omits where the scene settles them; keep ambiguity (passive/impersonal) only where it does not. Never infer gender from a name.",
+      "Use the shared glossary: Celica, Luna Clear, Graveyard of the Gods, saint."
+    ]
+  }
+}

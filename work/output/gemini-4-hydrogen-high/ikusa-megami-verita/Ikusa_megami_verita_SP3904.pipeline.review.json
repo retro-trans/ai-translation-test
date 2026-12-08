@@ -1,0 +1,316 @@
+{
+  "model": "gemini-4-hydrogen-high",
+  "mode": "pipeline",
+  "source_language": "ja",
+  "target_language": "en",
+  "source_sha256": "33c8e775024f22dbf45e079b5d632b6056d1532c70bfbea7e1c43a1917e0e17f",
+  "glossary_sha256": "0c09721046b9db24a2e130148bdaedeb54ec0d451e6795ce207158855604e32a",
+  "translation_sha256": "6710e53aa5252c21d836cda177a80e4e9fdf1af6e55ef91d9af9b458676943da",
+  "groundwork": {
+    "model": "gemini-4-hydrogen-high",
+    "sources": [
+      "e:\\Projects\\Translation Test\\work\\glossary\\ikusa-megami-verita.en.json",
+      "https://eushully.fandom.com/wiki/Battle_Goddess_Verita:Characters",
+      "https://w.atwiki.jp/verita/pages/15.html",
+      "https://w.atwiki.jp/verita/pages/16.html",
+      "https://w.atwiki.jp/battle_goddess/pages/83.html",
+      "https://www.bugbug.news/b_game/282751/"
+    ],
+    "characters": [
+      {
+        "ja": "セリカ",
+        "en": "Celica",
+        "full_en": "Celica Sylphil",
+        "nickname": "Godslayer (not spoken in SP3904)",
+        "gender": "male in this scene (he/him; uses 俺 and has male anatomy in SP3904)",
+        "position": "Wandering magic swordsman and Godslayer inhabiting the body of the goddess Astraea",
+        "personality": "Direct, terse, introspective; oscillates in this scene between protective restraint/guilt and overwhelming, near-bestial desire."
+      },
+      {
+        "ja": "ルナ＝クリア",
+        "en": "Luna Clear",
+        "full_en": "Luna Clear",
+        "nickname": null,
+        "gender": "female (she/her)",
+        "position": "Highest-ranking Saint of Marsterria, holding authority equal to the pope",
+        "personality": "Tender, composed, and devoted, yet shy and hesitant in this scene as she experiences her first love, kiss, and sexual intercourse."
+      }
+    ],
+    "terms": [
+      {
+        "ja": "セリカ",
+        "en": "Celica"
+      },
+      {
+        "ja": "ルナ＝クリア",
+        "en": "Luna Clear"
+      },
+      {
+        "ja": "神の墓場",
+        "en": "Graveyard of the Gods"
+      },
+      {
+        "ja": "聖女",
+        "en": "saint (lowercase in line 216 as a descriptive noun rather than a formal title)"
+      }
+    ],
+    "uncertainties": [
+      {
+        "lines": [4, 7],
+        "note": "UI string 回想 could be rendered 'Scene Replay' or 'Recollection'; chose 'Recollection' consistently across lines 4 and 7 to match common Eushully English terminology."
+      },
+      {
+        "lines": [6],
+        "note": "Debug system label ルナ＝クリア初Ｈ１ rendered literally as 'Luna Clear First H 1' while keeping ▼SP3904 intact."
+      },
+      {
+        "lines": [194],
+        "note": "Luna Clear's climax dialogue 私の……膣中でっ uses explicit anatomical 膣中; rendered as 'inside... my pussy—' to avoid softening into 'inside me' or overly clinical 'vagina'."
+      }
+    ],
+    "constraints": [
+      "Exact 222 lines, UTF-8 with LF line endings, one-line-in one-line-out.",
+      "Preserve lines 1-3 verbatim and wrapper tags (setstr: ...), (sys: ...), and ▼SP3904 on lines 4-7.",
+      "Preserve <Speaker> (voice <n>): \"...\" structure with exact (voice <n>) operands matching the Japanese source line-for-line.",
+      "Restore Japanese pro-drop subjects and verbs where established by scene context while preserving deliberate fragments and interruptions.",
+      "Translate explicit sexual content and emotional force faithfully without softening.",
+      "Strip Japanese ruby readings 《...》 cleanly in English prose."
+    ]
+  },
+  "draft_review": [
+    {
+      "first_line": 1,
+      "last_line": 80,
+      "rows_examined": 80,
+      "decisions": [
+        {
+          "line": 4,
+          "decision": "Translated シーン回想終了 as 'End Scene Recollection' inside (setstr: ...) and matched 回想 on line 7 as 'Recollection'."
+        },
+        {
+          "line": 7,
+          "decision": "Preserved ☆ symbols around 'Debug Item' (non-CJK Miscellaneous Symbols) and translated typo デバック as 'Debug'."
+        },
+        {
+          "lines": [8, 14, 16, 25, 29, 31],
+          "decision": "Harmonized Japanese mixed historic-present and past narration into consistent English narrative past tense."
+        },
+        {
+          "lines": [9, 11, 23, 33, 36, 37, 52],
+          "decision": "Restored omitted Japanese subjects and verbs ('Are you nervous?', 'I'll be as gentle as I can.', 'Maybe I am.', 'I wanted to see...', 'her nipples stood out')."
+        },
+        {
+          "lines": [10, 40, 42, 48, 73],
+          "decision": "Preserved deliberate trailing-off fragments and interruptions ('Well...', '—?!', 'Sorry... I just wasn't thinking...', 'If it's with you, I...', 'only—')."
+        },
+        {
+          "line": 19,
+          "decision": "Used approved glossary rendering 'Graveyard of the Gods' for 神の墓場."
+        },
+        {
+          "line": 63,
+          "decision": "Checked lines 61-68 to confirm 二つの瞳に見つめられた途端 refers to Luna Clear's eyes gazing at Celica (passive on narrator 俺), making Celica's body tremble with pleasure."
+        }
+      ],
+      "uncertainties": [
+        {
+          "line": 10,
+          "note": "ルナ＝クリア (voice 12827): 「それは……」 — rendered as 'Well...' rather than literal 'That's...' for natural hesitant evasion."
+        },
+        {
+          "line": 40,
+          "note": "セリカ (voice 62): 「っ！？」 — rendered as '—?!' to represent a sharp startled flinch without inventing an unscripted vocal syllable."
+        }
+      ]
+    },
+    {
+      "first_line": 81,
+      "last_line": 160,
+      "rows_examined": 80,
+      "decisions": [
+        {
+          "line": 81,
+          "decision": "Rendered 素敵な体 as 'What a wonderful body...' rather than 'lovely body' to suit Luna Clear admiring Celica's male physique."
+        },
+        {
+          "line": 96,
+          "decision": "Restored subject and verb ('They're so warm... so soft...') referring unambiguously to Luna Clear's breasts from line 94."
+        },
+        {
+          "lines": [103, 111, 138, 149],
+          "decision": "Maintained distinct lexical terms for 秘部 ('secret place'), 秘所 ('secret place'), 秘裂 ('slit'), and 陰部 ('sex') rather than flattening all to one word."
+        },
+        {
+          "line": 123,
+          "decision": "Restored omitted subject 'she' for 恥ずかしがり、顔を背けようとする。"
+        },
+        {
+          "line": 153,
+          "decision": "Rendered 「ルナ……ルナ＝クリア」 as 'Luna... Luna Clear' to preserve Celica's stammered truncation of her name."
+        },
+        {
+          "line": 159,
+          "decision": "Restored 'It was' in Japanese nominal sentence 彼女の処女を奪った証。 -> 'It was proof that I had taken her virginity.'"
+        }
+      ],
+      "uncertainties": [
+        {
+          "line": 107,
+          "note": "Kept phonetic shy moan 'yahn' for やんっ so it is not misread as genuine refusal."
+        },
+        {
+          "line": 144,
+          "note": "Rendered overwhelmed exclamation そんなっ as 'that's...' rather than adding unscripted words like 'too deep' or 'no'."
+        }
+      ]
+    },
+    {
+      "first_line": 161,
+      "last_line": 222,
+      "rows_examined": 62,
+      "decisions": [
+        {
+          "lines": [166, 180, 187, 190, 196, 197],
+          "decision": "Translated explicit anatomical and sexual terms (肉棒 'cock', 膣肉 'vaginal walls', 男根 'shaft', 肉竿 'rod', 精液 'semen', 精子 'sperm') directly without softening."
+        },
+        {
+          "lines": [193, 199, 213],
+          "decision": "Restored omitted subjects/verbs ('I'm... almost there', 'It was the faint yet drawn-out cry...', 'It was so fierce, yet so gentle...')."
+        },
+        {
+          "line": 194,
+          "decision": "Translated 膣中 faithfully as 'my pussy—' rather than softening to 'inside me' or medical 'vagina', while verifying 膣 is not mistranslated as 'womb'."
+        },
+        {
+          "line": 208,
+          "decision": "Preserved deliberate trailing-off confession 'I... it felt so good that I...' matching 俺、気持ち良すぎて……."
+        },
+        {
+          "line": 216,
+          "decision": "Used lowercase 'saint' for 聖女 per glossary rule because it is not part of a formal title."
+        }
+      ],
+      "uncertainties": [
+        {
+          "line": 194,
+          "note": "Register tension between Luna Clear's gentle speech and explicit 膣中でっ; 'my pussy—' chosen to avoid softening while remaining idiomatic in climax dialogue."
+        }
+      ]
+    }
+  ],
+  "draft_name_fixes": [],
+  "review": {
+    "accuracy": {
+      "rows_examined": 222,
+      "edits": [
+        {
+          "line": 37,
+          "change": "Added implicit object 'her' ('I wanted to touch her more, to feel her more.') established by line 36."
+        },
+        {
+          "line": 60,
+          "change": "Corrected plural 'palms'/'breasts' to singular 'palm'/'breast' to match 手のひら and 一カ所だけ."
+        },
+        {
+          "line": 120,
+          "change": "Split back into two sentences matching source punctuation and restored 'It's' ('It's hard to believe. To think breasts this big and soft weren't there back then.')."
+        },
+        {
+          "line": 181,
+          "change": "Changed 'slick juices' to 'slick love juices' to preserve the erotic nuance of 淫 in 淫液."
+        },
+        {
+          "line": 182,
+          "change": "Changed 'inner flesh' to 'aroused flesh' to preserve 淫 in 淫肉."
+        },
+        {
+          "line": 199,
+          "change": "Added 'surely' ('surely reaching her climax') to capture the epistemic nuance of 達したであろう."
+        }
+      ],
+      "uncertainties": [
+        {
+          "lines": [10, 40, 42, 48, 73, 131, 135, 186, 194, 208, 219, 220],
+          "note": "Deliberate trailing-off fragments and interruptions in dialogue/narration were intentionally preserved unfinished per Pipeline.md rather than completed."
+        },
+        {
+          "lines": [65],
+          "note": "Kept source's deliberate nominal fragments ('With these eyes, with these hands. With my whole body.') for rhetorical emphasis rather than padding with verbs."
+        },
+        {
+          "lines": [194],
+          "note": "Flagged 'inside... my pussy—' for 私の……膣中でっ as an explicit register call rather than softening."
+        }
+      ],
+      "follow_up": "All 222 lines verified against source in scene order; hand off to editorial pass."
+    },
+    "editorial": {
+      "rows_examined": 222,
+      "edits": [
+        {
+          "line": 14,
+          "change": "Changed 'soft yet springy resilience' to 'soft, springy give' and 'traced along them' to 'traced across them' for natural sensual prose."
+        },
+        {
+          "line": 21,
+          "change": "Changed 'gives rise to' to 'brings up' to better fit Celica's direct spoken voice."
+        },
+        {
+          "line": 28,
+          "change": "Changed 'Different from' to 'Unlike' for smoother cadence."
+        },
+        {
+          "line": 42,
+          "change": "Smoothed 'Sorry... Without thinking, I...' to 'Sorry... I just wasn't thinking...' while preserving the trailing off."
+        },
+        {
+          "line": 51,
+          "change": "Fixed dangling participle ('Suppressing my excitement, I undressed Luna Clear, revealing her dazzlingly beautiful bare skin before my eyes.')."
+        },
+        {
+          "line": 54,
+          "change": "Changed 'That's embarrassing. Don't stare at me like that.' to 'I'm embarrassed. Don't look at me like that.' for Luna Clear's tender voice."
+        },
+        {
+          "line": 77,
+          "change": "Changed 'No way.' to 'No, I won't.' to preserve Luna Clear's gentle, teasing register."
+        },
+        {
+          "line": 87,
+          "change": "Refined 'what will happen to me' to 'what will become of me' for 自分が、どうなるか分からない."
+        },
+        {
+          "line": 144,
+          "change": "Cleaned 'that's—... aaahn!' to 'that's... aaahn!'."
+        },
+        {
+          "line": 196,
+          "change": "Changed 'right before me' to 'right before my eyes' for better rhythm."
+        },
+        {
+          "line": 216,
+          "change": "Refined sentence structure to 'With her deeply gentle, loving gaze and an expression filled with indescribable happiness, she truly could be called a saint.'"
+        }
+      ],
+      "uncertainties": [
+        {
+          "lines": [26, 100],
+          "note": "Retained JP kiss onomatopoeia ('chu... chup...', 'Chu, chuuu, chupa') rather than cartoon-sounding 'mwah'."
+        }
+      ],
+      "follow_up": "Return the 11 substantive editorial changes to accuracy recheck."
+    },
+    "recheck": {
+      "rows_examined": 11,
+      "edits": [],
+      "uncertainties": [],
+      "follow_up": "All 11 editorial changes rechecked against the Japanese source; meaning, force, character voice, and glossary terms remain fully faithful. Proceed to final proofreading."
+    },
+    "proofreading": {
+      "rows_examined": 222,
+      "edits": [],
+      "uncertainties": [],
+      "follow_up": "Dry-run and final script checks passed across all 222 lines: UTF-8 LF verified, lines 1-3 identical to source, lines 4-7 wrapper tags and ▼SP3904 preserved, 100% speaker and (voice n) alignment, 0 CJK/fullwidth characters, 0 double spaces, and consistent glossary spellings (Celica, Luna Clear, Graveyard of the Gods, saint)."
+    }
+  }
+}

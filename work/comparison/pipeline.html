@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Translation Test | The translation pipeline</title>
+<style>
+  :root { color-scheme: light dark; --bg:#f4f3ed; --panel:#fffef8; --ink:#212c29; --muted:#4c625b; --line:#d4ded6; --band:#e5eee4; --head:#23463d; --head-ink:#fff; --link:#1c624b; --focus:#457a65; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#171e1b; --panel:#202a26; --ink:#edf1eb; --muted:#b4c7bf; --line:#41524b; --band:#293c34; --head:#305044; --link:#a6e0c2; --focus:#9bd3b6; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 "Segoe UI",system-ui,sans-serif; }
+  main { max-width:1700px; margin:auto; padding:clamp(16px,3vw,48px); }
+  h1 { font-size:clamp(1.6rem,3.6vw,2.65rem); line-height:1.1; margin:0 0 .45em; }
+  .summary { color:var(--muted); margin:0; }
+  nav { display:flex; gap:.5rem 1.25rem; flex-wrap:wrap; margin:1.2rem 0; }
+  a { color:var(--link); text-underline-offset:.18em; }
+  a:focus-visible, .table-view:focus-visible { outline:2px solid var(--focus); outline-offset:3px; }
+  table { width:100%; table-layout:fixed; border-spacing:0; background:var(--panel); border:1px solid var(--line); }
+  thead th { position:sticky; top:0; z-index:1; padding:.7rem .85rem; text-align:left; background:var(--head); color:var(--head-ink); }
+  td, tbody th { padding:.75rem .85rem; text-align:left; vertical-align:top; font-weight:400; border-bottom:1px solid var(--line); }
+  .dialogue td { border-inline-start:1px solid var(--line); }
+  .chapter th { background:var(--band); font-weight:650; }
+  .chapter span { color:var(--muted); font-size:.84rem; margin-inline-start:.4rem; font-weight:400; }
+  .location { display:flex; gap:.6rem; color:var(--muted); font-size:.78rem; font-variant-numeric:tabular-nums; margin-bottom:.35rem; }
+  .script { white-space:pre-wrap; overflow-wrap:anywhere; }
+  .script[lang=ja] { font-family:"Yu Gothic","Meiryo","Hiragino Sans",sans-serif; line-height:1.65; }
+  .location, tbody { scroll-margin-top:3.5rem; }
+  tr:has(.location:target) { background:var(--band); }
+  @media (max-width:850px) {
+    .table-view { overflow-x:auto; max-height:78vh; }
+    table { min-width:var(--table-min, 790px); }
+  }
+  @media print {
+    main { padding:0; }
+    thead th { position:static; }
+    .table-view { overflow:visible; max-height:none; }
+    table { min-width:0; }
+    .dialogue { break-inside:avoid; }
+  }
+.doc { max-width:58rem; }
+.doc h2 { font-size:1.2rem; margin:2rem 0 .5rem; padding-bottom:.3rem; border-bottom:1px solid var(--line); }
+.doc ul { padding-inline-start:1.3rem; margin:.4rem 0; }
+.doc li { margin:.35rem 0; }
+.doc code { font-size:.92em; background:var(--band); padding:0 .25rem; border-radius:3px; }
+.intro { background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:.8rem 1rem; margin:1rem 0 1.5rem; }
+.back { margin:0 0 .75rem; font-size:.9rem; }
+.pipeline-note { margin-top:.35rem; }
+.columns { display:flex; flex-wrap:wrap; align-items:center; gap:.35rem 1.1rem; margin:1rem 0; padding:.5rem .9rem .7rem; border:1px solid var(--line); border-radius:6px; background:var(--panel); }
+.columns[hidden] { display:none; }
+.columns legend { padding:0 .35rem; color:var(--muted); font-size:.8rem; }
+.columns label { display:inline-flex; align-items:center; gap:.4rem; cursor:pointer; font-size:.92rem; }
+.columns input { accent-color:var(--focus); margin:0; }
+.column-actions { display:inline-flex; align-items:center; gap:.5rem; margin-inline-start:auto; color:var(--muted); font-size:.82rem; font-variant-numeric:tabular-nums; }
+.column-actions button { font:inherit; padding:.15rem .65rem; border:1px solid var(--line); border-radius:4px; background:transparent; color:var(--link); cursor:pointer; }
+.column-actions button:hover { background:var(--band); }
+.column-actions button:focus-visible, .columns input:focus-visible { outline:2px solid var(--focus); outline-offset:2px; }
+</style>
+</head>
+<body>
+<main>
+<p class="back"><a href="index.html">← All comparisons</a></p>
+<div class="doc">
+<h1>The translation pipeline</h1>
+<div class="intro">These are the rules the models followed in the <strong>pipeline</strong> run. In the <strong>non-pipeline</strong> run, each model translated the same script on its own, with the same glossary and internet access but none of these steps. Source: <a href="../pipelines/Pipeline.md">work/pipelines/Pipeline.md</a>.</div>
+<nav aria-label="Sections"><a href="#ground-work">Ground work</a> <a href="#when-translating-dialogue">When translating dialogue</a> <a href="#when-translating-any-kind-of-text">When translating any kind of text</a> <a href="#shared-review-workflow">Shared review workflow</a> <a href="#when-reviewing-translation-accuracy">When reviewing translation accuracy</a> <a href="#when-doing-an-editorial-pass">When doing an editorial pass</a> <a href="#when-proofreading">When proofreading</a> <a href="#about-scripts">About scripts</a></nav>
+<h2 id="ground-work">Ground work</h2>
+<ul>
+<li>Build a glossary DB containing character names, locations and organizations, so that when an agent translates they can find the correct spelling. This keeps the entire translation consistent. If the game has a wiki or any other source on the internet (usually a wiki of the related game/anime) use it to make sure the names are consistent. If there is no entry in the database, ask the orchestrator to research it and add it to the glossary.
+<ul>
+<li>For each character, research the name, the nickname, the gender, the personality (hothead, noble...) and the position (captain, princess...), and link the source for what you found.</li>
+</ul></li>
+<li>Determine the maximum number of characters for each type of text we are going to translate. Better: capture a screen where it appears at maximum (or near maximum) size and measure it.</li>
+</ul>
+<h2 id="when-translating-dialogue">When translating dialogue</h2>
+<ul>
+<li>Always relocate the text to new memory so the translation fits, instead of trying to squeeze it into the existing bytes. In other words, make sure there is no byte budget.</li>
+<li>Each agent translates a slice: 80 consecutive rows of dialogue.</li>
+<li>An agent can check the slice before or after its own to understand the context, and must read the rows either side before deciding who a line is aimed at — the line alone often allows opposite readings, and the reply two rows later usually settles it.</li>
+<li>Agents must report rows-examined vs rows-in-slice. If a row can&#x27;t be verified even after checking adjacent slices, leave it and say so.</li>
+<li>If the dialogue refers to another person, do not assume their gender (so do not assume he/she) without knowing who it is. If it is someone unknown, use a gender-neutral term.</li>
+<li>Do not infer gender from a name.</li>
+<li>Write the line in full first and let the checker judge it. Do not shorten while drafting because you think it won&#x27;t fit. After that compress the meaning or abbreviate — never drop the end of the sentence. If it still does not fit, leave the row and flag it.</li>
+<li>Japanese pro-drop is grammar, not style. Where the scene settles who, English takes the subject — write it. Use &quot;I&#x27;m counting on you&quot;, not &quot;Count on you&quot;. Japanese elides the verb too: use &quot;Is there some reason?&quot;, not &quot;Some reason why?&quot; — check a verb survived, not just a subject. Only where the scene genuinely does not settle who should you keep the ambiguity, with a passive or an impersonal construction.</li>
+<li>Check the DIRECTION before choosing that construction. A speaker asking the listener for help must not become the speaker offering themselves through a bare English imperative (&quot;Count on us&quot;). Name who is asking whom, then pick the form.</li>
+<li>Restoring a subject is not padding, so do not drop one to save room. Measured across the shipped script: the median line uses 85% of its slot, and the shortest Japanese lines — where subjectless renderings cluster — use only 62%. The room is there.</li>
+<li>One row in, one row out. Never merge two rows or split one row into two. When one sentence is cut across two rows, cut the English at the matching point. A line that deliberately trails off or is interrupted stays unfinished in English. This covers row boundaries and deliberate fragments only — it does not cancel the pro-drop rule above: a subject or verb that Japanese grammar leaves out is still restored.</li>
+<li>Dialogue should sound spoken: lively, natural, colloquial. Do not drift into formal or literary English unless the character or the moment really calls for it (an officer giving a report, a villain&#x27;s speech).</li>
+<li>Before writing a row, settle two things, briefly. Context: who is speaking to whom, the tone, and which earlier line this one answers or refers to. Decisions: how you are handling the constraint, ambiguity or difficulty in this row. Report any decision that was not obvious.</li>
+</ul>
+<h2 id="when-translating-any-kind-of-text">When translating any kind of text</h2>
+<ul>
+<li>Do not hesitate to use abbreviations.</li>
+<li>Do not strip strange characters (control codes, links, placeholders), and when they stand in for text that appears at runtime, count the width they will expand to, not the width they occupy.</li>
+<li>Translate what the player reads, leave what the game reads. Translate dialogue, narration, sound effects written as words, interjections, proper nouns, and terms set off by quotation marks or brackets. Leave exactly as written: placeholders, control codes, asset labels, IDs, and anything that looks like a variable, tag or path. In a line that mixes both, translate only the language part and keep the rest in place.</li>
+<li>Do not soften. Carry over every detail and the full force of the original: insults, threats, crude or extreme lines are translated at the same strength. Do not dodge them, tone them down or make them prettier.</li>
+<li>When the corpus and the wiki disagree, the wiki wins.</li>
+<li>When a tool (or a search) hands you an existing translation of a similar line, read it to learn how that shape was solved then translate your own line. Don&#x27;t paste it in as the answer.</li>
+<li>Count before calling something a majority. And a count can be real and still mislead: a lopsided one often means the material changed rather than that the question is settled. Ask what the source was doing, not only what the number says.</li>
+</ul>
+<h2 id="shared-review-workflow">Shared review workflow</h2>
+<ul>
+<li>Review translated scripts in three stages: translation accuracy, editorial pass, then final proofreading. Each stage has its own purpose below. Recheck the accuracy of substantive editorial changes before final proofreading; return issues to the relevant stage rather than treating all review as proofreading.</li>
+<li>Use agents to fix meaning; use scripts to fix names that are incorrect compared to the glossary.</li>
+<li>Once a name is fixed by a script, add it to the agents&#x27; do-not-touch list, or they keep re-fixing it and disagreeing with each other about the spelling.</li>
+<li>Apply agent fixes FIRST, run the name script AFTER. Agents work from a stale export, so an agent edit can reintroduce an old spelling.</li>
+<li>When an agent reports a wrong name, do not just fix that row — scan the whole corpus for that name first. One report usually means dozens of rows, including name fields agents can&#x27;t edit.</li>
+<li>Throughout review, keep approved glossary spellings and all placeholders, control codes and runtime text intact. Preserve one row in, one row out, deliberate fragments and interruptions, and the opening&#x27;s separately timed text fragments and left/right placement.</li>
+<li>Judge the complete wording before fitting it to the display. Whenever an edit affects length, verify the actual rendered fit; do not silently cut meaning or the end of a sentence.</li>
+<li>Report rows examined, edited row IDs and the reasons for substantive changes. Record uncertainties under the stage that found them, including unresolved voice or tone decisions.</li>
+</ul>
+<h2 id="when-reviewing-translation-accuracy">When reviewing translation accuracy</h2>
+<ul>
+<li>Compare the translation with the source in scene order, reading adjacent lines for context. Check the full meaning, missing or added details, speaker/listener direction, established referents, ambiguity where unresolved, emotional force, imagery and deliberate pauses. Do not invent explanations, soften the original or resolve an ambiguity without evidence.</li>
+<li>Check that English restores subjects and verbs omitted by Japanese grammar wherever the scene establishes them, while preserving deliberate fragments and interruptions.</li>
+<li>An uncertainty reported is worth more than a clean report. Report the calls you were unsure of even when the row passes — a tie you had to break, a referent you inferred, an existing line that contradicted your brief. The defects that survive review are the ones no check can see, and the agent who made the call is the last person able to see them.</li>
+<li>Flag every line where you kept the source&#x27;s omission. A dropped subject leaves a line that parses, fits and reads fine alone, so no script and no reviewer reading English-only will catch it — the translator comparing against the Japanese is the last person who can.</li>
+</ul>
+<h2 id="when-doing-an-editorial-pass">When doing an editorial pass</h2>
+<ul>
+<li>Read dialogue and narration in scene order, with adjacent lines for context. Improve clarity, flow, natural phrasing, character voice, tone, register and consistent terminology. Dialogue should sound spoken; narration should retain the style and imagery appropriate to the scene.</li>
+<li>A grammatically correct line may still need rewriting if it sounds awkward, obscures the intended meaning, breaks the character&#x27;s voice or gives the wrong emotional effect. Make changes for an identifiable problem, preserving the meaning established during accuracy review.</li>
+<li>Fix what is wrong; leave what is merely different. Do not rewrite a line because you would have phrased it differently.</li>
+<li>Do not add explanations, invent details, soften the original or replace distinctive imagery with generic prose to make a line smoother. Return uncertain meaning to accuracy review.</li>
+</ul>
+<h2 id="when-proofreading">When proofreading</h2>
+<ul>
+<li>Check the final edited text for spelling, grammar, punctuation, typos, accidental duplication or missing words, and formatting errors. Preserve intentional fragments, interruptions and established character speech patterns.</li>
+<li>Verify glossary spellings and check that edits have not damaged placeholders, control codes, tags or runtime text. Use the shared workflow for any glossary corrections across the corpus.</li>
+<li>Flag meaning problems for accuracy review and voice, tone or phrasing problems for the editorial pass. Do not make stylistic rewrites as part of proofreading; proofread any text changed by a returned review again.</li>
+</ul>
+<h2 id="about-scripts">About scripts</h2>
+<ul>
+<li>Dry-run every script and read the sample output before it touches the data. Check what it would change, not just how many rows.</li>
+</ul>
+</div>
+</main>
+</body>
+</html>

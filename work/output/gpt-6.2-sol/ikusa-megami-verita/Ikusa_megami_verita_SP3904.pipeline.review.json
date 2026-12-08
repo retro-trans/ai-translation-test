@@ -1,0 +1,807 @@
+{
+  "draft_review": [
+    {
+      "first_line": 1,
+      "last_line": 80,
+      "rows_examined": 80,
+      "decisions": [
+        "Lines 4–7 translate readable labels and preserve the wrappers and scene ID.",
+        "Lines 36–37 and 64–65 maintain the intentionally separated progression of Celica’s thoughts.",
+        "Lines 48–50 preserve Luna Clear’s unfinished conditional and Celica cutting off her next words.",
+        "Line 60 preserves the original’s deliberate sensory fragments."
+      ],
+      "uncertainties": [
+        "Lines 14–15 infer that Celica is tracing Luna Clear’s lips from the adjacent kiss.",
+        "Line 21 preserves Celica’s open-ended question about what he is feeling.",
+        "Lines 52–53 render the two lines with plural nipples for idiomatic English. Japanese does not establish a count.",
+        "Line 58 preserves the unspecified extent of the touch.",
+        "Line 70 treats Celica’s hesitation and Luna Clear’s smile as simultaneous."
+      ]
+    },
+    {
+      "first_line": 81,
+      "last_line": 160,
+      "rows_examined": 80,
+      "decisions": [
+        "81–94: Luna Clear’s words affect Celica emotionally and physically. His question and answer at 85–87 concern fear and his uncertainty about what will happen to him.",
+        "114–122: Luna Clear’s past is a recollection distinct from the current encounter. 117 and 119 preserve her indirect assessment.",
+        "125–126: Used “tease” for the paired lines because she is reacting to being embarrassed and made to face him.",
+        "130–135: Luna Clear sees that Celica has been holding back and gives permission. 133 keeps the act unnamed.",
+        "144–160: Kept Luna Clear’s scream, Celica’s barely checked impulse, and her repeated requests to wait. 159 is Celica’s reading of what he sees, and 160 preserves the simultaneous happiness and guilt."
+      ],
+      "uncertainties": [
+        "95–107, 137–155: Transcribed nonlexical sounds for English readability while retaining their pauses and relative grouping. 107’s やんっ sits between a vocalization and a protest.",
+        "102–103: Japanese does not mark count. Used the singular for the particular nipple Celica repeatedly sucks.",
+        "121: Luna Clear’s thought breaks off; the closing もうだめ may be exhaustion or being overwhelmed.",
+        "144: そんなっ is an unfinished exclamation whose object remains unstated.",
+        "158: Ownership is recoverable from the preceding narration, but kept the withdrawn part unnamed as in the source."
+      ]
+    },
+    {
+      "first_line": 161,
+      "last_line": 222,
+      "rows_examined": 62,
+      "decisions": [
+        {
+          "line": 161,
+          "note": "Luna Clear herself makes the generalization about pain and explicitly asks Celica to be gentler."
+        },
+        {
+          "line": 169,
+          "note": "Taking longer to move in and out refers to making the individual strokes slower in response to the pain."
+        },
+        {
+          "line": 172,
+          "note": "Celica is inferring that the pain of losing her virginity remains, even though he sees no anguish."
+        },
+        {
+          "line": 176,
+          "note": "This is Celica's reading of her expression. Explicit permission appears separately at 177."
+        },
+        {
+          "line": 178,
+          "note": "Kept the trailing connective as an interrupted thought."
+        },
+        {
+          "line": 186,
+          "note": "Kept Celica's unfinished intensification and statement about himself in dialogue. The narration discloses what he is about to do."
+        },
+        {
+          "line": 194,
+          "note": "The invitation leaves its verb unspoken. The English retains the unfinished invitation with its explicit anatomical phrase."
+        },
+        {
+          "line": 208,
+          "note": "Kept Celica's deliberate unfinished explanation."
+        },
+        {
+          "line": 216,
+          "note": "The comparison to a saint remains Celica's appraisal of her look, even though she bears the title."
+        }
+      ],
+      "uncertainties": [
+        {
+          "line": 199,
+          "note": "Celica infers Luna Clear's climax from her cry. The narration leaves the inference qualified."
+        },
+        {
+          "line": 209,
+          "note": "The source does not identify what more Celica thinks he could have done."
+        }
+      ]
+    }
+  ],
+  "draft_name_fixes": [],
+  "review": {
+    "accuracy": {
+      "rows_examined": 222,
+      "edits": [
+        {
+          "line": 12,
+          "reason": "半ば強引に describes a partly forceful kiss, stronger than 'a little forcefully.'"
+        },
+        {
+          "line": 16,
+          "reason": "隙を突いて describes making use of the opening, rather than timing alone."
+        },
+        {
+          "line": 18,
+          "reason": "抱く here refers to comparable intimacy, beyond an ordinary embrace."
+        },
+        {
+          "line": 28,
+          "reason": "The source distinguishes emotional sweetness from sweetness perceived by taste."
+        },
+        {
+          "line": 29,
+          "reason": "触れあう is reciprocal."
+        },
+        {
+          "line": 35,
+          "reason": "The source describes a skipping or leaping heartbeat without the added image of bursting from his chest."
+        },
+        {
+          "line": 45,
+          "reason": "The first sentence is a prohibition he sets for himself. The last says his hand stopped, not that he was unable to move it."
+        },
+        {
+          "line": 50,
+          "reason": "覆い被さる describes one body coming over the other, without the menacing connotation of looming."
+        },
+        {
+          "line": 69,
+          "reason": "The question concerns a lust-filled gaze. The source does not say lust was all there was."
+        },
+        {
+          "line": 71,
+          "reason": "だけ explicitly singles out Celica as the only one still dressed."
+        },
+        {
+          "line": 72,
+          "reason": "俺も explicitly reciprocates."
+        },
+        {
+          "line": 89,
+          "reason": "全て is possession of all of her. 迸る gives the voice more force than 'poured.'"
+        },
+        {
+          "line": 94,
+          "reason": "その心 refers to the kindness she shows through both permission and her gaze."
+        },
+        {
+          "line": 107,
+          "reason": "やん is a resistance-like or protesting exclamation, even if its force is uncertain. 'Oh' erases it."
+        },
+        {
+          "line": 114,
+          "reason": "何度も indicates repetition. 'All the time' increases the frequency."
+        },
+        {
+          "line": 126,
+          "reason": "つもりはない concerns what he is doing now."
+        },
+        {
+          "line": 133,
+          "reason": "してもらいたい expresses wanting him to do it for her. 'It' retains the source's unnamed act."
+        },
+        {
+          "line": 142,
+          "reason": "The soft flesh envelops the tip before he feels the sinking. The draft makes entry happen at both points."
+        },
+        {
+          "line": 149,
+          "reason": "陰部 is broader than 'slit' here."
+        },
+        {
+          "line": 151,
+          "reason": "心は動かされ conveys motivation. 'Got the better of me' adds a stronger loss of control than the source states here."
+        },
+        {
+          "line": 158,
+          "reason": "The source mentions both the part having been inside her and being withdrawn, without naming the part."
+        },
+        {
+          "line": 165,
+          "reason": "嬉しそう reports how the sound seemed to Celica and does not remove the simultaneous pain."
+        },
+        {
+          "line": 168,
+          "reason": "なくなっていく carries those signs toward disappearing. This is his observation before later pain recurs."
+        },
+        {
+          "line": 184,
+          "reason": "どこか describes an impression of her expression, rather than saying she was nearly pleased."
+        },
+        {
+          "line": 185,
+          "reason": "The line states why she is glad. It does not explicitly say she has deduced it."
+        },
+        {
+          "line": 190,
+          "reason": "The immediate context treats the change as a bodily sensation and leaves deliberate agency unstated."
+        },
+        {
+          "line": 191,
+          "reason": "The omitted subject is the constriction he feels, not necessarily a voluntary action by Luna Clear."
+        },
+        {
+          "line": 192,
+          "reason": "The inversion refers to the grip. The text attributes intention only as a simile."
+        },
+        {
+          "line": 197,
+          "reason": "ほど describes a vivid impression of an audible impact and reports no actual sound."
+        },
+        {
+          "line": 199,
+          "reason": "であろう marks an inference. The draft's 'must have' makes it firmer."
+        },
+        {
+          "line": 204,
+          "reason": "視線を絡ませる is the sustained or mutual holding of a gaze."
+        },
+        {
+          "line": 206,
+          "reason": "The source presents the two actions together, with her stroking the main clause."
+        },
+        {
+          "line": 208,
+          "reason": "The utterance trails off with the result left unstated. This retains that suspended causal connection."
+        },
+        {
+          "line": 221,
+          "reason": "The surrounding scene establishes her as the one stroking him and Celica as the recipient."
+        }
+      ],
+      "name_fixes": [],
+      "uncertainties": [
+        "18: 抱く can range from holding to sexual intimacy. The context is comparative intimacy, and the wording leaves the precise acts unspecified.",
+        "42, 48, 73–74, 121, 135, 154, 186, 194 and 208: Retained deliberate interruption, silence, or incomplete thought. Line 194's unspoken verb is recoverable from 193–196 but stays unspoken.",
+        "52–53: Japanese does not mark noun number at 52. The draft's paired reading is supported by the breast image, but line 60 clearly shifts to one breast and one hard point. Line 52 is a deliberate visual fragment with no finite verb.",
+        "60 and 159: Retained presentational narration fragments, with sensory subject and possessors recovered by adjacent context.",
+        "65: Retained the dependent means phrases. The subject and actions are in 64.",
+        "69: How much present vs retrospective self-questioning is intended remains uncertain given tense shifts; the localized past-tense narration was kept.",
+        "83: Throbbing ache could signal emotional impact rather than simple distress. Preserved its force without specifying the emotion.",
+        "87: Kept the open-ended fear of what will happen to him. Surrounding context supports anxiety about his reaction without specifying a single outcome.",
+        "91: Reassurance and permission can overlap. Kept the English phrasing open.",
+        "107 and 144: Vocalizations include protest-like wording. 107 is restored without claiming a settled emotional intent; 144 remains unfinished because the exact object of そんな is unstated.",
+        "110, 117, 133, 156, 178, 185, 213–214, and 219–220: Kept suspended or clause-final rhythm. Referents are explicit where settled, but 133 leaves the act itself unnamed, 178 leaves the consequence unfinished, and 219 uses a short answer with its predicate in 218.",
+        "158: Referent is clear from the passage, but the visible part remains unnamed in the source wording. No explicit claim is made here about full withdrawal.",
+        "172: 破瓜 describes defloration. Kept wording compatible with the term's conventional meaning without asserting a diagnosis beyond the narrator's inference.",
+        "190–192: The physical source of the pressure is implied, while deliberate agency remains uncertain. The language retains Celica’s simile.",
+        "199: Celica infers a climax from the cry, so it remains uncertain.",
+        "209: What more he could have done is unspoken; kept unspoken.",
+        "217: ようだった can hedge the sense that warmth was welling up. The draft's 'felt' retains the perception."
+      ],
+      "follow_up": [
+        "Rows 81–160 use curly dialogue quotes in the draft where the surrounding stretches retain Japanese brackets. Accuracy edits preserve the draft wrappers; editorial will evaluate consistency and the result needs structural recheck."
+      ]
+    },
+    "editorial": {
+      "rows_examined": 222,
+      "edits": [
+        {
+          "line": 8,
+          "reason": "Aligns the opening narration with the surrounding past-tense scene."
+        },
+        {
+          "line": 14,
+          "reason": "Replaces an awkward abstract noun while preserving the tactile image."
+        },
+        {
+          "line": 16,
+          "reason": "Removes the mechanical phrase “brief opening” while retaining her use of the pause."
+        },
+        {
+          "line": 21,
+          "reason": "Keeps Celica's puzzlement in a natural spoken register."
+        },
+        {
+          "line": 25,
+          "reason": "Removes a stiff expression while retaining that she initiates this kiss."
+        },
+        {
+          "line": 29,
+          "reason": "Removes the awkward nominal phrase “my desire for us to touch more.”"
+        },
+        {
+          "line": 35,
+          "reason": "Uses natural phrasing for the stronger, leaping heartbeat."
+        },
+        {
+          "line": 45,
+          "reason": "Repairs a dangling modifier and aligns narrative tense."
+        },
+        {
+          "line": 58,
+          "reason": "Clarifies the increasing area of contact without the abstract “let my touch cover.”"
+        },
+        {
+          "line": 64,
+          "reason": "Preserves the repeated emphasis in idiomatic English."
+        },
+        {
+          "line": 69,
+          "reason": "Removes duplicated wording and misplaced dialogue wrappers from an unvoiced thought."
+        },
+        {
+          "line": 80,
+          "reason": "Makes the description of her voice idiomatic."
+        },
+        {
+          "line": 81,
+          "reason": "Smooths the nested “think about how it'll feel” phrasing and restores the source-style quote marks."
+        },
+        {
+          "line": 85,
+          "reason": "Punctuation only. Restores source-style outer dialogue quote marks."
+        },
+        {
+          "line": 86,
+          "reason": "Punctuation only. Restores source-style outer dialogue quote marks."
+        },
+        {
+          "line": 87,
+          "reason": "Punctuation only. Restores source-style outer dialogue quote marks."
+        },
+        {
+          "line": 89,
+          "reason": "Prevents the phrasing from momentarily making her heart sound like a second source of the voice."
+        },
+        {
+          "line": 91,
+          "reason": "Punctuation only. Restores source-style outer dialogue quote marks."
+        },
+        {
+          "line": 95,
+          "reason": "Punctuation only. Restores source-style outer dialogue quote marks."
+        },
+        {
+          "line": 96,
+          "reason": "Punctuation only. Restores source-style outer dialogue quote marks."
+        },
+        {
+          "line": 97,
+          "reason": "Punctuation only. Restores source-style outer dialogue quote marks."
+        },
+        {
+          "line": 99,
+          "reason": "Repairs the awkward construction “lost myself sucking.”"
+        },
+        {
+          "line": 100,
+          "reason": "Punctuation only. Restores source-style outer dialogue quote marks."
+        },
+        {
+          "line": 101,
+          "reason": "Punctuation only. Restores source-style outer dialogue quote marks."
+        },
+        {
+          "line": 104,
+          "reason": "Punctuation only. Restores source-style outer dialogue quote marks."
+        },
+        {
+          "line": 106,
+          "reason": "Makes the physical description idiomatic."
+        },
+        {
+          "line": 107,
+          "reason": "Punctuation only. Restores source-style outer dialogue quote marks."
+        },
+        {
+          "line": 109,
+          "reason": "Punctuation only. Restores source-style outer dialogue quote marks."
+        },
+        {
+          "line": 110,
+          "reason": "Punctuation only. Restores source-style outer dialogue quote marks."
+        },
+        {
+          "line": 112,
+          "reason": "Punctuation only. Restores source-style outer dialogue quote marks."
+        },
+        {
+          "line": 113,
+          "reason": "Punctuation only. Restores source-style outer dialogue quote marks."
+        },
+        {
+          "line": 114,
+          "reason": "Punctuation only. Restores source-style outer dialogue quote marks."
+        },
+        {
+          "line": 115,
+          "reason": "Punctuation only. Restores source-style outer dialogue quote marks."
+        },
+        {
+          "line": 116,
+          "reason": "Punctuation only. Restores source-style outer dialogue quote marks."
+        },
+        {
+          "line": 117,
+          "reason": "Punctuation only. Restores source-style outer dialogue quote marks."
+        },
+        {
+          "line": 120,
+          "reason": "Punctuation only. Restores source-style outer dialogue quote marks."
+        },
+        {
+          "line": 121,
+          "reason": "Punctuation only. Restores source-style outer dialogue quote marks."
+        },
+        {
+          "line": 122,
+          "reason": "Makes Luna Clear's embarrassment sound spoken and restores the source-style quote marks."
+        },
+        {
+          "line": 124,
+          "reason": "Replaces the stiff phrasing “made her face me squarely.”"
+        },
+        {
+          "line": 125,
+          "reason": "Punctuation only. Restores source-style outer dialogue quote marks."
+        },
+        {
+          "line": 126,
+          "reason": "Punctuation only. Restores source-style outer dialogue quote marks."
+        },
+        {
+          "line": 127,
+          "reason": "Punctuation only. Restores source-style outer dialogue quote marks."
+        },
+        {
+          "line": 128,
+          "reason": "Replaces a clinical anatomical phrase with narration consistent with the scene's register."
+        },
+        {
+          "line": 130,
+          "reason": "Punctuation only. Restores source-style outer dialogue quote marks."
+        },
+        {
+          "line": 131,
+          "reason": "Punctuation only. Restores source-style outer dialogue quote marks."
+        },
+        {
+          "line": 133,
+          "reason": "Punctuation only. Restores source-style outer dialogue quote marks."
+        },
+        {
+          "line": 135,
+          "reason": "Punctuation only. Restores source-style outer dialogue quote marks."
+        },
+        {
+          "line": 137,
+          "reason": "Punctuation only. Restores source-style outer dialogue quote marks."
+        },
+        {
+          "line": 139,
+          "reason": "Removes redundant motion verbs and makes the degree of sensation clear."
+        },
+        {
+          "line": 140,
+          "reason": "Punctuation only. Restores source-style outer dialogue quote marks."
+        },
+        {
+          "line": 141,
+          "reason": "Punctuation only. Restores source-style outer dialogue quote marks."
+        },
+        {
+          "line": 144,
+          "reason": "Punctuation only. Restores source-style outer dialogue quote marks."
+        },
+        {
+          "line": 145,
+          "reason": "Makes the scream's effect clear without the awkward “checked the urge to lose control.”"
+        },
+        {
+          "line": 148,
+          "reason": "Punctuation only. Restores source-style outer dialogue quote marks."
+        },
+        {
+          "line": 152,
+          "reason": "Punctuation only. Restores source-style outer dialogue quote marks."
+        },
+        {
+          "line": 153,
+          "reason": "Punctuation only. Restores source-style outer dialogue quote marks."
+        },
+        {
+          "line": 154,
+          "reason": "Punctuation only. Restores source-style outer dialogue quote marks."
+        },
+        {
+          "line": 155,
+          "reason": "Punctuation only. Restores source-style outer dialogue quote marks."
+        },
+        {
+          "line": 156,
+          "reason": "Punctuation only. Restores source-style outer dialogue quote marks."
+        },
+        {
+          "line": 157,
+          "reason": "Punctuation only. Restores source-style outer dialogue quote marks."
+        },
+        {
+          "line": 158,
+          "reason": "Untangles the order of observation and withdrawal while keeping the object unnamed."
+        },
+        {
+          "line": 165,
+          "reason": "Removes a long interruption between the object and its verb while preserving the narrator's reading of her voice."
+        },
+        {
+          "line": 184,
+          "reason": "Replaces the awkward “something in her expression looked pleased” while preserving the narrator's tentative impression."
+        },
+        {
+          "line": 186,
+          "reason": "Gives Celica idiomatic speech while keeping the escalation and unfinished thought."
+        },
+        {
+          "line": 196,
+          "reason": "Removes the awkward collocation “I shot out my semen” while preserving the force and image."
+        },
+        {
+          "line": 204,
+          "reason": "Replaces the awkward intransitive “our gazes held” while preserving the reciprocal glance."
+        },
+        {
+          "line": 221,
+          "reason": "Removes the repetitive adverbial construction while retaining the progressive effect."
+        }
+      ],
+      "name_fixes": [],
+      "uncertainties": [],
+      "follow_up": []
+    },
+    "recheck": {
+      "rows_examined": 178,
+      "edits": [
+        {
+          "line": 18,
+          "reason": "In context, the verb refers to previous intimate encounters. The new wording makes the scope of the comparison clear."
+        },
+        {
+          "line": 21,
+          "reason": "Restores the question Celica asks himself and the onset of the feeling."
+        },
+        {
+          "line": 25,
+          "reason": "Her initiative is confined to this kiss. The editorial wording suggests that she took charge more generally."
+        },
+        {
+          "line": 29,
+          "reason": "Restores the mutual contact in the Japanese and the buildup from wanting more contact to deepening the kiss."
+        },
+        {
+          "line": 45,
+          "reason": "Restores Celica's sense of obligation and lets his hand stop in response to the conflict, without implying he made a separate conscious decision."
+        },
+        {
+          "line": 64,
+          "reason": "Keeps the first repeated desire together with its deliberate comma pause, followed by the separate desire to know more."
+        },
+        {
+          "line": 69,
+          "reason": "Keeps the editorial repair of the stray duplicate and restores the original negative rhetorical question."
+        },
+        {
+          "line": 122,
+          "reason": "The spoken question expresses her flustered uncertainty and keeps the reference to her face that the narration picks up in the next row."
+        },
+        {
+          "line": 124,
+          "reason": "The action directs her face by the chin. The source does not require eye contact."
+        },
+        {
+          "line": 128,
+          "reason": "Restores the specified lower abdomen. The editorial wording shifts the anatomical target below the waist."
+        },
+        {
+          "line": 139,
+          "reason": "Restores the rushing motion and the immediate numbing sensation, without adding that the sensation left him numb afterward."
+        },
+        {
+          "line": 145,
+          "reason": "The scream checks a mounting urge. The changed wording shifts the object of the stopping to Celica's act of losing control."
+        },
+        {
+          "line": 158,
+          "reason": "Restores the detail of where the portion had been while preserving the source's omission of the object's name. The red liquid remains unnamed."
+        },
+        {
+          "line": 185,
+          "reason": "The causal ending makes his pleasure the reason for her gladness. The English states that relationship and retains her trailing pause."
+        },
+        {
+          "line": 186,
+          "reason": "Restores the spoken escalation as a separate turn of thought and leaves the final admission unfinished."
+        },
+        {
+          "line": 204,
+          "reason": "The source describes how briefly they could sustain the shared gaze after she looks at him, before he lowers his face."
+        }
+      ],
+      "name_fixes": [],
+      "uncertainties": [
+        {
+          "line": 69,
+          "note": "Celica is thinking to himself. The negative question retains his suspicion without asserting that Luna Clear actually saw him that way."
+        },
+        {
+          "line": 133,
+          "note": "The act remains unstated in her response, as it is in the source."
+        },
+        {
+          "line": 158,
+          "note": "The referent is recoverable from context, but the Japanese names only the portion that was inside and the red liquid. The English retains those omissions."
+        }
+      ],
+      "follow_up": [
+        {
+          "line": 18,
+          "issue": "Referral resolved. In context, the verb refers to previous intimate encounters. The new wording makes the scope of the comparison clear."
+        },
+        {
+          "line": 122,
+          "issue": "Referral resolved. The spoken question expresses her flustered uncertainty and keeps the reference to her face that the narration picks up in the next row. Proofread this revised target again, including ellipsis style. The earlier proofreading target for this row has been superseded."
+        },
+        {
+          "line": 185,
+          "issue": "Referral resolved. The causal ending makes his pleasure the reason for her gladness. The English states that relationship and retains her trailing pause."
+        },
+        {
+          "line": 204,
+          "issue": "Referral resolved. The source describes how briefly they could sustain the shared gaze after she looks at him, before he lowers his face."
+        }
+      ]
+    },
+    "proofreading": {
+      "rows_examined": 222,
+      "edits": [
+        {
+          "line": 45,
+          "reason": "Repairs a dangling modifier while keeping the stop involuntary."
+        },
+        {
+          "line": 52,
+          "reason": "Makes the plural image grammatically consistent while preserving the deliberate fragment."
+        },
+        {
+          "line": 81,
+          "reason": "Matches the surrounding English ellipsis typography while preserving the pauses."
+        },
+        {
+          "line": 95,
+          "reason": "Matches the surrounding English ellipsis typography while preserving the pauses."
+        },
+        {
+          "line": 96,
+          "reason": "Matches the surrounding English ellipsis typography while preserving the pauses."
+        },
+        {
+          "line": 97,
+          "reason": "Matches the surrounding English ellipsis typography while preserving the pauses."
+        },
+        {
+          "line": 101,
+          "reason": "Matches the surrounding English ellipsis typography while preserving the pauses."
+        },
+        {
+          "line": 104,
+          "reason": "Matches the surrounding English ellipsis typography while preserving the pauses."
+        },
+        {
+          "line": 107,
+          "reason": "Matches the surrounding English ellipsis typography while preserving the pauses."
+        },
+        {
+          "line": 110,
+          "reason": "Matches the surrounding English ellipsis typography while preserving the pauses."
+        },
+        {
+          "line": 113,
+          "reason": "Matches the surrounding English ellipsis typography while preserving the pauses."
+        },
+        {
+          "line": 117,
+          "reason": "Matches the surrounding English ellipsis typography while preserving the pauses. Matches the apostrophe style used throughout the scene."
+        },
+        {
+          "line": 119,
+          "reason": "Matches the apostrophe style used throughout the scene."
+        },
+        {
+          "line": 120,
+          "reason": "Matches the surrounding English ellipsis typography while preserving the pauses."
+        },
+        {
+          "line": 121,
+          "reason": "Matches the surrounding English ellipsis typography while preserving the pauses."
+        },
+        {
+          "line": 122,
+          "reason": "Matches the surrounding English ellipsis typography while preserving the pauses."
+        },
+        {
+          "line": 125,
+          "reason": "Matches the surrounding English ellipsis typography while preserving the pauses."
+        },
+        {
+          "line": 127,
+          "reason": "Matches the surrounding English ellipsis typography while preserving the pauses."
+        },
+        {
+          "line": 131,
+          "reason": "Matches the surrounding English ellipsis typography while preserving the pauses. Matches the apostrophe style used throughout the scene."
+        },
+        {
+          "line": 133,
+          "reason": "Matches the surrounding English ellipsis typography while preserving the pauses. Matches the apostrophe style used throughout the scene."
+        },
+        {
+          "line": 135,
+          "reason": "Matches the surrounding English ellipsis typography while preserving the pauses."
+        },
+        {
+          "line": 137,
+          "reason": "Matches the surrounding English ellipsis typography while preserving the pauses."
+        },
+        {
+          "line": 144,
+          "reason": "Matches the surrounding English ellipsis typography while preserving the pauses."
+        },
+        {
+          "line": 148,
+          "reason": "Matches the surrounding English ellipsis typography while preserving the pauses."
+        },
+        {
+          "line": 152,
+          "reason": "Matches the surrounding English ellipsis typography while preserving the pauses."
+        },
+        {
+          "line": 153,
+          "reason": "Matches the surrounding English ellipsis typography while preserving the pauses."
+        },
+        {
+          "line": 154,
+          "reason": "Matches the surrounding English ellipsis typography while preserving the pauses. Removes a space inside a single interrupted word."
+        },
+        {
+          "line": 155,
+          "reason": "Matches the surrounding English ellipsis typography while preserving the pauses."
+        },
+        {
+          "line": 156,
+          "reason": "Matches the surrounding English ellipsis typography while preserving the pauses."
+        },
+        {
+          "line": 186,
+          "reason": "Separates the interjection from the following unfinished sentence."
+        }
+      ],
+      "name_fixes": [],
+      "uncertainties": [],
+      "follow_up": [
+        {
+          "line": 18,
+          "issue": "Referral resolved. The revised narration establishes prior intimate encounters and identifies the feeling as new."
+        },
+        {
+          "line": 122,
+          "issue": "Referral resolved. The revised question reads naturally, retains the facial expression echoed in row 123, and uses the surrounding single-character ellipsis in the proofreading patch."
+        },
+        {
+          "line": 185,
+          "issue": "Referral resolved. The revised line makes his pleasure the reason she is glad and already ends in a single-character ellipsis."
+        },
+        {
+          "line": 204,
+          "issue": "Referral resolved. The revised narration preserves the brief shared gaze before Celica lowers his face."
+        }
+      ]
+    }
+  },
+  "model": "gpt-6.2-sol",
+  "mode": "pipeline",
+  "source_language": "ja",
+  "target_language": "en",
+  "source_sha256": "33c8e775024f22dbf45e079b5d632b6056d1532c70bfbea7e1c43a1917e0e17f",
+  "glossary_sha256": "0c09721046b9db24a2e130148bdaedeb54ec0d451e6795ce207158855604e32a",
+  "groundwork": {
+    "rows_examined": 222,
+    "source_notes": [
+      "Celica speaks in voice 62 and narrates in the first person through untagged lines. Luna Clear speaks in voice 12827 and later tags. Her name is Luna Clear; line 153 deliberately begins with Luna before the full name.",
+      "Lines 8-80 progress from uncertainty and a kiss to reciprocal interest. In 66-78 Celica fears the reason Luna Clear wants him to stop, then finds that she wants to see him too. The look he objects to mirrors her earlier objection.",
+      "Lines 81-160 alternate between the narrator's arousal and apprehension. Luna Clear begins recollecting childhood in 117-121, clearly separate from the present. Her discomfort and repeated requests to wait at 152-156 are explicit. Do not harmonize them with prior or later permission.",
+      "Lines 161-222 include a request for greater gentleness and a separate later permission, then an invitation left incomplete, aftermath and sleep. The assertion about pain in 161 belongs to Luna Clear's dialogue. Celica's claim at 159 belongs to his narration."
+    ],
+    "ambiguities": [
+      "48 leaves Luna Clear's conditional thought unfinished. 52-53 uses a nipple image without a reliable count. 87 is specifically Celica's uncertainty about what will happen to him. 133 omits the intimate act from her answer. 158 describes withdrawal and blood without explicitly naming the object in Japanese. 194 leaves the invited action unfinished. 199 expresses inference rather than certainty. 209 does not specify what else he could have done."
+    ],
+    "constraints": [
+      "English benchmark; no character or byte budget and no in-game render validation. Keep one row per numbered source row. Preserve lines 1-3 exactly, indentation and wrappers in lines 4-7, scene ID and script markers, and exact voice tags and positions. Translate speaker names, readable metadata and dialogue. Deliberate hesitation, interruptions and vocalizations matter. Translate readings in ruby notation as the base Japanese meaning.",
+      "Use shared glossary including Celica, Luna Clear and Graveyard of the Gods. Celica and Luna Clear are the only present speakers. Preserve the two voices and the limited first-person point of view."
+    ]
+  },
+  "translation_sha256": "fc1bfa583d0b7180aa46382764b8c2ae3d8697d02203ec48e1029c2ccfa54036"
+}

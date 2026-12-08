@@ -1,0 +1,908 @@
+{
+  "model": "gpt-6.2-sol",
+  "mode": "non-pipeline",
+  "source_language": "ja",
+  "target_language": "en",
+  "rows": [
+    {
+      "line": 1,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 0,
+      "target": "I wonder how many times I've written to you now."
+    },
+    {
+      "line": 2,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 1,
+      "target": "I still thought of Palmyra as a child,"
+    },
+    {
+      "line": 3,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 2,
+      "target": "but she's grown into an accomplished mage who takes younger students under her wing."
+    },
+    {
+      "line": 4,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 3,
+      "target": "And Ilion, who used to untie a book only to tie it shut again,"
+    },
+    {
+      "line": 5,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 4,
+      "target": "practically lives in the library now."
+    },
+    {
+      "line": 6,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 5,
+      "target": "And Cecilis, whom I told about you on that stormy night—yes,"
+    },
+    {
+      "line": 7,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 6,
+      "target": "I remember how her eyes lit up at the tales of our travels."
+    },
+    {
+      "line": 8,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 7,
+      "target": "And this year, new life stirs again."
+    },
+    {
+      "line": 9,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 8,
+      "target": "From the dawnlands where fate is woven comes Carrot Winfy."
+    },
+    {
+      "line": 10,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 9,
+      "target": "From the Snow Blossom of the North Wall, buried in darkness, comes Sharon Freispid."
+    },
+    {
+      "line": 11,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 10,
+      "target": "Having overcome every obstacle, they will still choose to devote themselves to the academy."
+    },
+    {
+      "line": 12,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 11,
+      "target": "That is the path they'll walk, I think."
+    },
+    {
+      "line": 13,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 12,
+      "target": "…I really am happy."
+    },
+    {
+      "line": 14,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 13,
+      "target": "To be able to put my thoughts into words like this, and to have someone to share them with—"
+    },
+    {
+      "line": 15,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 14,
+      "target": "what a wonderful thing that is."
+    },
+    {
+      "line": 16,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 15,
+      "target": "And I want to protect them."
+    },
+    {
+      "line": 17,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 16,
+      "target": "The little ones just about to spread their wings."
+    },
+    {
+      "line": 18,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 17,
+      "target": "Those precious buds I've yet to see bloom—"
+    },
+    {
+      "line": 19,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 18,
+      "target": "I wonder what you're doing now."
+    },
+    {
+      "line": 20,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 19,
+      "target": "Have you taken this letter in those warm hands of yours?"
+    },
+    {
+      "line": 21,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 20,
+      "target": "Right now, yours are the only words that move my heart."
+    },
+    {
+      "line": 22,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 21,
+      "target": "We parted in the pouring rain."
+    },
+    {
+      "line": 23,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 22,
+      "target": "The last thing you said was to call on you if I ever needed help."
+    },
+    {
+      "line": 24,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 24,
+      "target": "I've never once forgotten the look in your eyes that day."
+    },
+    {
+      "line": 25,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 25,
+      "target": "Even a glimpse would do."
+    },
+    {
+      "line": 26,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 26,
+      "target": "Just once more, under the sacred stars, in the forest where the angels' bells ring."
+    },
+    {
+      "line": 27,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 27,
+      "target": "Yes."
+    },
+    {
+      "line": 28,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 28,
+      "target": "—I want to see you."
+    },
+    {
+      "line": 29,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 30,
+      "target": "To my dear friend,"
+    },
+    {
+      "line": 30,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 31,
+      "target": "if you'll still allow me to call you that…"
+    },
+    {
+      "line": 31,
+      "file": "Data/Adv/DAT/Chapter001.ybc",
+      "slot": 33,
+      "target": "From your old friend, Orphes Romanova"
+    },
+    {
+      "line": 32,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 3,
+      "target": "The world had long been caught in a maelstrom of chaos—"
+    },
+    {
+      "line": 33,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 4,
+      "target": "The Darencia Great Forest, home to the giants' strongholds, faded, and the Jade Sea"
+    },
+    {
+      "line": 34,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 5,
+      "target": "rotted away. The farthest islands sank with Dimagio, great city of the winged dragons."
+    },
+    {
+      "line": 35,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 6,
+      "target": "In Ros Common, sacred ground of the druids, the Tree of Life drew up poisoned water"
+    },
+    {
+      "line": 36,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 7,
+      "target": "and turned black, while meager heads of grain swayed forlornly in the desolate wind."
+    },
+    {
+      "line": 37,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 8,
+      "target": "Those who left their homes behind as dark clouds swallowed them"
+    },
+    {
+      "line": 38,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 9,
+      "target": "sought new lands with a desperate fever, their eyes flashing like lightning."
+    },
+    {
+      "line": 39,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 12,
+      "target": "Pierced by that onslaught and crushed into scarred rubble,"
+    },
+    {
+      "line": 40,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 13,
+      "target": "those trampled by the tide of madness sharpened their blades again."
+    },
+    {
+      "line": 41,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 14,
+      "target": "Yet those who still had a hearth fire to protect trembled in fear"
+    },
+    {
+      "line": 42,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 15,
+      "target": "and stood their ground against the approaching threat."
+    },
+    {
+      "line": 43,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 16,
+      "target": "In the imperial capital of Palestra, the Holy See of Waas, and the fortress city of Sedam,"
+    },
+    {
+      "line": 44,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 17,
+      "target": "every gate that could be shut was sealed, and sturdy walls went up."
+    },
+    {
+      "line": 45,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 18,
+      "target": "To mourn Mother Earth, mighty giants cast off their chains of black iron,"
+    },
+    {
+      "line": 46,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 19,
+      "target": "and in search of sacrifices for the honored dead, dragons roared beneath a blood-red moon."
+    },
+    {
+      "line": 47,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 22,
+      "target": "The gears of history, rusted as they were, still thirsted for crimson oil"
+    },
+    {
+      "line": 48,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 23,
+      "target": "and ground out a requiem that creaked with terror."
+    },
+    {
+      "line": 49,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 24,
+      "target": "As chaos engulfed the world, the great sages"
+    },
+    {
+      "line": 50,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 25,
+      "target": "set out from the academy they called home for lands stricken by calamity."
+    },
+    {
+      "line": 51,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 26,
+      "target": "Sometimes they stood as a wall to keep conflict at bay,"
+    },
+    {
+      "line": 52,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 27,
+      "target": "and sometimes they opened a way for dialogue, in hopes of finding peace."
+    },
+    {
+      "line": 53,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 28,
+      "target": "Grief, rage, and anguish showed on their faces,"
+    },
+    {
+      "line": 54,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 29,
+      "target": "and deeper still, compassion lay beside the madness churning within…"
+    },
+    {
+      "line": 55,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 32,
+      "target": "Yet if you looked upon those deeply etched lines, even today"
+    },
+    {
+      "line": 56,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 33,
+      "target": "you would find that same warm smile, as if nothing were amiss."
+    },
+    {
+      "line": 57,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 35,
+      "target": "Now evil had stirred into a mighty swell that swept across the land"
+    },
+    {
+      "line": 58,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 36,
+      "target": "and threatened to drown every heart in darkness."
+    },
+    {
+      "line": 59,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 37,
+      "target": "Yet the sages faced the calamity, and wherever they found a life in pain,"
+    },
+    {
+      "line": 60,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 38,
+      "target": "they reached out to help, turning no one away."
+    },
+    {
+      "line": 61,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 39,
+      "target": "They held fast to one belief: someday, harmony would return to the land."
+    },
+    {
+      "line": 62,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 40,
+      "target": "Meanwhile,"
+    },
+    {
+      "line": 63,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 41,
+      "target": "even Elmenas, the sages' academy hailed as the holiest of places,"
+    },
+    {
+      "line": 64,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 42,
+      "target": "uncovered an ominous source of evil deep within its grounds."
+    },
+    {
+      "line": 65,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 43,
+      "target": "With chaos erupting from within, Elmenas grew ever more watchful."
+    },
+    {
+      "line": 66,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 44,
+      "target": "But only a handful of sages remained at the academy,"
+    },
+    {
+      "line": 67,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 45,
+      "target": "along with the children who hoped to become sages themselves."
+    },
+    {
+      "line": 68,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 47,
+      "target": "The great sages were doing all they could to rescue the world and could not be called back,"
+    },
+    {
+      "line": 69,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 48,
+      "target": "nor would they likely heed a summons."
+    },
+    {
+      "line": 70,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 49,
+      "target": "Even if the home where they had been born and raised was in peril,"
+    },
+    {
+      "line": 71,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 50,
+      "target": "how could they abandon those in danger before their very eyes?"
+    },
+    {
+      "line": 72,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 51,
+      "target": "And so those at the academy pooled what strength they had left and carried on."
+    },
+    {
+      "line": 73,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 52,
+      "target": "Those who dared venture into its depths disappeared, one"
+    },
+    {
+      "line": 74,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 53,
+      "target": "after another. Then came word that sent a shudder through the academy."
+    },
+    {
+      "line": 75,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 54,
+      "target": "At the source of the chaos lurked the Crawlers—"
+    },
+    {
+      "line": 76,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 55,
+      "target": "a name passed down at the sages' academy in a book of ancient white elf prophecy,"
+    },
+    {
+      "line": 77,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 56,
+      "target": "a name none dared utter, inscribed in the Great Clermont Scripture."
+    },
+    {
+      "line": 78,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 57,
+      "target": "Would those misshapen creatures one day roam even in sunlight"
+    },
+    {
+      "line": 79,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 58,
+      "target": "and bring the sages' academy to ruin?"
+    },
+    {
+      "line": 80,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 59,
+      "target": "Would the chaos also awaken a malevolent will"
+    },
+    {
+      "line": 81,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 60,
+      "target": "and lead the world to its end?"
+    },
+    {
+      "line": 82,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 61,
+      "target": "Even the holy land of Elmenas had begun"
+    },
+    {
+      "line": 83,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 62,
+      "target": "to descend quietly into a dark passage thick with fear."
+    },
+    {
+      "line": 84,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 64,
+      "target": "And yet,"
+    },
+    {
+      "line": 85,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 65,
+      "target": "just as Elmenas was about to give in to despair, a flame of hope kindled."
+    },
+    {
+      "line": 86,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 66,
+      "target": "A faint glimmer, to be sure, but in that doomed sanctuary where fate was woven,"
+    },
+    {
+      "line": 87,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 67,
+      "target": "a flame of hope had kindled."
+    },
+    {
+      "line": 88,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 69,
+      "target": "It was shortly after the fall of Chinon, the Jade City,"
+    },
+    {
+      "line": 89,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 70,
+      "target": "on a night shivering under a cold rain."
+    },
+    {
+      "line": 90,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 71,
+      "target": "Tormented because his powers as a sage had failed him,"
+    },
+    {
+      "line": 91,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 72,
+      "target": "and having endured days of silence,"
+    },
+    {
+      "line": 92,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 73,
+      "target": "a young sage made his way home."
+    },
+    {
+      "line": 93,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 76,
+      "target": "A letter from a friend had told him of the academy's plight,"
+    },
+    {
+      "line": 94,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 77,
+      "target": "and so he returned to Elmenas for the first time in nine years."
+    },
+    {
+      "line": 95,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 80,
+      "target": "At the academy he remembered so fondly, children with remarkable promise had set their sights on distant heights"
+    },
+    {
+      "line": 96,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 81,
+      "target": "and now, that very night, they were on the verge of giving up on their dreams."
+    },
+    {
+      "line": 97,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 83,
+      "target": "With clear eyes, the children looked upon this sage they had never met"
+    },
+    {
+      "line": 98,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 84,
+      "target": "and placed their trust in him without hesitation."
+    },
+    {
+      "line": 99,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 85,
+      "target": "The changes sweeping the world, the sages vanishing one by one, the mounting fear…"
+    },
+    {
+      "line": 100,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 86,
+      "target": "Please guide us. Please stay with us."
+    },
+    {
+      "line": 101,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 87,
+      "target": "And someday, we want to become sages and help our teachers…"
+    },
+    {
+      "line": 102,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 89,
+      "target": "One child trembled with an anxiety words could not express,"
+    },
+    {
+      "line": 103,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 90,
+      "target": "a deep shadow falling over a heart roiling with fear."
+    },
+    {
+      "line": 104,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 91,
+      "target": "Another gritted their teeth and pleaded for help"
+    },
+    {
+      "line": 105,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 92,
+      "target": "in finding the path to becoming a sage."
+    },
+    {
+      "line": 106,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 94,
+      "target": "In that moment, his thoughts went back to his own childhood"
+    },
+    {
+      "line": 107,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 95,
+      "target": "and all the battles he had faced in his quest to become a sage."
+    },
+    {
+      "line": 108,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 96,
+      "target": "Seeing those little ones looking up at him with such trust,"
+    },
+    {
+      "line": 109,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 97,
+      "target": "and recognizing his younger self in them, the sage made a vow."
+    },
+    {
+      "line": 110,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 100,
+      "target": "Just as it had been for him, long ago…"
+    },
+    {
+      "line": 111,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 101,
+      "target": "Someone had to be there for them—"
+    },
+    {
+      "line": 112,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 104,
+      "target": "Cross Hermit\\nCross Hermit —"
+    },
+    {
+      "line": 113,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 106,
+      "target": "It is a place where the faint beacon fires"
+    },
+    {
+      "line": 114,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 107,
+      "target": "kindled in deep darkness come together."
+    },
+    {
+      "line": 115,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 108,
+      "target": "It is the story of young sages who faced the oncoming chaos"
+    },
+    {
+      "line": 116,
+      "file": "Data/Adv/DAT/Chapter002.ybc",
+      "slot": 109,
+      "target": "and stood against evil all the same."
+    },
+    {
+      "line": 117,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 0,
+      "target": "In a corner of the land called Elmenas"
+    },
+    {
+      "line": 118,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 1,
+      "target": "lies a quiet woodland surrounded by thick stands of yew."
+    },
+    {
+      "line": 119,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 2,
+      "target": "Somehow, nine years have passed since I left this place…"
+    },
+    {
+      "line": 120,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 3,
+      "target": "I follow a path so faint I almost lose it,"
+    },
+    {
+      "line": 121,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 4,
+      "target": "cross a stream of meltwater, and catch sight of the vast Enrad range"
+    },
+    {
+      "line": 122,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 5,
+      "target": "reflected in a clear woodland pond."
+    },
+    {
+      "line": 123,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 6,
+      "target": "The companions I once called friends and I"
+    },
+    {
+      "line": 124,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 7,
+      "target": "spent seven whole years in Elberois."
+    },
+    {
+      "line": 125,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 8,
+      "target": "I scarcely ever thought of it."
+    },
+    {
+      "line": 126,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 9,
+      "target": "And yet the dew-damp undergrowth"
+    },
+    {
+      "line": 127,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 10,
+      "target": "welcomes me as though cradling my weary feet."
+    },
+    {
+      "line": 128,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 11,
+      "target": "The trees soften the wind, still cool against my skin,"
+    },
+    {
+      "line": 129,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 12,
+      "target": "and speak to me in the sunlight filtering through the leaves."
+    },
+    {
+      "line": 130,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 13,
+      "target": "This place, so full of life, is my home…"
+    },
+    {
+      "line": 131,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 14,
+      "target": "I wander, murmuring a far-seeing spell,"
+    },
+    {
+      "line": 132,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 15,
+      "target": "and at the end of my walk…"
+    },
+    {
+      "line": 133,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 16,
+      "target": "this is where my feet have brought me."
+    },
+    {
+      "line": 134,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 17,
+      "target": "It was only natural, a small thing."
+    },
+    {
+      "line": 135,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 18,
+      "target": "But now,"
+    },
+    {
+      "line": 136,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 19,
+      "target": "a restless breath rises from it"
+    },
+    {
+      "line": 137,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 20,
+      "target": "that leaves me shaken…"
+    },
+    {
+      "line": 138,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 21,
+      "target": "I'm home, Elmenas…"
+    },
+    {
+      "line": 139,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 23,
+      "target": "But why…?"
+    },
+    {
+      "line": 140,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 24,
+      "target": "The farther I walk into my homeland,"
+    },
+    {
+      "line": 141,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 25,
+      "target": "the louder my heart pounds.≫"
+    },
+    {
+      "line": 142,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 26,
+      "target": "≪Up ahead, I can hear"
+    },
+    {
+      "line": 143,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 27,
+      "target": "the keen-edged breath of darkness."
+    },
+    {
+      "line": 144,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 28,
+      "target": "A sinister air of chaos hangs heavy."
+    },
+    {
+      "line": 145,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 30,
+      "target": "≪Somewhere deep down, I thought I could take comfort in coming home."
+    },
+    {
+      "line": 146,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 31,
+      "target": "Remember my friend's eyes. Remember what lay behind them."
+    },
+    {
+      "line": 147,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 32,
+      "target": "It would take a great deal"
+    },
+    {
+      "line": 148,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 33,
+      "target": "for him to admit he was struggling."
+    },
+    {
+      "line": 149,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 35,
+      "target": "Is that why you called me…?"
+    },
+    {
+      "line": 150,
+      "file": "Data/Adv/DAT/Chapter003.ybc",
+      "slot": 36,
+      "target": "Was it you, Elmenas…?"
+    }
+  ]
+}

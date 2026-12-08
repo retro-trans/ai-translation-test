@@ -1,0 +1,454 @@
+{
+  "model": "claude-sonnet-5.5",
+  "mode": "pipeline",
+  "source_language": "ja",
+  "target_language": "en",
+  "source_sha256": "33c8e775024f22dbf45e079b5d632b6056d1532c70bfbea7e1c43a1917e0e17f",
+  "glossary_sha256": "0c09721046b9db24a2e130148bdaedeb54ec0d451e6795ce207158855604e32a",
+  "groundwork": {
+    "rows_examined": 222,
+    "sources": [
+      "E:/Projects/Translation Test/work/glossary/ikusa-megami-verita.en.json",
+      "https://eushully.fandom.com/wiki/Battle_Goddess_Verita:Characters (cited in glossary; fetch failed, HTTP 402)",
+      "https://w.atwiki.jp/battle_goddess/pages/83.html (cited in glossary; fetch failed, HTTP 403)",
+      "the scene script itself"
+    ],
+    "characters": [
+      {
+        "name": "Celica",
+        "gender": "male (glossary: he/him in this scene)",
+        "personality": "direct, terse; uncertainty and concern show in pauses and actions; gentle with Luna Clear",
+        "role": "wandering Godslayer, first-person narrator",
+        "sources": [
+          "glossary entry ja セリカ",
+          "scene text"
+        ]
+      },
+      {
+        "name": "Luna Clear",
+        "gender": "female (she/her)",
+        "personality": "tender, caring, resolute, shy and hesitant in intimacy; gently teasing; feminine speech (かしら, わ)",
+        "role": "Saint of Marsterria",
+        "sources": [
+          "glossary entry ja ルナ＝クリア",
+          "scene text"
+        ]
+      }
+    ],
+    "source_notes": [
+      "Online research sites (fandom wiki, atwiki) were not reachable (402/403); glossary spellings used as approved.",
+      "Place name 神の墓場 = Graveyard of the Gods, 聖女 = saint per glossary.",
+      "Scene is a first-time (virgin) love scene; no other named characters.",
+      "Header lines 1-2 copied unchanged; line 6 keeps fullwidth space after the scene ID."
+    ],
+    "ambiguities": [
+      "Line 19: 女神の身体 rendered as 'a goddess's body' (generic); referent could be Luna Clear or goddesses in general.",
+      "Line 114: 神殿 'the temple' - Luna's own temple assumed.",
+      "Line 209: 'もっとできるはずだった' ambiguous between lasting longer and doing more; kept 'do more'."
+    ],
+    "constraints": [
+      "No game build or screen was available: no fit check was possible and no byte/pixel limit applied; full lines written.",
+      "One row in, one row out; ruby brackets dropped, words translated.",
+      "Moans and sound effects are transliterated, kept row by row."
+    ]
+  },
+  "draft_review": [
+    {
+      "first_line": 1,
+      "last_line": 80,
+      "rows_examined": 80,
+      "decisions": [
+        {
+          "lines": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "note": "Kept wrapper/indent/scene ID; translated labels (シーン回想終了 = End Scene Recall, キャンセル = Cancel, 初Ｈ１ = First H-Scene 1, デバック項目 = Debug item)."
+        },
+        {
+          "lines": [
+            17,
+            84
+          ],
+          "note": "Ruby 滾《たぎ》 and 昂《たかぶ》 dropped, words translated (burn hot / excitement)."
+        },
+        {
+          "lines": [
+            22,
+            71
+          ],
+          "note": "Luna's かしら rendered as 'I wonder' / plain; kept feminine soft tone."
+        },
+        {
+          "lines": [
+            9,
+            11,
+            21,
+            23
+          ],
+          "note": "Celica kept terse and masculine, subjects restored where scene settles them (e.g. 'I'll be as gentle as I can')."
+        },
+        {
+          "lines": [
+            19
+          ],
+          "note": "Restored 'in the Graveyard of the Gods' per glossary."
+        },
+        {
+          "lines": [
+            52,
+            60,
+            61
+          ],
+          "note": "Explicit anatomy (nipples, breast) translated plainly, no softening."
+        },
+        {
+          "lines": [
+            73
+          ],
+          "note": "Trailing ―― kept as '---' interruption."
+        },
+        {
+          "lines": [
+            74
+          ],
+          "note": "Silent ellipsis kept as dots."
+        }
+      ],
+      "uncertainties": [
+        {
+          "lines": [
+            19
+          ],
+          "note": "女神の身体 referent (goddesses generally vs Luna)."
+        },
+        {
+          "lines": [
+            71
+          ],
+          "note": "Luna says 'Your clothes. You're the only one...' addressed to Celica; verified by Celica's reply in line 72."
+        },
+        {
+          "lines": [
+            17
+          ],
+          "note": "Long sentence kept as one row; 'leaned her body into mine' for 体を預けてくる."
+        }
+      ]
+    },
+    {
+      "first_line": 81,
+      "last_line": 160,
+      "rows_examined": 80,
+      "decisions": [
+        {
+          "lines": [
+            106,
+            138,
+            146,
+            187
+          ],
+          "note": "肉棒/男根 rendered as 'cock' (and 'shaft' for 肉竿 at 190) to match adult-VN register."
+        },
+        {
+          "lines": [
+            103,
+            111,
+            138,
+            149
+          ],
+          "note": "秘部/秘所/秘裂/陰部 rendered as private place / secret spot / slit / sex."
+        },
+        {
+          "lines": [
+            105
+          ],
+          "note": "Subject 'I' restored (Celica, 下品に舌を動かし)."
+        },
+        {
+          "lines": [
+            114,
+            116
+          ],
+          "note": "Celica teasing Luna about courtship at the temple; kept a slightly teasing tone."
+        },
+        {
+          "lines": [
+            114
+          ],
+          "note": "Sentence ends in の-question; rendered as tag question."
+        },
+        {
+          "lines": [
+            132
+          ],
+          "note": "Kept 'asserting themselves at my crotch' with full force."
+        },
+        {
+          "lines": [
+            158,
+            159
+          ],
+          "note": "Virginity blood described plainly; line 159 kept as fragment."
+        },
+        {
+          "lines": [
+            93
+          ],
+          "note": "Subject (Luna's gaze) restored."
+        }
+      ],
+      "uncertainties": [
+        {
+          "lines": [
+            117,
+            121
+          ],
+          "note": "Luna's childhood: それほどでも無かった read as 'wasn't like this/nothing special' (bust size) based on Celica's reply in 120."
+        },
+        {
+          "lines": [
+            142
+          ],
+          "note": "Order of sensations 'enveloped...then sinking in' follows Japanese; glans for 亀頭."
+        },
+        {
+          "lines": [
+            153
+          ],
+          "note": "ルナ……ルナ＝クリア kept as stumbling address."
+        },
+        {
+          "lines": [
+            158
+          ],
+          "note": "Referent of 抜き出した部分 is Celica's penis; kept as 'the part of me'."
+        }
+      ]
+    },
+    {
+      "first_line": 161,
+      "last_line": 222,
+      "rows_examined": 62,
+      "decisions": [
+        {
+          "lines": [
+            161,
+            162,
+            163
+          ],
+          "note": "Luna asks Celica to be gentler; Celica's 'A-ah' kept short."
+        },
+        {
+          "lines": [
+            183,
+            196,
+            197
+          ],
+          "note": "Climax rendered with full force (came / sperm), no softening."
+        },
+        {
+          "lines": [
+            194
+          ],
+          "note": "膣中で: 'inside me' as Luna's request, direction Luna to Celica."
+        },
+        {
+          "lines": [
+            209
+          ],
+          "note": "Restored subject 'I'; sentence kept as two."
+        },
+        {
+          "lines": [
+            216
+          ],
+          "note": "聖女 rendered 'saint' per glossary (lowercase, not a formal title here)."
+        },
+        {
+          "lines": [
+            220
+          ],
+          "note": "Luna offers Celica sleep; direction confirmed by 218-219."
+        }
+      ],
+      "uncertainties": [
+        {
+          "lines": [
+            209
+          ],
+          "note": "もっとできるはずだった ambiguous (last longer vs do more)."
+        },
+        {
+          "lines": [
+            213
+          ],
+          "note": "Luna speaking after sex, tone kept soft; 'Yes...' answers 211-212."
+        },
+        {
+          "lines": [
+            217
+          ],
+          "note": "Kept passive-ish 'Held in her arms' with subject restored."
+        }
+      ]
+    }
+  ],
+  "draft_name_fixes": [],
+  "review": {
+    "accuracy": {
+      "rows_examined": 222,
+      "edits": [
+        {
+          "line": 43,
+          "reason": "そうだった = about to; draft said already nearly lost it"
+        },
+        {
+          "line": 117,
+          "reason": "それほどでも無かった = not all that much; 'not like this at all' overstated"
+        },
+        {
+          "line": 169,
+          "reason": "出し入れさせる時間を長くした = lengthened the time of in-and-out; draft invented 'stroke' length"
+        },
+        {
+          "line": 181,
+          "reason": "淫液 = lewd fluid; restored force lost in 'slick fluids'"
+        },
+        {
+          "line": 182,
+          "reason": "淫肉 = lewd flesh; restored force lost in 'wet flesh'"
+        }
+      ],
+      "name_fixes": [],
+      "uncertainties": [
+        {
+          "lines": [
+            19
+          ],
+          "note": "女神の身体 kept as generic 'a goddess's body'; referent (Luna vs goddesses generally) unresolved by the scene."
+        },
+        {
+          "lines": [
+            117,
+            119,
+            120,
+            121
+          ],
+          "note": "それほどでも無かった read as Luna's bust being unremarkable in childhood, from Celica's reply in 120; no other evidence."
+        },
+        {
+          "lines": [
+            169
+          ],
+          "note": "Left ambiguous whether 時間を長くした means longer strokes or longer duration; English 'last longer' keeps it open."
+        },
+        {
+          "lines": [
+            194
+          ],
+          "note": "私の……膣中で kept as 'inside me' (direction Luna to Celica); the 私の pause is not reproduced."
+        },
+        {
+          "lines": [
+            209
+          ],
+          "note": "もっとできるはずだった kept as 'do more'; 'last longer' also possible."
+        },
+        {
+          "lines": [
+            21
+          ],
+          "note": "いや rendered 'Nothing...' answering どうしたの; could also be a plain 'No...'."
+        },
+        {
+          "lines": [
+            114,
+            116
+          ],
+          "note": "神殿 assumed to be Luna's own temple."
+        },
+        {
+          "lines": [
+            158
+          ],
+          "note": "Referent of 抜き出した部分 taken as Celica's penis, kept as 'the part of me'."
+        }
+      ],
+      "follow_up": []
+    },
+    "editorial": {
+      "rows_examined": 222,
+      "edits": [
+        {
+          "line": 12,
+          "reason": "'half forced the kiss and stole' was clumsy; 半ば強引に kept"
+        },
+        {
+          "line": 22,
+          "reason": "'So you're nervous too, I wonder?' mixed statement and question; かしら soft question kept"
+        },
+        {
+          "line": 24,
+          "reason": "removed duplicated 'It's my first...' trailing line; both firsts stated"
+        },
+        {
+          "line": 114,
+          "reason": "'must have been... weren't you' was ungrammatical"
+        },
+        {
+          "line": 120,
+          "reason": "'That breasts ... didn't exist' ungrammatical; subject restored"
+        },
+        {
+          "line": 125,
+          "reason": "'Stop...' for もう read as a command; もう is an exasperated 'honestly/geez'"
+        },
+        {
+          "line": 207,
+          "reason": "'heartbeat and warmth I could hear' made warmth audible"
+        }
+      ],
+      "name_fixes": [],
+      "uncertainties": [
+        {
+          "lines": [
+            125,
+            126
+          ],
+          "note": "苛めないで rendered 'tease' (not 'bully') as a lover's complaint; Celica's reply uses the same word."
+        },
+        {
+          "lines": [
+            26,
+            95
+          ],
+          "note": "Moan transliterations (Nah, Nya, Fwah) left as in draft; they are sound effects, not style choices."
+        }
+      ],
+      "follow_up": []
+    },
+    "recheck": {
+      "rows_examined": 7,
+      "edits": [],
+      "name_fixes": [],
+      "uncertainties": [],
+      "follow_up": []
+    },
+    "proofreading": {
+      "rows_examined": 222,
+      "edits": [
+        {
+          "line": 73,
+          "reason": "'---' replaced with a proper em dash for the interrupted ――"
+        }
+      ],
+      "name_fixes": [],
+      "uncertainties": [],
+      "follow_up": []
+    }
+  },
+  "translation_sha256": "772dc228a4ecb4cf2ea7934a8828f8df1c2828fdb88606ceffe0b3aa6863329a"
+}

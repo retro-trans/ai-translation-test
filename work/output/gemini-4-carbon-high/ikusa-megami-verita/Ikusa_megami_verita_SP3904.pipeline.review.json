@@ -1,0 +1,501 @@
+{
+  "model": "gemini-4-carbon-high",
+  "mode": "pipeline",
+  "source_language": "ja",
+  "target_language": "en",
+  "source_sha256": "33c8e775024f22dbf45e079b5d632b6056d1532c70bfbea7e1c43a1917e0e17f",
+  "glossary_sha256": "0c09721046b9db24a2e130148bdaedeb54ec0d451e6795ce207158855604e32a",
+  "translation_sha256": "f7b820c75ce442ec20d7dc2cb0bb7cea969c57d1a0eb40f5206e6fe64a43d8fe",
+  "groundwork": {
+    "model": "gemini-4-carbon-high",
+    "sources": [
+      "e:\\Projects\\Translation Test\\work\\glossary\\ikusa-megami-verita.en.json",
+      "https://eushully.fandom.com/wiki/Battle_Goddess_Verita:Characters",
+      "https://w.atwiki.jp/verita/pages/15.html",
+      "https://w.atwiki.jp/verita/pages/16.html",
+      "https://w.atwiki.jp/battle_goddess/pages/83.html",
+      "https://www.bugbug.news/b_game/282751/"
+    ],
+    "characters": [
+      {
+        "ja": "セリカ",
+        "en": "Celica",
+        "full_en": "Celica Sylphil",
+        "nickname": null,
+        "gender": "male (he/him in this scene; inhabits the divine vessel of the War Goddess Astraea)",
+        "position": "Wandering Godslayer (神殺し) and first-person narrator (俺)",
+        "personality": "Direct, terse, stoic, and protective. Usually composed during mana-replenishment encounters, here he is overwhelmed by unfamiliar tender emotion and raw desire for Luna Clear, showing concern and acute guilt when causing her pain during her first time.",
+        "sources": [
+          "https://eushully.fandom.com/wiki/Battle_Goddess_Verita:Characters",
+          "https://w.atwiki.jp/verita/pages/15.html"
+        ]
+      },
+      {
+        "ja": "ルナ＝クリア",
+        "en": "Luna Clear",
+        "full_en": "Luna Clear",
+        "nickname": null,
+        "gender": "female (she/her)",
+        "position": "Saint of Marsterria (マーズテリアの聖女)",
+        "personality": "Devoted, poised, gentle, and earnest virgin maiden serving the War Goddess Marsterria. Speaks softly and politely (貴方/あなた, 〜わ/〜かしら), combining shy inexperience (first love, first kiss, first sexual union) with quiet resolve, selfless acceptance, and occasional playful warmth.",
+        "sources": [
+          "https://eushully.fandom.com/wiki/Battle_Goddess_Verita:Characters",
+          "https://w.atwiki.jp/battle_goddess/pages/83.html",
+          "https://www.bugbug.news/b_game/282751/"
+        ]
+      }
+    ],
+    "terms": [
+      {
+        "ja": "セリカ",
+        "en": "Celica",
+        "type": "character",
+        "notes": "Approved glossary short name used in speaker headers and dialogue."
+      },
+      {
+        "ja": "ルナ＝クリア",
+        "en": "Luna Clear",
+        "type": "character",
+        "notes": "Approved glossary spelling with space and no '=' or hyphen (51/51 Celica lines and 111/111 Luna Clear lines matched)."
+      },
+      {
+        "ja": "神の墓場",
+        "en": "Graveyard of the Gods",
+        "type": "place",
+        "notes": "Approved glossary rendering for the otherworldly Chapter 7 dungeon where divine power is cut off (line 19)."
+      },
+      {
+        "ja": "聖女",
+        "en": "saint",
+        "type": "title",
+        "notes": "Lowercase 'saint' in predicative/descriptive usage on line 216 ('truly those of a saint'), per glossary rule to capitalize only as part of a formal title."
+      },
+      {
+        "ja": "女神の身体",
+        "en": "the goddess's body",
+        "type": "lore_term",
+        "notes": "Refers on line 19 to Celica's own immortal vessel inherited from the War Goddess Astraea (not Luna Clear, who is human). In the Graveyard of the Gods, divine power is suppressed so his goddess body requires no magical power replenishment."
+      },
+      {
+        "ja": "魔力",
+        "en": "magical power",
+        "type": "lore_term",
+        "notes": "Used consistently twice on line 19 for the magical energy Celica's divine body normally craves when depleted."
+      },
+      {
+        "ja": "神殿",
+        "en": "the temple",
+        "type": "organization_place",
+        "notes": "Refers on line 114 to the Temple of Marsterria where Luna Clear served."
+      },
+      {
+        "ja": "シーン回想 / 回想",
+        "en": "Scene Replay",
+        "type": "system_ui",
+        "notes": "Consistent UI gallery term across engine control lines 4 and 7."
+      }
+    ],
+    "uncertainties": [
+      "Line 19 ('女神の身体'): Without series lore, 'the goddess's body' could be misread as referring to Luna Clear; verified via Eushully wiki/atwiki lore that Celica possesses Astraea's goddess body, and kept 'the goddess's body' rather than 'my goddess's body' (which could misread as '[my goddess]'s body').",
+      "Lines 4–7 ('setstr:' / 'sys:'): Decompiled AGE engine strings have no fixed byte-slot ceiling per Pipeline.md relocation rule, and symbols ▼ (U+25BC) and ☆ (U+2606) are preserved as runtime/debug markers while fullwidth space (U+3000) and fullwidth alphanumerics (Ｈ１) are normalized to ASCII."
+    ],
+    "constraints": [
+      "Exact 222 lines (UTF-8 without BOM, LF line endings), strictly one line in, one line out.",
+      "Lines 1–2 header comments preserved verbatim; line 3 kept blank.",
+      "Lines 4–7 preserve 4-space indentation, '(setstr: ...)' / '(sys: ...)' wrappers, '▼SP3904' ID, and '☆...☆' markers.",
+      "Dialogue lines preserve '<Speaker> (voice <n>): \"...\"' with exact voice IDs and glossary speaker names ('Celica', 'Luna Clear').",
+      "Kanji ruby annotations in source narration (lines 17 《たぎ》, 82 《たかぶ》, 84 《たぎ》) are Japanese reading aids and must be fully translated into English with zero leftover CJK/fullwidth characters.",
+      "Consistent past-tense first-person narration in English (resolving Japanese historical-present shifts) and full explicit fidelity without softening per Pipeline.md."
+    ]
+  },
+  "draft_review": [
+    {
+      "first_line": 1,
+      "last_line": 80,
+      "rows_examined": 80,
+      "decisions": [
+        "Checked boundary lookahead lines 81–84 before finalizing lines 78–80, confirming Luna Clear's 'はぁ……' (line 79) is an entranced sigh of admiration at Celica's bare physique rather than fatigue.",
+        "Preserved lines 1–3 verbatim and translated only the inner display/debug strings on lines 4–7 while retaining 4-space indentation, '(setstr: ...)' / '(sys: ...)', '▼SP3904', and '☆...☆'.",
+        "Rendered '女神の身体' on line 19 as 'the goddess's body' based on series lore (Celica's vessel from Astraea) and used glossary 'Graveyard of the Gods' for '神の墓場'.",
+        "Converted Japanese third-person listener self-reference on line 33 ('大きいな、ルナ＝クリアの胸の音') into natural direct second-person address ('Your heartbeat is really loud, Luna Clear.') while retaining the glossary name.",
+        "Restored Japanese pro-drop subjects and elided verbs across dialogue (e.g., line 9 'Are you nervous?', line 11 'I'll be...', line 23 'Maybe I am.', line 55 'you're so beautiful', line 72 'I'll take mine off right away.') while keeping deliberate interruptions/trail-offs unfinished (lines 10, 42, 48, 73).",
+        "Aligned the playful 'look' callback across lines 54 ('そんなに見ないで'), 76 ('そんなに見ないでくれるか？'), and 77 ('貴方もたくさん見たじゃない')."
+      ],
+      "uncertainties": [
+        "Line 26 ('ちゅ……ちゅく……'): Rendered voiced kiss onomatopoeia phonetically in English ('mwah... mmph...') rather than leaving Japanese romaji ('chuu... chuku...'), per Pipeline.md rule to translate sound effects written as words.",
+        "Line 40 ('っ！？'): Rendered voiceless glottal catch of breath as 'Kh?!' to match voiced male line 62 without leaving punctuation-only dialogue."
+      ]
+    },
+    {
+      "first_line": 81,
+      "last_line": 160,
+      "rows_examined": 80,
+      "decisions": [
+        "Checked preceding lines 78–80 and following lines 161–165 across both slice boundaries to verify continuity of naked embrace (line 81) and Luna Clear's reassurance immediately after Celica freezes at seeing virgin blood (lines 158–161).",
+        "Connected line 91 ('いいわよ') past internal narration lines 88–90 back to Celica's last spoken confession on line 87 ('自分が、どうなるか分からないから'), rendering it as reassuring acceptance ('It's all right.').",
+        "Translated explicit anatomical and erotic narration without softening per Pipeline.md ('sucked greedily', 'Working my tongue vulgarly and coating her breasts in saliva', 'cock', 'soaking-wet slit', 'glans', 'vaginal walls', 'virginity').",
+        "Preserved stammered partial name before full glossary name on line 153 ('Luna... Luna Clear') and mid-word gasped ellipsis break on line 154 ('plea...se...' for 'お願……い……')."
+      ],
+      "uncertainties": [
+        "Line 100 ('ちゅっ、ちゅううっ、ちゅぱ、んんっ'): Rendered Celica's fervent suckling and wet lip-release phonetically as 'Mmph, shlrrp, mm-pah, nngh!' to convey line 102 ('強く吸い付いた') without romaji.",
+        "Line 144 ('あ、そんなっ……'): Rendered startled overwhelm during first penetration as 'ah, no...' (paired with line 145 'scream'); kept ambiguous emotional shock rather than inventing a specific complaint."
+      ]
+    },
+    {
+      "first_line": 161,
+      "last_line": 222,
+      "rows_examined": 62,
+      "decisions": [
+        "Checked preceding lines 156–160 for boundary context so line 161 ('誰もが必ず経験する痛みだもの') directly answers Celica's frozen guilt over deflowering her, keeping gender-neutral 'everyone' rather than inventing 'every woman'.",
+        "Corrected potential English idiom trap on line 186 ('それどころか、もう俺は……'): rendered 'それどころか' escalatively as 'more than that, I'm already...' rather than 'far from it' (which would falsely negate 'It feels plenty good').",
+        "Restored distinct anatomical subject on line 190 ('her insides squeezed even harder around my shaft') so Japanese subject switch from 'ルナ＝クリアの声が' does not make her voice squeeze his shaft.",
+        "Used lowercase glossary term 'saint' on line 216 ('truly those of a saint') because '聖女' is used descriptively rather than as a formal title."
+      ],
+      "uncertainties": [
+        "Line 194 ('私の……膣中でっ'): In voiced Japanese eroge scripts, '膣中' in heroine dialogue is typically voiced 'なか' while visually specifying internal vaginal ejaculation. Rendered 'inside... right inside me!' to preserve explicit internal climax meaning, breathless particle fragment ('でっ'), and Luna Clear's gentle spoken register without clinical 'in my vagina!'"
+      ]
+    }
+  ],
+  "draft_name_fixes": [],
+  "review": {
+    "accuracy": {
+      "rows_examined": 222,
+      "edits": [
+        {
+          "line": 14,
+          "before": "Their soft, springy fullness felt so pleasant that I traced over them with my tongue in a caress.",
+          "after": "Their soft yet springy resilience felt so pleasant that I traced over them with my tongue as if caressing them.",
+          "reason": "Restore contrastive nuance of 柔らかくも ('soft yet springy') and simile 撫でるように ('as if caressing')."
+        },
+        {
+          "line": 19,
+          "before": "It resembled the craving I felt when I lost magical power, yet it was different—and in the first place, here in the Graveyard of the Gods, the goddess's body does not even require magical power.",
+          "after": "It resembled the craving I felt when depleted of magical power, yet it was different—and in the first place, here in the Graveyard of the Gods, even the goddess's body did not require magical power.",
+          "reason": "Fix scope of particle も in 女神の身体も ('even the goddess's body') and align narrative past tense."
+        },
+        {
+          "line": 20,
+          "before": "Luna Clear (voice 12830): \"What's wrong?\"",
+          "after": "Luna Clear (voice 12830): \"What is it?\"",
+          "reason": "Match gentle inquiry どうしたの？ at Celica's thoughtful pause rather than implying distress."
+        },
+        {
+          "line": 27,
+          "before": "Listening to Luna Clear's pleased voice right by my ear, I gradually tightened the arms holding her close.",
+          "after": "Listening to Luna Clear's sounds of pleasure right beside my ear, I put more strength bit by bit into the hands holding her close.",
+          "reason": "Render 気持ち良さそうな…声 accurately as 'sounds of pleasure' (referring to her kiss moans in line 26) and preserve 手 ('hands')."
+        },
+        {
+          "line": 29,
+          "before": "As my urge to touch each other grew stronger, I pressed my lips even deeper against hers.",
+          "after": "As the urge for us to touch more closely grew stronger, I pressed my lips even deeper against hers.",
+          "reason": "Fix reciprocal verb subject/direction for 触れあいたい ('for us to touch more closely' rather than ungrammatical singular 'my urge to touch each other')."
+        },
+        {
+          "line": 32,
+          "before": "Just feeling that fierce, powerful beat felt good in itself.",
+          "after": "Just feeling that intensely fierce, powerful beat felt good in itself.",
+          "reason": "Restore omitted intensifier とても in とても激しく."
+        },
+        {
+          "line": 38,
+          "before": "As my feelings grew stronger, I reached impatiently for Luna Clear's clothes.",
+          "after": "That longing grew stronger, and in restless haste I put my hands on Luna Clear's clothes.",
+          "reason": "Connect 想い directly to the immediate physical longing in lines 36–37 and match 手をかける ('put my hands on')."
+        },
+        {
+          "line": 52,
+          "before": "At the peaks of her softly rounded breasts sat small nipples that clearly asserted their presence.",
+          "after": "At the peaks of her softly rounded breasts sat nipples that, though small, clearly asserted their presence.",
+          "reason": "Restore contrastive 小さくも ('though small, clearly asserted their presence')."
+        },
+        {
+          "line": 64,
+          "before": "I wanted to see more, so much more. I wanted to know more.",
+          "after": "I wanted to see more, so much more of her. I wanted to know more of her.",
+          "reason": "Restore Japanese pro-drop object ('of her') so 知りたい reads as intimate longing rather than generic curiosity."
+        },
+        {
+          "line": 68,
+          "before": "Stopped by her words, I came to my senses with a start. Just what kind of eyes had I been looking at Luna Clear with right now?",
+          "after": "Stopped short, I came to my senses with a start. Just what kind of eyes had I been looking at Luna Clear with just now?",
+          "reason": "Remove added 'by her words' from bare 止められて and align 今 ('just now') with past-perfect narration."
+        },
+        {
+          "line": 87,
+          "before": "Celica (voice 62): \"I'm a little scared. Because I don't know what might become of me.\"",
+          "after": "Celica (voice 62): \"I'm a little scared, myself. Because I don't know what might come over me.\"",
+          "reason": "Fix idiom sense of 自分が、どうなるか分からないから (losing self-control in passion, not life fate 'what might become of me') and contrastive 俺は."
+        },
+        {
+          "line": 96,
+          "before": "Celica (voice 62): \"They're warm... and soft...\"",
+          "after": "Celica (voice 62): \"They're so warm... so soft...\"",
+          "reason": "Remove added conjunction 'and' to preserve the two separate murmured impressions separated by ellipses while keeping restored subject+verb."
+        },
+        {
+          "line": 99,
+          "before": "Wrapped in a gentle scent and a softness that stirred an overwhelming urge to seek comfort in her, I lost myself completely and sucked greedily at her breasts.",
+          "after": "They were so soft they stirred a helpless urge to let myself be pampered, and wrapped in her very gentle scent, I lost myself completely and sucked greedily at her breasts.",
+          "reason": "Fix clause attachment of 柔らかく (modifying her breasts, not 包まれて), restore とても ('very'), and match 甘えたくなる echoing line 97 ('like a baby')."
+        },
+        {
+          "line": 107,
+          "before": "Luna Clear (voice 12859): \"Ngh... ahn... Celica... ah, ahn...\"",
+          "after": "Luna Clear (voice 12859): \"Ngh... ahn... Celica... ah, mmn...\"",
+          "reason": "Distinguish shy coy vocalization やんっ from earlier あんっ without introducing a false refusal 'no'."
+        },
+        {
+          "line": 120,
+          "before": "Celica (voice 62): \"Mm... mwah... mmph... I can't believe it. To think breasts this big and soft weren't there back then.\"",
+          "after": "Celica (voice 62): \"Mm... mwah... mmph... I can't believe it. To think you didn't have breasts this big and soft back then.\"",
+          "reason": "Restore second-person possessor ('you didn't have...') so 昔は無かった refers naturally to her figure in childhood (line 117) rather than literal absence."
+        },
+        {
+          "line": 131,
+          "before": "Celica (voice 62): \"No, it's not like...\"",
+          "after": "Celica (voice 62): \"No, that's not...\"",
+          "reason": "Match trailing denial そんなことは…… ('No, that's not [true]...') answering line 130 without adding 'like'."
+        },
+        {
+          "line": 158,
+          "before": "Looking down where I was lodged in her secret place, I saw red liquid clinging to the part of my shaft that had drawn back out.",
+          "after": "When I looked, red liquid was clinging to the part of me that had sunk into her secret place and drawn back out.",
+          "reason": "Match sequential modifier structure 彼女の秘所に収まり、抜き出した部分に modifying the partially withdrawn portion of his shaft."
+        },
+        {
+          "line": 169,
+          "before": "Careful not to cause her pain this time, I deliberately took longer drawing my strokes in and out.",
+          "after": "So as not to cause her pain this time, I carefully drew out the time spent sliding in and out.",
+          "reason": "Align ように ('So as not to') and 慎重に ('carefully') directly without duplicating intent in 'deliberately'."
+        },
+        {
+          "line": 172,
+          "before": "Pain from losing her virginity surely lingered, yet there was no trace of anguish on her face.",
+          "after": "The pain of losing her virginity must still have lingered, yet there was no trace of anguish on her face.",
+          "reason": "Restore omitted temporal adverb まだ ('still') and conjectural だろう ('must still have')."
+        },
+        {
+          "line": 193,
+          "before": "Celica (voice 62): \"A-almost... I'm almost there, Luna Clear...\"",
+          "after": "Celica (voice 62): \"I-I'm... almost there, Luna Clear...\"",
+          "reason": "Match single mora stammer も……もうすぐ without repeating the full English word 'almost' twice, while retaining restored subject+verb."
+        },
+        {
+          "line": 207,
+          "before": "On top of that, the sound of her heartbeat and the warmth of her body felt wonderfully soothing.",
+          "after": "On top of that, the sound of her heartbeat and the warmth of her body felt soothing.",
+          "reason": "Remove added intensifier 'wonderfully' not present in Japanese 心地良い."
+        },
+        {
+          "line": 209,
+          "before": "Ordinarily, I should have been able to go on for more. Yet I had been so hopelessly consumed by lust that I couldn't stop myself.",
+          "after": "Normally, I should have been able to do more. Yet I had been so hopelessly consumed by lust that I couldn't hold that urge back.",
+          "reason": "Preserve open scope of もっとできる ('do more': last longer or continue further) and translate その気持ち ('that urge/feeling') rather than 'myself'."
+        }
+      ],
+      "uncertainties": [
+        "Kept source omission / nominal fragment on line 65 ('With these eyes, with these hands. With my entire body.') because it continues line 64 across a deliberate two-row cut per Pipeline.md.",
+        "Kept source nominal fragment (体言止め) on line 159 ('Proof that I had taken her virginity.') and line 199 ('A faint yet long cry from Luna Clear—surely the sound of her reaching climax.') for stark narrative focus; referents are completely unambiguous from lines 158 and 198.",
+        "Line 107 ('あ、やんっ……'): Coy protest-moan rendered 'ah, mmn...' (line 108 explicitly describes it as '甘い声', a sweet cry) to avoid implying genuine refusal with English 'no'.",
+        "Line 194 ('私の……膣中でっ'): Verified that 'inside... right inside me!' carries full explicit force in immediate context of lines 187–197 without breaking spoken heroine voice."
+      ],
+      "follow_up": [
+        "Line 24: Check English predicate grammar on 'falling in love... and kissing... are both my first time' during editorial pass.",
+        "Line 51: Fix dangling participle and 'bare skin was laid bare' word repetition during editorial pass.",
+        "Line 116: Smooth literal passive 'men whose eyes were stolen by breasts' into natural spoken dialogue during editorial pass."
+      ]
+    },
+    "editorial": {
+      "rows_examined": 222,
+      "edits": [
+        {
+          "line": 24,
+          "before": "Luna Clear (voice 12832): \"For me... falling in love with someone... and kissing like this... are both my first time...\"",
+          "after": "Luna Clear (voice 12832): \"For me... falling in love with someone... and kissing like this... it's my first time for both...\"",
+          "reason": "Fix predicate grammar ('falling in love... and kissing... are both my first time') while keeping exact pause rhythm."
+        },
+        {
+          "line": 31,
+          "before": "Through our touching bodies, I could hear the beating of her heart.",
+          "after": "Where our bodies pressed together, I could hear the beating of her heart.",
+          "reason": "Replace stiff literal phrasing 'Through our touching bodies' with natural English narrative prose."
+        },
+        {
+          "line": 32,
+          "before": "Just feeling that intensely fierce, powerful beat felt good in itself.",
+          "after": "Simply feeling a beat so fierce and powerful was pleasurable in itself.",
+          "reason": "Eliminate 'feeling... felt' repetition and 'intensely fierce' pleonasm while keeping full intensity of とても激しく、そして強い音."
+        },
+        {
+          "line": 51,
+          "before": "Holding back my excitement as I removed Luna Clear's clothes, her dazzlingly beautiful bare skin was laid bare before my eyes.",
+          "after": "Holding back my excitement as I undressed Luna Clear, I uncovered her dazzlingly beautiful bare skin right before my eyes.",
+          "reason": "Fix dangling participle ('Holding back..., her bare skin...') and eliminate 'bare skin was laid bare' repetition."
+        },
+        {
+          "line": 63,
+          "before": "The instant her two eyes gazed into mine, shivers of pleasure welled up and set my whole body trembling.",
+          "after": "The instant her eyes met mine, shivers of pleasure welled up and set my whole body trembling.",
+          "reason": "Replace unidiomatic literal 'her two eyes' (二つの瞳) with natural English phrasing."
+        },
+        {
+          "line": 81,
+          "before": "Luna Clear (voice 12850): \"You have a wonderful body... Just thinking about being held tight by that body makes my heart beat even faster.\"",
+          "after": "Luna Clear (voice 12850): \"What a wonderful physique... Just thinking about being held tight in those arms makes my heart race even faster.\"",
+          "reason": "Remove awkward repetition 'body... by that body' and make Luna Clear's admiration sound naturally spoken."
+        },
+        {
+          "line": 98,
+          "before": "I couldn't think at all about making Luna Clear feel good.",
+          "after": "Giving Luna Clear pleasure didn't even cross my mind.",
+          "reason": "Smooth clunky word order ('couldn't think at all about making...') to match the feverish narrative momentum."
+        },
+        {
+          "line": 116,
+          "before": "Celica (voice 62): \"Even so, there must have been men whose eyes were stolen by breasts as shapely as these.\"",
+          "after": "Celica (voice 62): \"Even so, there must have been men who couldn't take their eyes off breasts as shapely as these.\"",
+          "reason": "Resolve Stage 1 follow-up by replacing literal passive 'whose eyes were stolen' with natural spoken idiom."
+        },
+        {
+          "line": 119,
+          "before": "Yet looking at the magnificent breasts right before my eyes, I couldn't easily believe her words that they hadn't been anything special.",
+          "after": "Yet looking at the magnificent breasts right before my eyes, I found it hard to believe her claim that they hadn't been anything special.",
+          "reason": "Fix unidiomatic collocation 'believe her words that...' -> 'believe her claim that...'."
+        },
+        {
+          "line": 127,
+          "before": "Luna Clear (voice 12870): \"...Dummy.\"",
+          "after": "Luna Clear (voice 12870): \"...Idiot.\"",
+          "reason": "Align register with high-fantasy setting and Luna Clear's poised voice, avoiding juvenile modern slang 'Dummy'."
+        },
+        {
+          "line": 133,
+          "before": "Luna Clear (voice 12872): \"Yes, it's alright. Because I want you to do it to me, too...\"",
+          "after": "Luna Clear (voice 12872): \"Yes, go ahead. Because I want you to, as well...\"",
+          "reason": "Smooth awkward 'do it to me' into tender spoken dialogue fitting Luna Clear's voice."
+        },
+        {
+          "line": 161,
+          "before": "Luna Clear (voice 12882): \"Nngh... It's alright... It's a pain everyone goes through without fail. Just... please be a little gentler.\"",
+          "after": "Luna Clear (voice 12882): \"Nngh... It's alright... It's a pain everyone has to go through. But please... just be a little gentler.\"",
+          "reason": "Replace stiff 'without fail' with natural spoken 'has to go through' and restore contrastive 'But' (でも)."
+        },
+        {
+          "line": 165,
+          "before": "From between our kissing lips leaked a voice that sounded happy even amid the pain.",
+          "after": "A voice that sounded happy even through the pain slipped out from between our locked lips.",
+          "reason": "Replace stiff inverted clause and awkward 'our kissing lips' with smoother narrative flow."
+        },
+        {
+          "line": 169,
+          "before": "So as not to cause her pain this time, I carefully drew out the time spent sliding in and out.",
+          "after": "Careful not to hurt her again, I took my time, drawing each stroke slowly in and out.",
+          "reason": "Replace mechanical 'drew out the time spent sliding in and out' with clear, natural pacing."
+        },
+        {
+          "line": 185,
+          "before": "Luna Clear (voice 12891): \"I'm happy. Because it's feeling good for you...\"",
+          "after": "Luna Clear (voice 12891): \"I'm happy. Because it feels good for you...\"",
+          "reason": "Fix unnatural stative progressive 'it's feeling good' to natural spoken 'it feels good'."
+        },
+        {
+          "line": 187,
+          "before": "My shaft kept leaping convulsively inside her vagina, right on the verge of reaching my finish at any moment.",
+          "after": "My shaft kept twitching violently inside her vagina, on the verge of climaxing at any moment.",
+          "reason": "Remove redundant 'right on the verge... at any moment' and replace awkward 'leaping / reaching my finish' with natural explicit diction."
+        },
+        {
+          "line": 196,
+          "before": "I shot my semen out with such force that Luna Clear's face right before my eyes shook.",
+          "after": "I shot my semen out with such force that it made Luna Clear's face tremble right before my eyes.",
+          "reason": "Fix clunky noun-modifier placement before final verb 'shook'."
+        },
+        {
+          "line": 220,
+          "before": "Luna Clear (voice 12903): \"That's alright... Sleep a little...\"",
+          "after": "Luna Clear (voice 12903): \"That's alright... Get a little rest...\"",
+          "reason": "Soften bare imperative 'Sleep a little' into natural tender spoken English."
+        }
+      ],
+      "uncertainties": [
+        "Line 127 ('……ばか'): Changed modern juvenile 'Dummy' to quiet '...Idiot.' to fit high-fantasy setting and Luna Clear's adult saintly register without softening."
+      ],
+      "follow_up": [
+        "Recheck all 18 editorial edits against Japanese source lines and surrounding context before proofreading, especially pronoun/ellipsis referents on lines 63, 81, 133, and motif continuity on line 220."
+      ]
+    },
+    "recheck": {
+      "rows_examined": 18,
+      "edits": [
+        {
+          "line": 63,
+          "before": "The instant her eyes met mine, shivers of pleasure welled up and set my whole body trembling.",
+          "after": "The instant she gazed into my eyes, shivers of pleasure welled up and set my whole body trembling.",
+          "reason": "Restore direction of passive 二つの瞳に見つめられた途端 (being gazed at intently by her, rather than brief mutual 'eyes met mine') while keeping the smooth editorial removal of 'her two eyes'."
+        },
+        {
+          "line": 81,
+          "before": "Luna Clear (voice 12850): \"What a wonderful physique... Just thinking about being held tight in those arms makes my heart race even faster.\"",
+          "after": "Luna Clear (voice 12850): \"You have such a wonderful body... Just thinking about being held tight against it makes my heart race even faster.\"",
+          "reason": "Restore referent その体に ('against it', referring specifically to his newly bared body from line 78 rather than 'in those arms') and explicit subject+verb without repeating 'body'."
+        },
+        {
+          "line": 133,
+          "before": "Luna Clear (voice 12872): \"Yes, go ahead. Because I want you to, as well...\"",
+          "after": "Luna Clear (voice 12872): \"Yes, go ahead. Because I want you to take me, too...\"",
+          "reason": "Restore explicit action and beneficiary direction of 貴方にしてもらいたい; elliptical 'want you to' lacked a spoken antecedent verb after line 131 (and risked pointing back to 'holding back' in line 130)."
+        },
+        {
+          "line": 220,
+          "before": "Luna Clear (voice 12903): \"That's alright... Get a little rest...\"",
+          "after": "Luna Clear (voice 12903): \"That's alright... Get a little sleep...\"",
+          "reason": "Preserve explicit sleep motif 眠って linking lines 218 (眠いの), 221 (眠気), and 222 (眠り) while keeping natural gentle phrasing."
+        }
+      ],
+      "uncertainties": [],
+      "follow_up": [
+        "Proceed to full 222-line proofreading pass followed by dry-run glossary, tag, and character hygiene verification."
+      ]
+    },
+    "proofreading": {
+      "rows_examined": 222,
+      "edits": [
+        {
+          "line": 91,
+          "before": "Luna Clear (voice 12852): \"It's alright.\"",
+          "after": "Luna Clear (voice 12852): \"It's all right.\"",
+          "reason": "Standardize nonstandard spelling 'alright' to 'all right' in edited dialogue."
+        },
+        {
+          "line": 150,
+          "before": "Just how much pleasure would I feel once I thrust all the way in to the base?",
+          "after": "Just how much pleasure would I feel once I thrust all the way to the base?",
+          "reason": "Remove accidental particle collision 'in to' from 'thrust... in' + 'to the base'."
+        },
+        {
+          "line": 161,
+          "before": "Luna Clear (voice 12882): \"Nngh... It's alright... It's a pain everyone has to go through. But please... just be a little gentler.\"",
+          "after": "Luna Clear (voice 12882): \"Nngh... It's all right... It's a pain everyone has to go through. But please... just be a little gentler.\"",
+          "reason": "Standardize nonstandard spelling 'alright' to 'all right' consistently across Luna Clear's lines."
+        },
+        {
+          "line": 181,
+          "before": "Thanks to her slick lewd fluids, I had no trouble moving.",
+          "after": "Thanks to her slick, lewd fluids, I had no trouble moving.",
+          "reason": "Insert missing comma between coordinate adjectives 'slick, lewd'."
+        },
+        {
+          "line": 220,
+          "before": "Luna Clear (voice 12903): \"That's alright... Get a little sleep...\"",
+          "after": "Luna Clear (voice 12903): \"That's all right... Get a little sleep...\"",
+          "reason": "Standardize nonstandard spelling 'alright' to 'all right' consistently."
+        }
+      ],
+      "uncertainties": [],
+      "follow_up": [
+        "Post-proofreading dry-run glossary/tag/hygiene script executed across all 222 lines: 0 automatic name fixes needed (51/51 Celica, 111/111 Luna Clear, 1/1 Graveyard of the Gods, 1/1 saint matched on exact source lines; 0 CJK/fullwidth characters; 222/222 voice and wrapper tags intact)."
+      ]
+    }
+  }
+}

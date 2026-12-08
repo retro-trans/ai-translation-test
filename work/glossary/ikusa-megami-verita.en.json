@@ -1,0 +1,53 @@
+{
+  "game": "Ikusa Megami Verita",
+  "coverage": "SP3904",
+  "entries": [
+    {
+      "ja": "セリカ",
+      "en": "Celica",
+      "type": "character",
+      "full_en": "Celica Sylphil",
+      "pronouns": "he/him in this scene",
+      "role": "The wandering Godslayer and first-person narrator. He speaks directly and tersely; his uncertainty and concern show in his pauses and actions.",
+      "nickname": null,
+      "sources": [
+        "https://eushully.fandom.com/wiki/Battle_Goddess_Verita:Characters",
+        "https://w.atwiki.jp/verita/pages/15.html"
+      ],
+      "spelling_status": "English community usage"
+    },
+    {
+      "ja": "ルナ＝クリア",
+      "en": "Luna Clear",
+      "type": "character",
+      "pronouns": "she/her",
+      "role": "Saint of Marsterria. She expresses care and resolve, retaining tender and sometimes hesitant speech in this scene.",
+      "nickname": null,
+      "sources": [
+        "https://eushully.fandom.com/wiki/Battle_Goddess_Verita:Characters",
+        "https://w.atwiki.jp/battle_goddess/pages/83.html",
+        "https://www.bugbug.news/b_game/282751/"
+      ],
+      "spelling_status": "English community usage"
+    },
+    {
+      "ja": "神の墓場",
+      "en": "Graveyard of the Gods",
+      "type": "place",
+      "notes": "English rendering for this benchmark. The Japanese chapter title names the otherworld where the scene takes place.",
+      "sources": [
+        "https://w.atwiki.jp/verita/pages/16.html"
+      ]
+    },
+    {
+      "ja": "聖女",
+      "en": "saint",
+      "type": "title",
+      "notes": "Refers to Luna Clear in this scene. Capitalize when used as part of a formal title.",
+      "sources": [
+        "https://eushully.fandom.com/wiki/Battle_Goddess_Verita:Characters",
+        "https://w.atwiki.jp/battle_goddess/pages/83.html"
+      ]
+    }
+  ]
+}

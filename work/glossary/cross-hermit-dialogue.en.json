@@ -1,0 +1,3392 @@
+{
+  "schema": 1,
+  "game": "Cross Hermit",
+  "language": "en",
+  "research_date": "2026-10-18",
+  "scope": "Japanese-to-English glossary for story dialogue and narration.",
+  "policy": "Unknown fields are null. English spellings are provisional, not official. Never infer gender from names.",
+  "entries": [
+    {
+      "id": "character.1",
+      "type": "character",
+      "ja": "キャロット＝ウィンフィー",
+      "en": "Carrot Winfy",
+      "short_ja": "キャロット",
+      "short_en": "Carrot",
+      "nickname": null,
+      "gender": "female",
+      "personality": "Curious, lively and candid; easily excited or discouraged",
+      "role": "Young archer descended from the bow god of Dahtoma",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Data/Ystext/Words.ybc#186-193",
+        "game:Cross Hermit.exe#name-unit_names-001",
+        "game:Cross Hermit.exe#speaker-001"
+      ],
+      "english_status": "provisional romanization",
+      "age": 13,
+      "age_context": "in-game profile; opening-era age",
+      "address_forms": [
+        {
+          "ja": "キャロ",
+          "en": "Carro",
+          "source": "game:Data/Adv/DAT/Chapter067.ybc#52,66"
+        }
+      ]
+    },
+    {
+      "id": "character.2",
+      "type": "character",
+      "ja": "シャロン＝フレイスピッド",
+      "en": "Sharon Freispid",
+      "short_ja": "シャロン",
+      "short_en": "Sharon",
+      "nickname": null,
+      "gender": "female",
+      "personality": "Driven by vengeance and profound grief; masks suffering with resolve",
+      "role": "Girl who lost her family to war at eight and swore revenge",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Data/Ystext/Words.ybc#213-218",
+        "game:Data/Adv/DAT/Chapter038.ybc#19-85,Chapter039.ybc#0-23",
+        "game:Cross Hermit.exe#name-unit_names-002",
+        "game:Cross Hermit.exe#name-unit_names-035",
+        "game:Cross Hermit.exe#name-unit_names-465",
+        "game:Cross Hermit.exe#speaker-002",
+        "game:Cross Hermit.exe#speaker-130"
+      ],
+      "english_status": "provisional romanization",
+      "age": 13,
+      "age_context": "in-game profile; opening-era age"
+    },
+    {
+      "id": "character.3",
+      "type": "character",
+      "ja": "パルミラ＝ルーベルドラクロア",
+      "en": "Palmyra Rubel Delacroix",
+      "short_ja": "パルミラ",
+      "short_en": "Palmyra",
+      "nickname": "Silver Rose",
+      "gender": "female",
+      "personality": "Graceful, affectionate and nurturing, but uncompromising about morality",
+      "role": "Senior student and maternal figure of the Shield of Purity",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Data/Adv/DAT/Chapter003.ybc#37-144",
+        "game:Data/Ystext/Words.ybc#83-89",
+        "game:Cross Hermit.exe#name-unit_names-003",
+        "game:Cross Hermit.exe#speaker-003"
+      ],
+      "english_status": "provisional romanization",
+      "age": 18,
+      "age_context": "in-game profile; opening-era age",
+      "family_address_forms": [
+        {
+          "ja": "ドラクロワ",
+          "en": "Delacroix",
+          "source": "game:Data/Adv/DAT/Chapter049.ybc#0"
+        },
+        {
+          "ja": "ドラクロア",
+          "en": "Delacroix",
+          "source": "game:Data/Adv/DAT/Chapter049.ybc#48"
+        }
+      ]
+    },
+    {
+      "id": "character.4",
+      "type": "character",
+      "ja": "セシリス＝フィノット",
+      "en": "Cecilis Finot",
+      "short_ja": "セシリス",
+      "short_en": "Cecilis",
+      "nickname": null,
+      "gender": "female",
+      "personality": "Earnest, cautious and excessively conscientious; reluctant to ask for help",
+      "role": "Student of the Shield of Purity",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Data/Ystext/Words.ybc#90-97",
+        "game:Cross Hermit.exe#name-unit_names-004",
+        "game:Cross Hermit.exe#speaker-004"
+      ],
+      "english_status": "provisional romanization",
+      "age": 14,
+      "age_context": "in-game profile; opening-era age",
+      "address_forms": [
+        {
+          "ja": "セス",
+          "en": "Ces",
+          "source": "game:Data/Adv/DAT/Chapter304.ybc#44-47"
+        }
+      ]
+    },
+    {
+      "id": "character.5",
+      "type": "character",
+      "ja": "ファナ＝ヒュベリオス",
+      "en": "Fana Hyuberios",
+      "short_ja": "ファナ",
+      "short_en": "Fana",
+      "nickname": null,
+      "gender": "female",
+      "personality": "Sensitive, candid, fearless and action-oriented",
+      "role": "Princess of the Hyuberios house; student of Saint Sevies",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Data/Ystext/Words.ybc#151-157",
+        "game:Cross Hermit.exe#name-unit_names-005",
+        "game:Cross Hermit.exe#speaker-005"
+      ],
+      "english_status": "provisional romanization",
+      "age": 15,
+      "age_context": "in-game profile; opening-era age"
+    },
+    {
+      "id": "character.6",
+      "type": "character",
+      "ja": "アルシエ＝ベルサード",
+      "en": "Arcie Belsard",
+      "short_ja": "アルシエ",
+      "short_en": "Arcie",
+      "nickname": null,
+      "gender": "female",
+      "personality": "Taciturn, steadfast swordswoman torn between duty and companions",
+      "role": "Sirius's protector since childhood; studies with him at the Shield after Saint Sevies falls",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Data/Ystext/Words.ybc#131-142",
+        "game:Data/Adv/DAT/Chapter065.ybc#20-40",
+        "game:Cross Hermit.exe#name-unit_names-006",
+        "game:Cross Hermit.exe#name-unit_names-459",
+        "game:Cross Hermit.exe#speaker-006"
+      ],
+      "english_status": "provisional romanization",
+      "age": 16,
+      "age_context": "in-game profile; opening-era age"
+    },
+    {
+      "id": "character.7",
+      "type": "character",
+      "ja": "ロザリア＝オーディナー",
+      "en": "Rosalia Ordiner",
+      "short_ja": "ロザリア",
+      "short_en": "Rosalia",
+      "nickname": "Rosalie (familiar address); Angel of Death (epithet)",
+      "gender": "female",
+      "personality": "Follows deep conviction despite the anguish caused by her foresight",
+      "role": "Gifted seer versed in dark magic",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Data/Ystext/Words.ybc#117-123",
+        "game:Cross Hermit.exe#name-unit_names-007",
+        "game:Cross Hermit.exe#name-unit_names-453",
+        "game:Cross Hermit.exe#speaker-007"
+      ],
+      "english_status": "provisional romanization",
+      "age": 17,
+      "age_context": "in-game profile; opening-era age",
+      "accepted_english": [
+        "Rosalie"
+      ],
+      "address_forms": [
+        {
+          "ja": "ロザリィ",
+          "en": "Rosalie",
+          "source": "game:Data/Adv/DAT/Chapter010.ybc#40"
+        }
+      ]
+    },
+    {
+      "id": "character.8",
+      "type": "character",
+      "ja": "ケスト＝シュノンソウ",
+      "en": "Kest Chenonceau",
+      "short_ja": "ケスト",
+      "short_en": "Kest",
+      "nickname": null,
+      "gender": "female",
+      "personality": "Dreamy, shy and quiet, with deep curiosity and trust",
+      "role": "Orphan raised collectively by elder sages",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Data/Ystext/Words.ybc#205-212",
+        "game:Cross Hermit.exe#name-unit_names-008",
+        "game:Cross Hermit.exe#speaker-008"
+      ],
+      "english_status": "provisional romanization",
+      "age": 11,
+      "age_context": "in-game profile; opening-era age"
+    },
+    {
+      "id": "character.9",
+      "type": "character",
+      "ja": "イリオン＝ヴィナット",
+      "en": "Ilion Vinat",
+      "short_ja": "イリオン",
+      "short_en": "Ilion",
+      "nickname": null,
+      "gender": "male",
+      "personality": "Quiet, reserved, diligent; persists despite teasing and little visible progress",
+      "role": "Priest student supporting the Shield of Purity",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Data/Ystext/Words.ybc#98-104",
+        "game:Cross Hermit.exe#name-unit_names-009",
+        "game:Cross Hermit.exe#speaker-009"
+      ],
+      "english_status": "provisional romanization",
+      "age": 13,
+      "age_context": "in-game profile; opening-era age"
+    },
+    {
+      "id": "character.10",
+      "type": "character",
+      "ja": "オスキル＝ヴィンテルライゼ",
+      "en": "Oskil Winterreise",
+      "short_ja": "オスキル",
+      "short_en": "Oskil",
+      "aliases": [
+        {
+          "ja": "オスキル＝ベインハート",
+          "en": "Oskil Beinheart",
+          "source": "game:Data/Ystext/Words.ybc#112"
+        }
+      ],
+      "nickname": null,
+      "gender": "male",
+      "personality": "Self-disciplined, earnest and devoted to becoming a sage",
+      "role": "Swordsman; former Shield of Purity student, now at Paradain",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Data/Ystext/Words.ybc#112-116",
+        "game:Cross Hermit.exe#name-unit_names-010",
+        "game:Cross Hermit.exe#speaker-010"
+      ],
+      "english_status": "provisional romanization",
+      "age": 17,
+      "age_context": "in-game profile; opening-era age"
+    },
+    {
+      "id": "character.11",
+      "type": "character",
+      "ja": "シリウス＝ミュージィ",
+      "en": "Sirius Musie",
+      "short_ja": "シリウス",
+      "short_en": "Sirius",
+      "nickname": null,
+      "gender": "male",
+      "personality": "Proud and demanding; rejects an easy predetermined path",
+      "role": "Noble heir of House Musie; initially at Gospelbrass, joins the Shield of Purity in Chapter056",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Data/Ystext/Words.ybc#124-130",
+        "game:Data/Adv/DAT/Chapter050.ybc#39-41",
+        "game:Data/Adv/DAT/Chapter056.ybc#42-70",
+        "game:Cross Hermit.exe#name-unit_names-011",
+        "game:Cross Hermit.exe#name-unit_names-466",
+        "game:Cross Hermit.exe#speaker-011"
+      ],
+      "english_status": "provisional romanization",
+      "age": 12,
+      "age_context": "in-game profile; opening-era age"
+    },
+    {
+      "id": "character.12",
+      "type": "character",
+      "ja": "ニー＝プラウディス",
+      "en": "Nii Proudis",
+      "short_ja": "ニー",
+      "short_en": "Nii",
+      "nickname": "Smiling Chancellor",
+      "gender": "male",
+      "personality": "Composed, incisive and exceptionally capable",
+      "role": "Archer, swordsman and mage at Paradain",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Data/Ystext/Words.ybc#158-163",
+        "game:Cross Hermit.exe#name-unit_names-012",
+        "game:Cross Hermit.exe#speaker-012"
+      ],
+      "english_status": "provisional romanization",
+      "age": 15,
+      "age_context": "in-game profile; opening-era age"
+    },
+    {
+      "id": "character.13",
+      "type": "character",
+      "ja": "ユーリィ＝ウィンクヴァレー",
+      "en": "Yuri Winkvalley",
+      "short_ja": "ユーリィ",
+      "short_en": "Yuri",
+      "nickname": null,
+      "gender": "female",
+      "personality": null,
+      "role": "student",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Data/Ystext/Words.ybc#231",
+        "game:Cross Hermit.exe#name-unit_names-013",
+        "game:Cross Hermit.exe#speaker-013"
+      ],
+      "english_status": "provisional romanization"
+    },
+    {
+      "id": "character.14",
+      "type": "character",
+      "ja": "アクセル＝エンフォージ",
+      "en": "Axel Enforge",
+      "short_ja": "アクセル",
+      "short_en": "Axel",
+      "nickname": null,
+      "gender": null,
+      "personality": null,
+      "role": "student",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Cross Hermit.exe#name-unit_names-014",
+        "game:Cross Hermit.exe#name-unit_names-461",
+        "game:Cross Hermit.exe#speaker-014"
+      ],
+      "english_status": "provisional romanization"
+    },
+    {
+      "id": "character.15",
+      "type": "character",
+      "ja": "クリス＝パラジン",
+      "en": "Chris Paladin",
+      "short_ja": "クリス",
+      "short_en": "Chris",
+      "aliases": [
+        {
+          "ja": "クリスティン",
+          "en": "Christine",
+          "source": "game:Data/TACTICS/SCRIPT/t0024.bin#bank0/event1/slot1;bank1/event1/slots16,51",
+          "notes": "Expanded address for the Chris rescued with Axel in the same scene. Provisional English spelling; not a separate student or independently confirmed formal full name."
+        }
+      ],
+      "nickname": null,
+      "gender": null,
+      "personality": null,
+      "role": "student",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Cross Hermit.exe#name-unit_names-015",
+        "game:Cross Hermit.exe#name-unit_names-462",
+        "game:Cross Hermit.exe#speaker-015"
+      ],
+      "english_status": "provisional romanization"
+    },
+    {
+      "id": "character.16",
+      "type": "character",
+      "ja": "グレイブ＝テンパランスヒル",
+      "en": "Grave Temperancehill",
+      "short_ja": "グレイブ",
+      "short_en": "Grave",
+      "nickname": null,
+      "gender": null,
+      "personality": null,
+      "role": "student",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Cross Hermit.exe#name-unit_names-016",
+        "game:Cross Hermit.exe#speaker-016"
+      ],
+      "english_status": "provisional romanization"
+    },
+    {
+      "id": "character.17",
+      "type": "character",
+      "ja": "バルディ＝テンパランスヒル",
+      "en": "Baldi Temperancehill",
+      "short_ja": "バルディ",
+      "short_en": "Baldi",
+      "nickname": null,
+      "gender": null,
+      "personality": null,
+      "role": "student",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Cross Hermit.exe#name-unit_names-017",
+        "game:Cross Hermit.exe#speaker-017"
+      ],
+      "english_status": "provisional romanization"
+    },
+    {
+      "id": "character.18",
+      "type": "character",
+      "ja": "フリッカ＝ラスパルマイセン",
+      "en": "Fricka Laspalmeissen",
+      "short_ja": "フリッカ",
+      "short_en": "Fricka",
+      "nickname": null,
+      "gender": null,
+      "personality": null,
+      "role": "Gospelbrass student; grandchild of Gospelgrad Laspalmeissen",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Data/Adv/DAT/Chapter054.ybc#31-46",
+        "game:Cross Hermit.exe#name-unit_names-018",
+        "game:Cross Hermit.exe#name-unit_names-470",
+        "game:Cross Hermit.exe#speaker-018"
+      ],
+      "english_status": "provisional romanization"
+    },
+    {
+      "id": "character.19",
+      "type": "character",
+      "ja": "カドモス＝ブライシュア",
+      "en": "Cadmos Breisuer",
+      "short_ja": "カドモス",
+      "short_en": "Cadmos",
+      "nickname": null,
+      "gender": null,
+      "personality": null,
+      "role": "Senior Gospelbrass warrior; chooses to await Braki's return",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Data/Adv/DAT/Chapter054.ybc#14-23",
+        "game:Cross Hermit.exe#name-unit_names-019",
+        "game:Cross Hermit.exe#name-unit_names-172",
+        "game:Cross Hermit.exe#name-unit_names-467",
+        "game:Cross Hermit.exe#speaker-019"
+      ],
+      "english_status": "provisional romanization"
+    },
+    {
+      "id": "character.20",
+      "type": "character",
+      "ja": "パイロス＝フィクトバーン",
+      "en": "Pyros Fichtbarn",
+      "short_ja": "パイロス",
+      "short_en": "Pyros",
+      "nickname": null,
+      "gender": null,
+      "personality": null,
+      "role": "student",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Cross Hermit.exe#name-unit_names-020",
+        "game:Cross Hermit.exe#name-unit_names-173",
+        "game:Cross Hermit.exe#name-unit_names-468",
+        "game:Cross Hermit.exe#speaker-020"
+      ],
+      "english_status": "provisional romanization"
+    },
+    {
+      "id": "character.21",
+      "type": "character",
+      "ja": "ヒューディ＝サザーランド",
+      "en": "Hudy Sutherland",
+      "short_ja": "ヒューディ",
+      "short_en": "Hudy",
+      "nickname": null,
+      "gender": null,
+      "personality": null,
+      "role": "student",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Cross Hermit.exe#name-unit_names-021",
+        "game:Cross Hermit.exe#name-unit_names-174",
+        "game:Cross Hermit.exe#name-unit_names-469",
+        "game:Cross Hermit.exe#speaker-021"
+      ],
+      "english_status": "provisional romanization"
+    },
+    {
+      "id": "character.22",
+      "type": "character",
+      "ja": "エレ＝ムーンセリス",
+      "en": "Ele Mooncelis",
+      "short_ja": "エレ",
+      "short_en": "Ele",
+      "nickname": null,
+      "gender": null,
+      "personality": null,
+      "role": "student",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Cross Hermit.exe#name-unit_names-022",
+        "game:Cross Hermit.exe#speaker-022"
+      ],
+      "english_status": "provisional romanization"
+    },
+    {
+      "id": "character.23",
+      "type": "character",
+      "ja": "シーラ＝エフィン",
+      "en": "Sheila Effin",
+      "short_ja": "シーラ",
+      "short_en": "Sheila",
+      "nickname": null,
+      "gender": null,
+      "personality": null,
+      "role": "student",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Cross Hermit.exe#name-unit_names-023",
+        "game:Cross Hermit.exe#speaker-023"
+      ],
+      "english_status": "provisional romanization"
+    },
+    {
+      "id": "character.24",
+      "type": "character",
+      "ja": "フェルドナ＝パイロン",
+      "en": "Feldona Pyron",
+      "short_ja": "フェルドナ",
+      "short_en": "Feldona",
+      "nickname": null,
+      "gender": null,
+      "personality": null,
+      "role": "student",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Cross Hermit.exe#name-unit_names-024",
+        "game:Cross Hermit.exe#speaker-024"
+      ],
+      "english_status": "provisional romanization"
+    },
+    {
+      "id": "character.25",
+      "type": "character",
+      "ja": "イオナ＝ハーレル",
+      "en": "Iona Harrel",
+      "short_ja": "イオナ",
+      "short_en": "Iona",
+      "nickname": null,
+      "gender": null,
+      "personality": null,
+      "role": "student",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Cross Hermit.exe#name-unit_names-025",
+        "game:Cross Hermit.exe#speaker-025"
+      ],
+      "english_status": "provisional romanization"
+    },
+    {
+      "id": "character.26",
+      "type": "character",
+      "ja": "キーファー＝スターブリーズ",
+      "en": "Kiefer Starbreeze",
+      "short_ja": "キーファー",
+      "short_en": "Kiefer",
+      "nickname": null,
+      "gender": null,
+      "personality": null,
+      "role": "student",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Cross Hermit.exe#name-unit_names-026",
+        "game:Cross Hermit.exe#speaker-026"
+      ],
+      "english_status": "provisional romanization"
+    },
+    {
+      "id": "character.27",
+      "type": "character",
+      "ja": "ナフォトカ＝コルベット",
+      "en": "Nafotka Corvette",
+      "short_ja": "ナフォトカ",
+      "short_en": "Nafotka",
+      "nickname": null,
+      "gender": null,
+      "personality": null,
+      "role": "student",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Cross Hermit.exe#name-unit_names-027",
+        "game:Cross Hermit.exe#speaker-027"
+      ],
+      "english_status": "provisional romanization"
+    },
+    {
+      "id": "character.28",
+      "type": "character",
+      "ja": "ハズバン＝シューニング",
+      "en": "Hasban Schuning",
+      "short_ja": "ハズバン",
+      "short_en": "Hasban",
+      "nickname": null,
+      "gender": null,
+      "personality": null,
+      "role": "student",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Cross Hermit.exe#name-unit_names-028",
+        "game:Cross Hermit.exe#speaker-028"
+      ],
+      "english_status": "provisional romanization"
+    },
+    {
+      "id": "character.29",
+      "type": "character",
+      "ja": "マーベラ＝テトラ",
+      "en": "Marvela Tetra",
+      "short_ja": "マーベラ",
+      "short_en": "Marvela",
+      "nickname": null,
+      "gender": null,
+      "personality": null,
+      "role": "student",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Cross Hermit.exe#name-unit_names-029",
+        "game:Cross Hermit.exe#speaker-029"
+      ],
+      "english_status": "provisional romanization"
+    },
+    {
+      "id": "character.30",
+      "type": "character",
+      "ja": "ミュラー＝アスペンバージ",
+      "en": "Muller Aspenberge",
+      "short_ja": "ミュラー",
+      "short_en": "Muller",
+      "nickname": null,
+      "gender": null,
+      "personality": null,
+      "role": "student",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Cross Hermit.exe#name-unit_names-030",
+        "game:Cross Hermit.exe#speaker-030"
+      ],
+      "english_status": "provisional romanization"
+    },
+    {
+      "id": "character.31",
+      "type": "character",
+      "ja": "リリス＝セイレンエングラム",
+      "en": "Lilith Sirenengram",
+      "short_ja": "リリス",
+      "short_en": "Lilith",
+      "nickname": null,
+      "gender": null,
+      "personality": null,
+      "role": "student",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Cross Hermit.exe#name-unit_names-031",
+        "game:Cross Hermit.exe#speaker-031"
+      ],
+      "english_status": "provisional romanization"
+    },
+    {
+      "id": "character.32",
+      "type": "character",
+      "ja": "イェルファン＝シュヴァルース",
+      "en": "Yelfan Chevalousse",
+      "short_ja": "イェルファン",
+      "short_en": "Yelfan",
+      "nickname": null,
+      "gender": null,
+      "personality": null,
+      "role": "student",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Cross Hermit.exe#name-unit_names-032",
+        "game:Cross Hermit.exe#speaker-032"
+      ],
+      "english_status": "provisional romanization"
+    },
+    {
+      "id": "character.33",
+      "type": "character",
+      "ja": "シェルファ＝ルシフージュ",
+      "en": "Shelfa Lucifuge",
+      "short_ja": "シェルファ",
+      "short_en": "Shelfa",
+      "nickname": null,
+      "gender": null,
+      "personality": null,
+      "role": "student",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Cross Hermit.exe#name-unit_names-033",
+        "game:Cross Hermit.exe#speaker-033"
+      ],
+      "english_status": "provisional romanization"
+    },
+    {
+      "id": "character.34",
+      "type": "character",
+      "ja": "ジャコバン＝アバス",
+      "en": "Jacobin Abbas",
+      "short_ja": "ジャコバン",
+      "short_en": "Jacobin",
+      "nickname": null,
+      "gender": null,
+      "personality": null,
+      "role": "student",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Cross Hermit.exe#name-unit_names-034",
+        "game:Cross Hermit.exe#speaker-034"
+      ],
+      "english_status": "provisional romanization"
+    },
+    {
+      "id": "character.101",
+      "type": "character",
+      "ja": "デネヒア＝ルーベルドラクロア",
+      "en": "Denehia Rubel Delacroix",
+      "short_ja": "デネヒア",
+      "short_en": "Denehia",
+      "aliases": [
+        {
+          "ja": "デネヒス",
+          "en": "Denehia",
+          "source": "game:Data/TACTICS/SCRIPT/t0013.bin#bank0/events2,5,8,11,14/slot41",
+          "notes": "Contextual spelling anomaly in five repeated outcome instances addressing the Denehia named in slot21. Use the canonical spelling in the community roster; not a new person or confirmed nickname."
+        }
+      ],
+      "nickname": null,
+      "gender": "male",
+      "personality": "Wise, discerning elder; retired from the front line",
+      "role": "Founder of the Shield of Purity; Master of Wings; one of the Four Sage Envoys",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Data/Adv/DAT/Chapter003.ybc#150",
+        "game:Data/Ystext/Words.ybc#79-82",
+        "game:Cross Hermit.exe#name-unit_names-036",
+        "game:Cross Hermit.exe#name-unit_names-101",
+        "game:Cross Hermit.exe#speaker-101"
+      ],
+      "english_status": "provisional romanization",
+      "age": 105,
+      "age_context": "in-game profile; opening-era age"
+    },
+    {
+      "id": "character.102",
+      "type": "character",
+      "ja": "バルバラ",
+      "en": "Barbara",
+      "short_ja": "バルバラ",
+      "short_en": "Barbara",
+      "nickname": null,
+      "gender": null,
+      "personality": null,
+      "role": "teacher",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Cross Hermit.exe#name-unit_names-102",
+        "game:Cross Hermit.exe#speaker-102"
+      ],
+      "english_status": "provisional romanization"
+    },
+    {
+      "id": "character.103",
+      "type": "character",
+      "ja": "ジルメア＝ファンヴァトゥーク",
+      "en": "Jilmea Fanvatouk",
+      "short_ja": "ジルメア",
+      "short_en": "Jilmea",
+      "nickname": null,
+      "gender": null,
+      "personality": null,
+      "role": "Master of Silence; Navilos's teacher",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Data/Adv/DAT/Chapter023.ybc#40-46",
+        "game:Data/Adv/DAT/Chapter078.ybc#2-17,106-109,Chapter079.ybc#0-26",
+        "game:Cross Hermit.exe#name-unit_names-103",
+        "game:Cross Hermit.exe#name-unit_names-463",
+        "game:Cross Hermit.exe#speaker-103"
+      ],
+      "english_status": "provisional romanization"
+    },
+    {
+      "id": "character.104",
+      "type": "character",
+      "ja": "ルビゴア",
+      "en": "Rubigoa",
+      "short_ja": "ルビゴア",
+      "short_en": "Rubigoa",
+      "nickname": null,
+      "gender": null,
+      "personality": null,
+      "role": "teacher",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Cross Hermit.exe#name-unit_names-104",
+        "game:Cross Hermit.exe#speaker-104"
+      ],
+      "english_status": "provisional romanization"
+    },
+    {
+      "id": "character.105",
+      "type": "character",
+      "ja": "ブラキ＝バトゥ",
+      "en": "Braki Batu",
+      "short_ja": "ブラキ",
+      "short_en": "Braki",
+      "nickname": null,
+      "gender": null,
+      "personality": null,
+      "role": "Gospelbrass teacher and Sirius's mentor; described as unpolished and knowing no spells",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Data/Adv/DAT/Chapter056.ybc#60-65",
+        "game:Cross Hermit.exe#name-unit_names-105",
+        "game:Cross Hermit.exe#speaker-105"
+      ],
+      "english_status": "provisional romanization"
+    },
+    {
+      "id": "character.106",
+      "type": "character",
+      "ja": "ネフ＝ドナ",
+      "en": "Nef Dona",
+      "short_ja": "ネフ",
+      "short_en": "Nef",
+      "nickname": null,
+      "gender": null,
+      "personality": null,
+      "role": "Master of Watatsumi",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Data/Adv/DAT/Chapter023.ybc#11",
+        "game:Cross Hermit.exe#name-unit_names-106",
+        "game:Cross Hermit.exe#speaker-106"
+      ],
+      "english_status": "provisional romanization"
+    },
+    {
+      "id": "character.107",
+      "type": "character",
+      "ja": "バウベス＝フォアトッド",
+      "en": "Baubes Fortodd",
+      "short_ja": "バウベス",
+      "short_en": "Baubes",
+      "nickname": null,
+      "gender": "male",
+      "personality": "Devoted to teaching as atonement for a violent past",
+      "role": "Fire mage and sage; once burned several nations in youth",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Data/Ystext/Words.ybc#194-198",
+        "game:Cross Hermit.exe#name-unit_names-107",
+        "game:Cross Hermit.exe#speaker-107"
+      ],
+      "english_status": "provisional romanization",
+      "age": 95,
+      "age_context": "in-game profile; opening-era age"
+    },
+    {
+      "id": "character.108",
+      "type": "character",
+      "ja": "バルボ＝アドラース",
+      "en": "Balbo Adras",
+      "short_ja": "バルボ",
+      "short_en": "Balbo",
+      "nickname": null,
+      "gender": null,
+      "personality": null,
+      "role": "Master of Masonry; holy knight who formerly upheld Saint Sevies",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Data/Adv/DAT/Chapter023.ybc#13,87-88",
+        "game:Cross Hermit.exe#name-unit_names-108",
+        "game:Cross Hermit.exe#speaker-108"
+      ],
+      "english_status": "provisional romanization"
+    },
+    {
+      "id": "character.109",
+      "type": "character",
+      "ja": "レイバン＝ゴウトバッファ",
+      "en": "Rayban Goatbuffa",
+      "short_ja": "レイバン",
+      "short_en": "Rayban",
+      "nickname": null,
+      "gender": null,
+      "personality": null,
+      "role": "Acting headmaster; Master of Far Sight",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Data/Adv/DAT/Chapter023.ybc#6-9",
+        "game:Cross Hermit.exe#name-unit_names-109",
+        "game:Cross Hermit.exe#speaker-109"
+      ],
+      "english_status": "provisional romanization"
+    },
+    {
+      "id": "character.110",
+      "type": "character",
+      "ja": "パペッシュ＝フェイク",
+      "en": "Papesh Fake",
+      "short_ja": "パペッシュ",
+      "short_en": "Papesh",
+      "nickname": null,
+      "gender": "male",
+      "personality": "Insightful and eccentric; sees things from an unusual angle",
+      "role": "Master of Keys; hunter and swordsman of the small-statured people",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Data/Ystext/Words.ybc#199-204",
+        "game:Cross Hermit.exe#name-unit_names-110",
+        "game:Cross Hermit.exe#speaker-110"
+      ],
+      "english_status": "provisional romanization",
+      "age": 125,
+      "age_context": "in-game profile; opening-era age"
+    },
+    {
+      "id": "character.111",
+      "type": "character",
+      "ja": "フィオリオ",
+      "en": "Fiorio",
+      "short_ja": "フィオリオ",
+      "short_en": "Fiorio",
+      "nickname": null,
+      "gender": null,
+      "personality": null,
+      "role": "teacher",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Cross Hermit.exe#name-unit_names-111",
+        "game:Cross Hermit.exe#name-unit_names-464",
+        "game:Cross Hermit.exe#speaker-111"
+      ],
+      "english_status": "provisional romanization"
+    },
+    {
+      "id": "character.112",
+      "type": "character",
+      "ja": "シュナイドラ＝バレスティ",
+      "en": "Schneidra Balesti",
+      "short_ja": "シュナイドラ",
+      "short_en": "Schneidra",
+      "nickname": null,
+      "gender": "male",
+      "personality": "Incisive, rational and ruthless; blind, with keen perception",
+      "role": "Mage and sage; chancellor of Ordiclus; host to the Round Table of Sages at the Watchtower Spire",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Data/Ystext/Words.ybc#175-182",
+        "game:Data/Adv/DAT/Chapter023.ybc#0-17",
+        "game:Cross Hermit.exe#name-unit_names-112",
+        "game:Cross Hermit.exe#speaker-112"
+      ],
+      "english_status": "provisional romanization",
+      "age": 33,
+      "age_context": "in-game profile; opening-era age"
+    },
+    {
+      "id": "character.113",
+      "type": "character",
+      "ja": "ナビロス＝ルシフージュ",
+      "en": "Navilos Lucifuge",
+      "short_ja": "ナビロス",
+      "short_en": "Navilos",
+      "nickname": null,
+      "gender": "female",
+      "personality": null,
+      "role": "Head of the cathedral; pupil of the Master of Silence; detained on an accusation of summoning the Crawlers",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Data/Ystext/Words.ybc#145-150",
+        "game:Cross Hermit.exe#name-unit_names-113",
+        "game:Cross Hermit.exe#speaker-113"
+      ],
+      "english_status": "provisional romanization",
+      "age": 68,
+      "age_context": "in-game profile; opening-era age",
+      "address_forms": [
+        {
+          "ja": "ナヴィ",
+          "en": "Navi",
+          "source": "game:Data/Adv/DAT/Chapter314A.ybc#0-3,Chapter314B.ybc#0-3"
+        }
+      ]
+    },
+    {
+      "id": "character.114",
+      "type": "character",
+      "ja": "ナズレク",
+      "en": "Nazrek",
+      "short_ja": "ナズレク",
+      "short_en": "Nazrek",
+      "nickname": null,
+      "gender": null,
+      "personality": null,
+      "role": "teacher",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Cross Hermit.exe#name-unit_names-114",
+        "game:Cross Hermit.exe#speaker-114"
+      ],
+      "english_status": "provisional romanization"
+    },
+    {
+      "id": "character.115",
+      "type": "character",
+      "ja": "シェリル＝ジェノワース",
+      "en": "Cheryl Genoworth",
+      "short_ja": "シェリル",
+      "short_en": "Cheryl",
+      "nickname": null,
+      "gender": "female",
+      "personality": "Earnest and diligent; voices worries despite the ideal of contemplation",
+      "role": "Apprentice sage assisting Navilos; prospective successor of Saint Sevies",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Data/Ystext/Words.ybc#170-174",
+        "game:Cross Hermit.exe#name-unit_names-115",
+        "game:Cross Hermit.exe#name-unit_names-171",
+        "game:Cross Hermit.exe#speaker-115"
+      ],
+      "english_status": "provisional romanization",
+      "age": 25,
+      "age_context": "in-game profile; opening-era age"
+    },
+    {
+      "id": "character.116",
+      "type": "character",
+      "ja": "ジェライト＝ロバリー",
+      "en": "Jeraite Robary",
+      "short_ja": "ロバリー",
+      "short_en": "Robary",
+      "nickname": null,
+      "gender": "male",
+      "personality": "Gifted but aimless, troubled by a sense of emptiness",
+      "role": "Former Aquoria holy knight; central figure in Innocentia's golden age",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Data/Ystext/Words.ybc#164-169",
+        "game:Cross Hermit.exe#name-unit_names-116",
+        "game:Cross Hermit.exe#speaker-116"
+      ],
+      "english_status": "provisional romanization",
+      "age": 27,
+      "age_context": "in-game profile; opening-era age"
+    },
+    {
+      "id": "character.117",
+      "type": "character",
+      "ja": "ファルドラ＝ベリス",
+      "en": "Faldra Belis",
+      "short_ja": "ファルドラ",
+      "short_en": "Faldra",
+      "aliases": [
+        {
+          "ja": "ファルド",
+          "en": "Faldra",
+          "source": "https://w.atwiki.jp/crosshermit/pages/13.html"
+        }
+      ],
+      "nickname": null,
+      "gender": "male",
+      "personality": "Free-spirited, bold and energetic",
+      "role": "Elder sage; Denehia's junior and longtime friend",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Data/Ystext/Words.ybc#108-111",
+        "game:Cross Hermit.exe#name-unit_names-451",
+        "game:Cross Hermit.exe#speaker-117"
+      ],
+      "english_status": "provisional romanization",
+      "age": 89,
+      "age_context": "in-game profile; opening-era age"
+    },
+    {
+      "id": "character.118",
+      "type": "character",
+      "ja": "バトラ＝フェドリンスク",
+      "en": "Batra Fedrinsk",
+      "short_ja": "バトラ",
+      "short_en": "Batra",
+      "nickname": null,
+      "gender": "female",
+      "personality": "Forthright; openly opposes the council when necessary",
+      "role": "Master of Scales; fire and earth mage; Navilos's elder sister",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Data/Ystext/Words.ybc#219-224",
+        "game:Cross Hermit.exe#speaker-118"
+      ],
+      "english_status": "provisional romanization",
+      "age": 77,
+      "age_context": "in-game profile; opening-era age"
+    },
+    {
+      "id": "character.orphe",
+      "type": "character",
+      "ja": "オルフェス＝ロマノーヴァ",
+      "en": "Orphes Romanova",
+      "short_ja": "オルフェ",
+      "short_en": "Orphe",
+      "aliases": [
+        {
+          "ja": "オルフェス",
+          "en": "Orphes"
+        }
+      ],
+      "nickname": null,
+      "gender": null,
+      "personality": null,
+      "role": "Gifted mage; Denehia's pupil; previous guide of the Four Schools",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Data/Ystext/Words.ybc#105-107"
+      ],
+      "english_status": "provisional romanization",
+      "age": 25,
+      "age_context": "in-game profile; opening-era age",
+      "address_forms": [
+        {
+          "ja": "オルフェ",
+          "en": "Orphe",
+          "source": "game:Data/Adv/DAT/Chapter080.ybc#29,Chapter081.ybc#1"
+        }
+      ]
+    },
+    {
+      "id": "character.sylvis",
+      "type": "character",
+      "ja": "シルヴィス",
+      "en": "Sylvis",
+      "short_ja": "シルヴィス",
+      "short_en": "Sylvis",
+      "nickname": null,
+      "gender": null,
+      "personality": null,
+      "role": null,
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html"
+      ],
+      "english_status": "provisional romanization"
+    },
+    {
+      "id": "place.1",
+      "type": "place",
+      "ja": "エルメナス",
+      "en": "Elmenas",
+      "english_status": "provisional project terminology",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter003.ybc",
+        "game:Data/Adv/DAT/Chapter004.ybc"
+      ]
+    },
+    {
+      "id": "place.2",
+      "type": "place",
+      "ja": "エルベロワ",
+      "en": "Elberois",
+      "english_status": "provisional project terminology",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter003.ybc",
+        "game:Data/Adv/DAT/Chapter004.ybc"
+      ]
+    },
+    {
+      "id": "place.3",
+      "type": "place",
+      "ja": "エンラッド",
+      "en": "Enrad",
+      "english_status": "provisional project terminology",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter003.ybc",
+        "game:Data/Adv/DAT/Chapter004.ybc"
+      ]
+    },
+    {
+      "id": "place.4",
+      "type": "place",
+      "ja": "ロイヤル・センテ",
+      "en": "Royal Sente",
+      "english_status": "provisional project terminology",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter003.ybc",
+        "game:Data/Adv/DAT/Chapter004.ybc"
+      ]
+    },
+    {
+      "id": "place.5",
+      "type": "place",
+      "ja": "ファンディスペール",
+      "en": "Fandisper",
+      "english_status": "provisional project terminology",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter003.ybc",
+        "game:Data/Adv/DAT/Chapter004.ybc"
+      ]
+    },
+    {
+      "id": "place.6",
+      "type": "place",
+      "ja": "ガラハノフ",
+      "en": "Galahanov",
+      "english_status": "provisional project terminology",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter003.ybc",
+        "game:Data/Adv/DAT/Chapter004.ybc"
+      ]
+    },
+    {
+      "id": "place.7",
+      "type": "place",
+      "ja": "イリア",
+      "en": "Ilia",
+      "english_status": "provisional project terminology",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter003.ybc",
+        "game:Data/Adv/DAT/Chapter004.ybc"
+      ]
+    },
+    {
+      "id": "place.8",
+      "type": "place",
+      "ja": "エンディミオン",
+      "en": "Endymion",
+      "english_status": "provisional project terminology",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter003.ybc",
+        "game:Data/Adv/DAT/Chapter004.ybc"
+      ]
+    },
+    {
+      "id": "organization.9",
+      "type": "organization",
+      "ja": "イノセンティア",
+      "en": "Innocentia",
+      "english_status": "provisional project terminology",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter003.ybc",
+        "game:Data/Adv/DAT/Chapter004.ybc"
+      ]
+    },
+    {
+      "id": "organization.10",
+      "type": "organization",
+      "ja": "純潔の盾",
+      "en": "Shield of Purity",
+      "english_status": "provisional project terminology",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter003.ybc",
+        "game:Data/Adv/DAT/Chapter004.ybc"
+      ],
+      "accepted_english": [
+        "the Shield"
+      ],
+      "aliases": [
+        {
+          "ja": "純血の盾",
+          "en": "Shield of Purity",
+          "source": "game:Data/TACTICS/SCRIPT/t0033.bin#bank0/events2,5,8,11,14/slot2;Data/Ystext/TacticsExp.ybc#1207",
+          "notes": "Contextual homophone/source spelling variant of the same Shield, not a new organization or bloodline doctrine."
+        }
+      ]
+    },
+    {
+      "id": "organization.11",
+      "type": "organization",
+      "ja": "聖セヴィエス",
+      "en": "Saint Sevies",
+      "english_status": "provisional project terminology",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter003.ybc",
+        "game:Data/Adv/DAT/Chapter004.ybc"
+      ]
+    },
+    {
+      "id": "organization.12",
+      "type": "organization",
+      "ja": "ゴスペルブラス",
+      "en": "Gospelbrass",
+      "english_status": "provisional project terminology",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter003.ybc",
+        "game:Data/Adv/DAT/Chapter004.ybc"
+      ]
+    },
+    {
+      "id": "organization.13",
+      "type": "organization",
+      "ja": "パラダイン",
+      "en": "Paradain",
+      "english_status": "provisional project terminology",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter003.ybc",
+        "game:Data/Adv/DAT/Chapter004.ybc"
+      ]
+    },
+    {
+      "id": "term.14",
+      "type": "term",
+      "ja": "四大",
+      "en": "the Four Great Schools",
+      "english_status": "provisional project terminology",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter003.ybc",
+        "game:Data/Adv/DAT/Chapter004.ybc"
+      ],
+      "accepted_english": [
+        "Four Schools",
+        "the Four",
+        "Four Great Schools"
+      ]
+    },
+    {
+      "id": "term.15",
+      "type": "term",
+      "ja": "賢者",
+      "en": "sage",
+      "english_status": "provisional project terminology",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter003.ybc",
+        "game:Data/Adv/DAT/Chapter004.ybc"
+      ]
+    },
+    {
+      "id": "term.16",
+      "type": "term",
+      "ja": "這い出し者ども",
+      "en": "the Crawlers",
+      "english_status": "provisional project terminology",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter003.ybc",
+        "game:Data/Adv/DAT/Chapter004.ybc"
+      ],
+      "accepted_english": [
+        "Crawlers",
+        "crawling chaos"
+      ]
+    },
+    {
+      "id": "term.17",
+      "type": "term",
+      "ja": "導き手",
+      "en": "guide",
+      "english_status": "provisional project terminology",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter003.ybc",
+        "game:Data/Adv/DAT/Chapter004.ybc"
+      ]
+    },
+    {
+      "id": "term.18",
+      "type": "term",
+      "ja": "物見い出し",
+      "en": "far-seeing",
+      "english_status": "provisional project terminology",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter003.ybc",
+        "game:Data/Adv/DAT/Chapter004.ybc"
+      ]
+    },
+    {
+      "id": "term.19",
+      "type": "term",
+      "ja": "沈思の聖堂",
+      "en": "Cathedral of Contemplation",
+      "english_status": "provisional project terminology",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter003.ybc",
+        "game:Data/Adv/DAT/Chapter004.ybc"
+      ],
+      "accepted_english": [
+        "Contemplation Cathedral",
+        "the Cathedral"
+      ]
+    },
+    {
+      "id": "term.20",
+      "type": "term",
+      "ja": "不動の橋立",
+      "en": "Unshakable Bridge",
+      "english_status": "provisional project terminology",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter003.ybc",
+        "game:Data/Adv/DAT/Chapter004.ybc"
+      ]
+    },
+    {
+      "id": "term.21",
+      "type": "term",
+      "ja": "物見の尖塔",
+      "en": "Watchtower Spire",
+      "english_status": "provisional project terminology",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter003.ybc",
+        "game:Data/Adv/DAT/Chapter004.ybc"
+      ],
+      "accepted_english": [
+        "the Spire"
+      ]
+    },
+    {
+      "id": "term.22",
+      "type": "term",
+      "ja": "白皙の城砦",
+      "en": "Fair White Fortress",
+      "english_status": "provisional project terminology",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter003.ybc",
+        "game:Data/Adv/DAT/Chapter004.ybc"
+      ]
+    },
+    {
+      "id": "character.ouroboros",
+      "type": "character",
+      "ja": "ウロボロス",
+      "en": "Ouroboros",
+      "short_ja": "ウロボロス",
+      "short_en": "Ouroboros",
+      "nickname": null,
+      "gender": null,
+      "personality": null,
+      "role": "One of the Seven Sages in Black",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Data/Adv/DAT/Chapter071.ybc#84-104,Chapter075.ybc#0-5,32-34",
+        "game:Cross Hermit.exe#name-unit_names-120",
+        "game:Cross Hermit.exe#speaker-120"
+      ],
+      "english_status": "provisional romanization"
+    },
+    {
+      "id": "character.iris",
+      "type": "character",
+      "ja": "イリス＝ウィンクヴァレー",
+      "en": "Iris Winkvalley",
+      "short_ja": "イリス",
+      "short_en": "Iris",
+      "nickname": null,
+      "gender": "female",
+      "personality": "Considerate and attentive to companions",
+      "role": "Earth mage who helped establish Innocentia's golden age; mediates conflicts around Beldracul",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Data/Ystext/Words.ybc#225-231"
+      ],
+      "english_status": "provisional romanization",
+      "age": 32,
+      "age_context": "in-game profile; opening-era age"
+    },
+    {
+      "id": "character.gospelgrad",
+      "type": "character",
+      "ja": "ゴスペルグラード＝ラスパルマイセン",
+      "en": "Gospelgrad Laspalmeissen",
+      "short_ja": "ゴスペルグラード",
+      "short_en": "Gospelgrad",
+      "nickname": null,
+      "gender": "male",
+      "personality": null,
+      "role": "Fricka's grandfather; Denehia's schoolmate",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html"
+      ],
+      "english_status": "provisional romanization"
+    },
+    {
+      "id": "character.whisker",
+      "type": "character",
+      "ja": "ウィスカー",
+      "en": "Whisker",
+      "short_ja": "ウィスカー",
+      "short_en": "Whisker",
+      "nickname": null,
+      "gender": null,
+      "personality": null,
+      "role": "Paradain observer assigned to the Shield of Purity",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html"
+      ],
+      "english_status": "provisional romanization"
+    },
+    {
+      "id": "character.bernalesin",
+      "type": "character",
+      "ja": "ベルナレシン＝ウィンフィー",
+      "en": "Bernalesin Winfy",
+      "short_ja": "ベルナレシン",
+      "short_en": "Bernalesin",
+      "aliases": [
+        {
+          "ja": "ベルナレス",
+          "en": "Bernalesin",
+          "source": "game:Data/Adv/DAT/Chapter040.ybc#84-90",
+          "note": "Shortened/variant source form in the same grandfather discussion; canonical English retained."
+        }
+      ],
+      "nickname": null,
+      "gender": "male",
+      "personality": null,
+      "role": "Carrot's grandfather; Denehia's schoolmate",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Data/Adv/DAT/Chapter039.ybc#66-79"
+      ],
+      "english_status": "provisional romanization"
+    },
+    {
+      "id": "character.jester",
+      "type": "character",
+      "ja": "ジェスター＝プラウディス",
+      "en": "Jester Proudis",
+      "short_ja": "ジェスター",
+      "short_en": "Jester",
+      "nickname": "Heavenly Saint",
+      "gender": null,
+      "personality": null,
+      "role": "Parent of Nii Proudis; Heavenly Saint",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Data/Adv/DAT/Chapter024.ybc#88-89"
+      ],
+      "english_status": "provisional romanization",
+      "uncertainty": "Primary dialogue confirms parentage, but does not by itself establish gender or the specifically paternal relationship questioned by the roster."
+    },
+    {
+      "id": "character.feydi",
+      "type": "character",
+      "ja": "フェイディ＝ベルサード",
+      "en": "Feydi Belsard",
+      "short_ja": "フェイディ",
+      "short_en": "Feydi",
+      "nickname": null,
+      "gender": "female",
+      "personality": null,
+      "role": "Arcie's mother; protagonist's schoolmate",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html",
+        "game:Data/Adv/DAT/Chapter030B.ybc#35-41"
+      ],
+      "english_status": "provisional romanization"
+    },
+    {
+      "id": "character.sistina",
+      "type": "character",
+      "ja": "システィナ＝エスパセット",
+      "en": "Sistina Espasset",
+      "short_ja": "システィナ",
+      "short_en": "Sistina",
+      "nickname": null,
+      "gender": null,
+      "personality": null,
+      "role": "Seer; former Shield of Purity member",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html"
+      ],
+      "english_status": "provisional romanization"
+    },
+    {
+      "id": "character.regios",
+      "type": "character",
+      "ja": "レジオス＝パンドレッタ",
+      "en": "Regios Pandretta",
+      "short_ja": "レジオス",
+      "short_en": "Regios",
+      "nickname": null,
+      "gender": null,
+      "personality": null,
+      "role": "Member of the same small-statured people as Papesh",
+      "sources": [
+        "https://w.atwiki.jp/crosshermit/pages/13.html"
+      ],
+      "english_status": "provisional romanization"
+    },
+    {
+      "id": "place.dalesion",
+      "type": "place",
+      "ja": "ダレシオン",
+      "en": "Dalesion",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter006.ybc#175-198"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "place.fores",
+      "type": "place",
+      "ja": "フォレス回廊",
+      "en": "Fores Corridor",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter009.ybc#2"
+      ],
+      "english_status": "provisional project term",
+      "short_ja": "フォレス",
+      "short_en": "Fores",
+      "accepted_english": [
+        "Fores Corridor"
+      ]
+    },
+    {
+      "id": "place.jade_city",
+      "type": "place",
+      "ja": "翡翠の都",
+      "en": "Jade City",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter006.ybc#7-9"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "place.sky_mountains",
+      "type": "place",
+      "ja": "天空山脈",
+      "en": "Sky Mountains",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter006.ybc#113"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "place.watatsumi",
+      "type": "place",
+      "ja": "わだつみの樹海",
+      "en": "Watatsumi Forest",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter006.ybc#114"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "term.silver_bell_festival",
+      "type": "term",
+      "ja": "銀鐘祭",
+      "en": "Silver Bell Festival",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter006.ybc#46-56"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "term.ward_tower",
+      "type": "term",
+      "ja": "守護塔",
+      "en": "ward tower",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter006.ybc#177-195"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "term.central_campus",
+      "type": "term",
+      "ja": "中央校舎",
+      "en": "central school",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter006.ybc#60-118"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "term.foresight",
+      "type": "term",
+      "ja": "先詠み",
+      "en": "foresight",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter007.ybc#13-58"
+      ],
+      "english_status": "provisional project term",
+      "accepted_english": [
+        "seer"
+      ]
+    },
+    {
+      "id": "title.master_wards",
+      "type": "title",
+      "ja": "守りの長",
+      "en": "Master of Wards",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter006.ybc#99"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "title.master_wordcraft",
+      "type": "title",
+      "ja": "言霊紡ぎの長",
+      "en": "Master of Wordcraft",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter006.ybc#100"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "title.master_keys",
+      "type": "title",
+      "ja": "鍵の長",
+      "en": "Master of Keys",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter006.ybc#101"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "title.master_books",
+      "type": "title",
+      "ja": "四書の長",
+      "en": "Master of the Four Books",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter006.ybc#102",
+        "game:Cross Hermit.exe#name-class_names-464"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "title.master_silence",
+      "type": "title",
+      "ja": "沈黙の長",
+      "en": "Master of Silence",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter006.ybc#103",
+        "game:Cross Hermit.exe#name-class_names-463"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "title.headmaster",
+      "type": "title",
+      "ja": "学院長",
+      "en": "headmaster",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter006.ybc#109-110"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "title.twilight_moon",
+      "type": "title",
+      "ja": "黄昏の月",
+      "en": "Twilight Moon",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter010.ybc#28",
+        "game:Data/Adv/DAT/Chapter019.ybc#46-47"
+      ],
+      "english_status": "provisional project term",
+      "referent": "character.orphe"
+    },
+    {
+      "id": "title.master_wings",
+      "type": "title",
+      "ja": "翼の長",
+      "en": "Master of Wings",
+      "sources": [
+        "game:Data/Ystext/Words.ybc#80"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "term.four_sage_envoys",
+      "type": "term",
+      "ja": "四賢使",
+      "en": "Four Sage Envoys",
+      "sources": [
+        "game:Data/Ystext/Words.ybc#80"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "epithet.angel_death",
+      "type": "title",
+      "ja": "死告天使",
+      "en": "Angel of Death",
+      "sources": [
+        "game:Data/Ystext/Words.ybc#118"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "epithet.silver_rose",
+      "type": "title",
+      "ja": "白銀の薔薇",
+      "en": "Silver Rose",
+      "sources": [
+        "game:Data/Ystext/Words.ybc#88"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "epithet.smiling_chancellor",
+      "type": "title",
+      "ja": "微笑みの宰相",
+      "en": "Smiling Chancellor",
+      "sources": [
+        "game:Data/Ystext/Words.ybc#160"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "term.hall_wisdom",
+      "type": "title",
+      "ja": "叡智の殿堂",
+      "en": "Hall of Wisdom",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter007.ybc#2"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "place.great_library",
+      "type": "place",
+      "ja": "大図書館",
+      "en": "Great Library",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter012.ybc#27"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "place.saints_tombs",
+      "type": "place",
+      "ja": "聖者たちの墳墓",
+      "en": "Saints' Tombs",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter012.ybc#32",
+        "game:Cross Hermit.exe#source=0x4eb35c"
+      ],
+      "english_status": "provisional project term",
+      "aliases": [
+        {
+          "ja": "聖者の墳墓",
+          "en": "Saints' Tombs",
+          "source": "game:Data/Adv/DAT/Chapter057.ybc#3"
+        }
+      ]
+    },
+    {
+      "id": "place.lost_woods",
+      "type": "place",
+      "ja": "迷いの森",
+      "en": "Lost Woods",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter012.ybc#37"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "place.valley_flames",
+      "type": "place",
+      "ja": "炎の谷",
+      "en": "Valley of Flames",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter012.ybc#38"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "place.silent_city",
+      "type": "place",
+      "ja": "静寂の都",
+      "en": "Silent City",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter012.ybc#39"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "place.beldraki",
+      "type": "place",
+      "ja": "ベルドラキ",
+      "en": "Beldraki",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter015.ybc#77"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "place.beldracul",
+      "type": "place",
+      "ja": "ベルドラクル",
+      "en": "Beldracul",
+      "sources": [
+        "game:Data/Ystext/Words.ybc#230"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "place.aquoria",
+      "type": "place",
+      "ja": "アクォリア",
+      "en": "Aquoria",
+      "sources": [
+        "game:Data/Ystext/Words.ybc#166"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "place.ordiclus",
+      "type": "place",
+      "ja": "オーディクルス",
+      "en": "Ordiclus",
+      "sources": [
+        "game:Data/Ystext/Words.ybc#179"
+      ],
+      "english_status": "provisional project term",
+      "aliases": [
+        {
+          "ja": "オーディ・クルス",
+          "en": "Ordiclus",
+          "source": "game:Data/Adv/DAT/Chapter055.ybc#28,Chapter090.ybc#12",
+          "note": "Dotted source form; restoration of the homeland is explicit in Chapter090. Not treated as a newly named person."
+        }
+      ]
+    },
+    {
+      "id": "place.dahtoma",
+      "type": "place",
+      "ja": "ダハトマ",
+      "en": "Dahtoma",
+      "sources": [
+        "game:Data/Ystext/Words.ybc#193"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "title.four_heavenly_kings",
+      "type": "title",
+      "ja": "四天王",
+      "en": "Four Heavenly Kings",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter015.ybc#44"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "title.master_scales",
+      "type": "title",
+      "ja": "天秤の長",
+      "en": "Master of Scales",
+      "sources": [
+        "game:Data/Ystext/Words.ybc#220"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "title.pillars_might",
+      "type": "title",
+      "ja": "覇道の正柱",
+      "en": "Pillars of Might",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter015.ybc#79"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "place.north_wall",
+      "type": "place",
+      "ja": "北壁",
+      "en": "North Wall",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter017.ybc#9-54"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "place.ekbes",
+      "type": "place",
+      "ja": "エクベス",
+      "en": "Ekbes",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter017.ybc#22"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "place.city_contemplation",
+      "type": "place",
+      "ja": "沈思の都",
+      "en": "City of Contemplation",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter018.ybc#161"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "place.segnol_road",
+      "type": "place",
+      "ja": "セグノール街道",
+      "en": "Segnol Road",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter203.ybc#1"
+      ],
+      "english_status": "provisional project term",
+      "short_ja": "セグノール",
+      "short_en": "Segnol"
+    },
+    {
+      "id": "term.saints_spring",
+      "type": "term",
+      "ja": "聖者の泉",
+      "en": "Saints' Spring",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter203.ybc#11"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "place.chapel_silence",
+      "type": "place",
+      "ja": "沈黙の礼拝堂",
+      "en": "Chapel of Silence",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter021.ybc#18"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "title.master_dance_verse",
+      "type": "title",
+      "ja": "舞詩の長",
+      "en": "Master of Dance and Verse",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter020.ybc#336"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "title.master_doors",
+      "type": "title",
+      "ja": "扉の長",
+      "en": "Master of Doors",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter023.ybc#12"
+      ],
+      "english_status": "provisional project term",
+      "accepted_english": [
+        "Masters of Doors and Masonry"
+      ]
+    },
+    {
+      "id": "title.master_masonry",
+      "type": "title",
+      "ja": "石積みの長",
+      "en": "Master of Masonry",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter023.ybc#13"
+      ],
+      "english_status": "provisional project term",
+      "accepted_english": [
+        "Masters of Doors and Masonry"
+      ]
+    },
+    {
+      "id": "title.master_far_sight",
+      "type": "title",
+      "ja": "物見の長",
+      "en": "Master of Far Sight",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter023.ybc#8"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "title.master_watatsumi",
+      "type": "title",
+      "ja": "わだつみの長",
+      "en": "Master of Watatsumi",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter023.ybc#11"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "title.acting_headmaster",
+      "type": "title",
+      "ja": "学院長代行",
+      "en": "acting headmaster",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter023.ybc#7"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "organization.round_table",
+      "type": "organization",
+      "ja": "賢者の円卓",
+      "en": "Round Table of Sages",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter023.ybc#3"
+      ],
+      "english_status": "provisional project term",
+      "short_ja": "円卓",
+      "short_en": "Round Table of Sages",
+      "accepted_english": [
+        "the council",
+        "council"
+      ],
+      "scope_notes": "Words184 refers to a literal replacement table around which the existing council gathers."
+    },
+    {
+      "id": "title.spire_wordcraft",
+      "type": "title",
+      "ja": "言霊の尖塔",
+      "en": "Spire of Wordcraft",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter020.ybc#272"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "epithet.jet_black",
+      "type": "title",
+      "ja": "漆黒",
+      "en": "Jet Black",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter023.ybc#21"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "place.dread_prison",
+      "type": "place",
+      "ja": "暗厳の牢獄",
+      "en": "Dread Prison",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter023.ybc#26"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "place.dread_corridor",
+      "type": "place",
+      "ja": "暗厳の回廊",
+      "en": "Dread Corridor",
+      "sources": [
+        "game:Data/Ystext/TacticsExp.ybc#30"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "term.twelve_kings_cups",
+      "type": "term",
+      "ja": "十二王杯",
+      "en": "Twelve Kings' Cups",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter024.ybc#75-78,204"
+      ],
+      "english_status": "provisional project term",
+      "aliases": [
+        {
+          "ja": "十二の王杯",
+          "en": "Twelve Kings' Cups"
+        }
+      ],
+      "accepted_english": [
+        "twelve cups"
+      ],
+      "scope_notes": "The shorter twelve cups is an accepted contextual reference after the full name, as in Chapter03191–96; it is not a separate set."
+    },
+    {
+      "id": "term.tridenta",
+      "type": "term",
+      "ja": "トライデンタ",
+      "en": "Tridenta",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter024.ybc#160-162"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "epithet.silken_thread",
+      "type": "title",
+      "ja": "絹糸",
+      "en": "Silken Thread",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter024.ybc#41"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "epithet.moon_reader",
+      "type": "title",
+      "ja": "月詠み",
+      "en": "Moon Reader",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter024.ybc#42"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "epithet.thunderclap",
+      "type": "title",
+      "ja": "雷鳴",
+      "en": "Thunderclap",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter024.ybc#83"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "epithet.rushing_flame",
+      "type": "title",
+      "ja": "炎迅",
+      "en": "Rushing Flame",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter024.ybc#84"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "epithet.water_weaver",
+      "type": "title",
+      "ja": "水編み",
+      "en": "Water Weaver",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter024.ybc#86"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "epithet.deep_green",
+      "type": "title",
+      "ja": "深緑",
+      "en": "Deep Green",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter024.ybc#87"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "epithet.heavenly_saint",
+      "type": "title",
+      "ja": "天聖",
+      "en": "Heavenly Saint",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter024.ybc#88"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "epithet.sword_emperor",
+      "type": "title",
+      "ja": "剣帝",
+      "en": "Sword Emperor",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter024.ybc#121"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "epithet.iron_wall",
+      "type": "title",
+      "ja": "鉄壁",
+      "en": "Iron Wall",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter024.ybc#124,168"
+      ],
+      "english_status": "provisional project term",
+      "accepted_english": [
+        "iron walls"
+      ]
+    },
+    {
+      "id": "epithet.fair_blade",
+      "type": "title",
+      "ja": "剣麗",
+      "en": "Fair Blade",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter027.ybc#8,100"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "title.justiciar",
+      "type": "title",
+      "ja": "司法",
+      "en": "Justiciar",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter028.ybc#72"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "title.master_graves",
+      "type": "title",
+      "ja": "墓守の長",
+      "en": "Master of Graves",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter029.ybc#42"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "term.three_follies",
+      "type": "term",
+      "ja": "三愚",
+      "en": "three follies",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter028.ybc#3"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "character.seraph",
+      "type": "character",
+      "ja": "セラフ",
+      "en": "Seraph",
+      "short_ja": "セラフ",
+      "short_en": "Seraph",
+      "nickname": null,
+      "gender": null,
+      "age": null,
+      "personality": null,
+      "role": "Teacher of five great pupils, including Gospelgrad Laspalmeissen",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter024.ybc#110-112"
+      ],
+      "english_status": "provisional romanization"
+    },
+    {
+      "id": "place.lake_terbe",
+      "type": "place",
+      "ja": "テルベ",
+      "en": "Terbe",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter030A.ybc#0-2,12"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "place.saints_basins",
+      "type": "place",
+      "ja": "聖者の水盤群",
+      "en": "Saints' Basins",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter030A.ybc#3"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "place.star_canopy",
+      "type": "place",
+      "ja": "星詠みの天蓋",
+      "en": "Star Reader's Canopy",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter030.ybc#67-68"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "place.heroic_rampart",
+      "type": "place",
+      "ja": "英霊の長城",
+      "en": "Rampart of Heroic Spirits",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter030.ybc#69-70"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "place.tower_repose",
+      "type": "place",
+      "ja": "安息の法塔",
+      "en": "Tower of Repose",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter030.ybc#71-73"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "title.hermit_far_sight",
+      "type": "title",
+      "ja": "物見の隠者",
+      "en": "Hermit of Far Sight",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter030.ybc#21"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "title.silent_arbiter",
+      "type": "title",
+      "ja": "物言わぬ調停者",
+      "en": "Silent Arbiter",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter030.ybc#33-42"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "place.balsia",
+      "type": "place",
+      "ja": "バルシア",
+      "en": "Balsia",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter034.ybc#3,6"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "place.lutessa",
+      "type": "place",
+      "ja": "ルテッサ",
+      "en": "Lutessa",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter034.ybc#4,6"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "place.terafin",
+      "type": "place",
+      "ja": "テラフィン",
+      "en": "Terafin",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter034.ybc#5-6"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "place.asphis",
+      "type": "place",
+      "ja": "アスフィス",
+      "en": "Asphis",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter038.ybc#1,77-85"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "place.tolheven",
+      "type": "place",
+      "ja": "トルヘブン",
+      "en": "Tolheven",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter038.ybc#78"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "term.sacred_arts",
+      "type": "term",
+      "ja": "法術",
+      "en": "sacred arts",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter031.ybc#48-50"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "epithet.flame_emperor",
+      "type": "title",
+      "ja": "炎の帝",
+      "en": "Flame Emperor",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter037.ybc#3-8"
+      ],
+      "english_status": "provisional project term",
+      "referent": "character.107"
+    },
+    {
+      "id": "epithet.sword_saint",
+      "type": "title",
+      "ja": "剣聖",
+      "en": "Sword Saint",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter030B.ybc#37-38"
+      ],
+      "english_status": "provisional project term",
+      "referent_notes": "A Belsard name distinguished from Feydi in Chapter030B slots32-41; exact person not identified here."
+    },
+    {
+      "id": "term.wings_heavens",
+      "type": "term",
+      "ja": "虚空の翼",
+      "en": "Wings of the Heavens",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter003.ybc#238,Chapter039A.ybc#67"
+      ],
+      "english_status": "provisional project term",
+      "context_notes": "Recurring vow formula; no particular deity or named person assigned."
+    },
+    {
+      "id": "place.wessher",
+      "type": "place",
+      "ja": "ウェッシャー",
+      "en": "Wessher",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter043A.ybc#16-17"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "place.hyuberios",
+      "type": "place",
+      "ja": "ヒュベリオス",
+      "en": "Hyuberios",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter052.ybc#8-9"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "title.ten_great_ones",
+      "type": "title",
+      "ja": "十傑",
+      "en": "Ten Great Ones",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter046.ybc#5"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "title.acting_leader",
+      "type": "title",
+      "ja": "総帥代理",
+      "en": "Acting Leader",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter042.ybc#10"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "title.grand_duke",
+      "type": "title",
+      "ja": "大公",
+      "en": "Grand Duke",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter047.ybc#4-5,Chapter050.ybc#39-41"
+      ],
+      "english_status": "provisional project term",
+      "accepted_english": [
+        "grand ducal",
+        "grand dukes"
+      ]
+    },
+    {
+      "id": "term.crawling_fiend",
+      "type": "term",
+      "ja": "這魔",
+      "en": "crawling fiend",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter027.ybc#97,Chapter043A.ybc#27,Chapter049.ybc#70,Chapter058.ybc#114"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "place.grand_art_museum",
+      "type": "place",
+      "ja": "エルメナス大美術館",
+      "en": "Elmenas Grand Art Museum",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter057.ybc#9"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "epithet.north_wall_snow_blossom",
+      "type": "title",
+      "ja": "北壁の雪花",
+      "en": "Snow Blossom of the North Wall",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter061.ybc#112,Chapter067.ybc#38"
+      ],
+      "english_status": "provisional project term",
+      "referent": "character.2",
+      "accepted_english": [
+        "North Wall's Snow Blossom"
+      ]
+    },
+    {
+      "id": "organization.seven_sages_black",
+      "type": "organization",
+      "ja": "黒衣の七哲",
+      "en": "Seven Sages in Black",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter075.ybc#33-34"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "title.seven_sages_school",
+      "type": "title",
+      "ja": "学び舎の七哲",
+      "en": "Seven Sages of the School",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter071.ybc#114-119,Chapter073.ybc#1"
+      ],
+      "english_status": "provisional project term",
+      "scope_notes": "Historical appellation for the same seven later called the Seven Sages in Black; not a second set of seven."
+    },
+    {
+      "id": "title.curseweaver_black",
+      "type": "title",
+      "ja": "黒衣の呪いびと",
+      "en": "Curseweaver in Black",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter071.ybc#84,Chapter075.ybc#0-8",
+        "game:Cross Hermit.exe#speaker-121",
+        "game:Cross Hermit.exe#speaker-122",
+        "game:Cross Hermit.exe#speaker-123",
+        "game:Cross Hermit.exe#speaker-124",
+        "game:Cross Hermit.exe#speaker-125",
+        "game:Cross Hermit.exe#speaker-126"
+      ],
+      "english_status": "provisional project term",
+      "accepted_english": [
+        "Curseweavers in Black"
+      ],
+      "aliases": [
+        {
+          "ja": "黒衣の呪い人",
+          "en": "Curseweaver in Black"
+        }
+      ]
+    },
+    {
+      "id": "title.accursed_black",
+      "type": "title",
+      "ja": "黒衣の呪われびと",
+      "en": "Accursed One in Black",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter071.ybc#124,167"
+      ],
+      "english_status": "provisional project term",
+      "accepted_english": [
+        "Accursed Ones in Black"
+      ]
+    },
+    {
+      "id": "place.moon_reader_spring",
+      "type": "place",
+      "ja": "月詠みの泉",
+      "en": "Moon Reader's Spring",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter071.ybc#159-164"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "organization.seraphim",
+      "type": "organization",
+      "ja": "セラフィム",
+      "en": "Seraphim",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter071.ybc#121-122"
+      ],
+      "english_status": "provisional project term",
+      "uncertainty": "Named only in Chapter071 slot121. Not equated with the separately named Seraph without further evidence."
+    },
+    {
+      "id": "place.baleos",
+      "type": "place",
+      "ja": "バレオス荒原",
+      "en": "Baleos Wastes",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter082.ybc#45,Chapter085.ybc#10"
+      ],
+      "english_status": "provisional project term",
+      "short_ja": "バレオス",
+      "short_en": "Baleos"
+    },
+    {
+      "id": "creature.boadra",
+      "type": "creature",
+      "ja": "ボアドラ",
+      "en": "Boadra",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter082.ybc#48-51"
+      ],
+      "english_status": "provisional project term",
+      "aliases": [
+        {
+          "ja": "炎焦のボアドラ",
+          "en": "Scorching Boadra",
+          "source": "game:Data/Adv/DAT/Chapter082.ybc#50"
+        }
+      ],
+      "scope_notes": "Recalled as the old lord of the wastes, sealed in the Fair White Fortress and revived as a corpse. English spelling remains provisional; no gender inferred."
+    },
+    {
+      "id": "creature.diploma",
+      "type": "creature",
+      "ja": "ディプロマ",
+      "en": "Diploma",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter082.ybc#57-74",
+        "game:Cross Hermit.exe#name-unit_names-447"
+      ],
+      "english_status": "provisional project term",
+      "scope_notes": "Legend describes two heads, eight wings, mountain-crossing flight and resistance to magic. The scene presents lore and the prospect of awakening, not a verified gameplay stat sheet."
+    },
+    {
+      "id": "term.lamp_life",
+      "type": "term",
+      "ja": "生命の法灯",
+      "en": "Lamp of Life",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter084.ybc#9-11,Chapter091.ybc#3-6",
+        "game:Data/TACTICS/SCRIPT/t0044.bin#bank0/events2,5,8/slot24;events11,14/slot33"
+      ],
+      "english_status": "provisional project term",
+      "aliases": [
+        {
+          "ja": "生命の灯",
+          "en": "flame of life"
+        }
+      ],
+      "scope_notes": "Sacred life lamp in Royal Sente; generic flame-of-life phrasing follows the shorter source expression. The Undying Lamp epithet is recorded separately rather than replacing it globally."
+    },
+    {
+      "id": "term.undying_lamp",
+      "type": "term",
+      "ja": "不滅の法灯",
+      "en": "Undying Lamp",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter090.ybc#66"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "term.thirteenth_cup",
+      "type": "term",
+      "ja": "第十三の王杯",
+      "en": "Thirteenth King's Cup",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter085B.ybc#7-20,Chapter091.ybc#0-35"
+      ],
+      "english_status": "provisional project term",
+      "short_ja": "十三王杯",
+      "short_en": "Thirteenth King's Cup",
+      "aliases": [
+        {
+          "ja": "第十三王杯",
+          "en": "Thirteenth King's Cup"
+        },
+        {
+          "ja": "第十三の王杯",
+          "en": "Thirteenth King's Cup"
+        }
+      ],
+      "contextual_senses": [
+        {
+          "file": "Data/Adv/DAT/Chapter314A.ybc",
+          "slots": [
+            50
+          ],
+          "term_id": "term.thirteen_cups"
+        },
+        {
+          "file": "Data/Adv/DAT/Chapter314B.ybc",
+          "slots": [
+            37
+          ],
+          "term_id": "term.thirteen_cups"
+        }
+      ]
+    },
+    {
+      "id": "title.emperor_ruin",
+      "type": "title",
+      "ja": "滅びの帝",
+      "en": "Emperor of Ruin",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter087.ybc#12,Chapter090.ybc#66"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "title.king_ruin",
+      "type": "title",
+      "ja": "滅びの王",
+      "en": "King of Ruin",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter095.ybc#11,25"
+      ],
+      "english_status": "provisional project term",
+      "scope_notes": "King and Emperor are distinct source titles in the current scenes. Do not silently normalize one to the other without further referent evidence."
+    },
+    {
+      "id": "place.yuan_falls",
+      "type": "place",
+      "ja": "ユアンの滝",
+      "en": "Yuan Falls",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter204.ybc#1-10"
+      ],
+      "english_status": "provisional project term",
+      "short_ja": "ユアン",
+      "short_en": "Yuan"
+    },
+    {
+      "id": "place.beatrice_gorge",
+      "type": "place",
+      "ja": "ベアトリスの湧水峡",
+      "en": "Beatrice Spring Gorge",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter205.ybc#26-28"
+      ],
+      "english_status": "provisional project term",
+      "short_ja": "ベアトリス",
+      "short_en": "Beatrice"
+    },
+    {
+      "id": "place.barrows_pass",
+      "type": "place",
+      "ja": "バローズ峠",
+      "en": "Barrows Pass",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter207.ybc#1"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "place.leda_fortress",
+      "type": "place",
+      "ja": "レダの砦",
+      "en": "Leda Fortress",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter208.ybc#0-4"
+      ],
+      "english_status": "provisional project term",
+      "short_ja": "レダ",
+      "short_en": "Leda"
+    },
+    {
+      "id": "term.seeds_chaos",
+      "type": "term",
+      "ja": "混沌の種子",
+      "en": "seeds of chaos",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter206.ybc#23-25"
+      ],
+      "english_status": "provisional project term",
+      "accepted_english": [
+        "seed of chaos"
+      ]
+    },
+    {
+      "id": "place.ist_river",
+      "type": "place",
+      "ja": "イスト川",
+      "en": "Ist River",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter210.ybc#15-25"
+      ],
+      "english_status": "provisional project term",
+      "short_ja": "イスト",
+      "short_en": "Ist"
+    },
+    {
+      "id": "place.ashtros_gate",
+      "type": "place",
+      "ja": "アシュトロスの関",
+      "en": "Ashtros Gate",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter210.ybc#17,34-35"
+      ],
+      "english_status": "provisional project term",
+      "short_ja": "アシュトロス",
+      "short_en": "Ashtros"
+    },
+    {
+      "id": "place.lukia_cave",
+      "type": "place",
+      "ja": "ルキアの洞窟",
+      "en": "Lukia Cave",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter211.ybc#3-12"
+      ],
+      "english_status": "provisional project term",
+      "short_ja": "ルキア",
+      "short_en": "Lukia"
+    },
+    {
+      "id": "place.xenobatos_ruins",
+      "type": "place",
+      "ja": "ゼノバトスの遺跡",
+      "en": "Xenobatos Ruins",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter213.ybc#5-8"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "place.kelb_labyrinth",
+      "type": "place",
+      "ja": "ケルブの迷宮",
+      "en": "Kelb Labyrinth",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter214.ybc#7-12",
+        "game:Data/TACTICS/SCRIPT/t0014.bin#bank0/event2/slot10;t0015.bin#bank0/event11/slot13"
+      ],
+      "english_status": "provisional project term",
+      "short_ja": "ケルブ",
+      "short_en": "Kelb"
+    },
+    {
+      "id": "place.oberon",
+      "type": "place",
+      "ja": "オベロン",
+      "en": "Oberon",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter214.ybc#12-17"
+      ],
+      "english_status": "provisional project term",
+      "scope_notes": "Underground fortress among three anticipated battle sites en route to Endymion. Not equated with the safe resting place beyond it."
+    },
+    {
+      "id": "title.twin_bulwarks",
+      "type": "title",
+      "ja": "双子の双璧",
+      "en": "Twin Bulwarks",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter220.ybc#1"
+      ],
+      "english_status": "provisional project term",
+      "uncertainty": "The source calls them twins and bulwarks, but this scene alone does not name the pair. No character identity or gender assigned here."
+    },
+    {
+      "id": "term.grenadine",
+      "type": "term",
+      "ja": "グレナディン",
+      "en": "Grenadine",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter220.ybc#5"
+      ],
+      "english_status": "provisional project term",
+      "uncertainty": "Names a seal in this scene; whether Grenadine names a place, person or other entity remains unresolved. Keep the seal-of relationship without asserting location."
+    },
+    {
+      "id": "title.master_flame",
+      "type": "title",
+      "ja": "炎の長",
+      "en": "Master of Flame",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter231.ybc#11,Chapter312.ybc#23",
+        "https://w.atwiki.jp/crosshermit/pages/13.html"
+      ],
+      "english_status": "provisional project term",
+      "scope_notes": "Source title retained as a label. The community roster notes a mix-up between Baubes's Doors and Flame titles; this entry does not invent a second sage or override the researched character role."
+    },
+    {
+      "id": "place.baden_narcion",
+      "type": "place",
+      "ja": "バーデンナルシオン",
+      "en": "Baden Narcion",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter233.ybc#12-16"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "title.cross_hermit",
+      "type": "title",
+      "ja": "クロス　ハーミット",
+      "en": "Cross Hermit",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter098.ybc#11-12"
+      ],
+      "english_status": "English title corroborated by the adjacent fullwidth Latin title in the original script"
+    },
+    {
+      "id": "term.patrol_squad",
+      "type": "term",
+      "ja": "巡回班",
+      "en": "patrol squad",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter205.ybc#0-3"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "term.oath_pride",
+      "type": "term",
+      "ja": "誓いと誇り",
+      "en": "oath and pride",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter233.ybc#66-68"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "creature.urgo",
+      "type": "creature",
+      "ja": "赤壁ウルゴ",
+      "en": "Urgo the Red Wall",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter302.ybc#70-90,Chapter303.ybc#4",
+        "https://w.atwiki.jp/crosshermit/pages/19.html"
+      ],
+      "english_status": "provisional project term",
+      "short_ja": "ウルゴ",
+      "short_en": "Urgo",
+      "gender": null,
+      "role": "Named armored Crawler leader barring the underground route to Endymion",
+      "scope_notes": "Copper armor and the Red Wall epithet are explicit. A place-bound lure is proposed, not a verified combat mechanic. English romanization is provisional."
+    },
+    {
+      "id": "place.eulia",
+      "type": "place",
+      "ja": "エウリア",
+      "en": "Eulia",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter302.ybc#83-106"
+      ],
+      "english_status": "provisional project term",
+      "scope_notes": "Place proposed for drawing out Urgo; no modern geographic identification or official English spelling established."
+    },
+    {
+      "id": "epithet.gray_twin_stars",
+      "type": "title",
+      "ja": "鈍色の双つ星",
+      "en": "Twin Stars of Dull Silver",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter304.ybc#86-94"
+      ],
+      "english_status": "provisional project term",
+      "scope_notes": "Ceremonial address to the pair Grave and Baldi; dull gray sword imagery also appears at the welcome. English rendering provisional; no gender inferred."
+    },
+    {
+      "id": "term.thirteen_cups",
+      "type": "term",
+      "ja": "十三王杯",
+      "en": "thirteen King's Cups",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter314A.ybc#50-51,Chapter314B.ybc#37-38",
+        "game:Data/Ystext/Words.ybc#240"
+      ],
+      "english_status": "provisional project term",
+      "only_rows": [
+        {
+          "file": "Data/Adv/DAT/Chapter314A.ybc",
+          "slots": [
+            50
+          ]
+        },
+        {
+          "file": "Data/Adv/DAT/Chapter314B.ybc",
+          "slots": [
+            37
+          ]
+        }
+      ],
+      "scope_notes": "Plural full set in the scoped rows, distinct from the singular ordinal Thirteenth King's Cup. Do not generalize this reading.",
+      "aliases": [
+        {
+          "ja": "十三の王杯",
+          "en": "thirteen King's Cups"
+        }
+      ]
+    },
+    {
+      "id": "place.darencia_forest",
+      "type": "place",
+      "ja": "ダレンシア大森林",
+      "en": "Darencia Great Forest",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter002.ybc#4"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "place.jade_sea",
+      "type": "place",
+      "ja": "翡翠の海",
+      "en": "Jade Sea",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter002.ybc#4-5"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "place.dimagio",
+      "type": "place",
+      "ja": "ディマジオ",
+      "en": "Dimagio",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter002.ybc#5,Data/Ystext/ItemExp.ybc#209-210,276-277,322-323"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "place.ros_common",
+      "type": "place",
+      "ja": "ロス・コモン",
+      "en": "Ros Common",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter002.ybc#6-7"
+      ],
+      "english_status": "provisional project term",
+      "scope_notes": "Druids' sacred land in the prologue. Provisional fantasy-name romanization; no real-world geographic identity asserted."
+    },
+    {
+      "id": "place.palestra",
+      "type": "place",
+      "ja": "パレストラ",
+      "en": "Palestra",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter002.ybc#16"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "place.waas_see",
+      "type": "place",
+      "ja": "法王庁ワース",
+      "en": "Holy See of Waas",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter002.ybc#16"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "place.sedam",
+      "type": "place",
+      "ja": "セダム",
+      "en": "Sedam",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter002.ybc#16"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "term.clermont_scripture",
+      "type": "term",
+      "ja": "クレルモン大聖典",
+      "en": "Great Clermont Scripture",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter002.ybc#55-56"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "place.chinon",
+      "type": "place",
+      "ja": "シノン",
+      "en": "Chinon",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter002.ybc#69,Data/AllResult/Dat/MVP101.ybc#10"
+      ],
+      "english_status": "provisional project term",
+      "scope_notes": "Named as the Jade City in the unused prologue and Jade Holy City in the result dialogue. Not equated with any modern location."
+    },
+    {
+      "id": "term.tree_life",
+      "type": "term",
+      "ja": "命の樹",
+      "en": "Tree of Life",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter002.ybc#6-7"
+      ],
+      "english_status": "provisional project term"
+    },
+    {
+      "id": "mechanic.heavy_warrior",
+      "ja": "重戦士",
+      "en": "heavy-warrior",
+      "english_status": "provisional project term",
+      "type": "term",
+      "accepted_english": [
+        "heavy-warrior",
+        "heavy warrior"
+      ],
+      "sources": [
+        "game:Data/Adv/DAT/Chapter024.ybc#107,169"
+      ]
+    },
+    {
+      "id": "mechanic.swordsman",
+      "ja": "剣士",
+      "en": "swordsman",
+      "english_status": "provisional project term",
+      "type": "term",
+      "accepted_english": [
+        "Swordsman",
+        "Swordsmen"
+      ],
+      "sources": [
+        "game:Data/Adv/DAT/Chapter004.ybc#33",
+        "game:Data/Adv/DAT/Chapter024.ybc#165",
+        "game:Data/Adv/DAT/Chapter026.ybc#42",
+        "game:Data/Adv/DAT/Chapter027.ybc#127",
+        "game:Data/Adv/DAT/Chapter049.ybc#197"
+      ]
+    },
+    {
+      "id": "mechanic.priest",
+      "ja": "僧侶",
+      "en": "priest",
+      "english_status": "provisional project term",
+      "type": "term",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter004.ybc#31",
+        "game:Data/Adv/DAT/Chapter012.ybc#11",
+        "game:Data/Adv/DAT/Chapter024.ybc#12",
+        "game:Data/Adv/DAT/Chapter210.ybc#29",
+        "game:Data/Adv/DAT/Chapter301.ybc#15"
+      ]
+    },
+    {
+      "id": "mechanic.mage",
+      "ja": "魔術師",
+      "en": "mage",
+      "english_status": "provisional project term",
+      "type": "term",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter001.ybc#2",
+        "game:Data/Adv/DAT/Chapter020.ybc#355",
+        "game:Data/Adv/DAT/Chapter021.ybc#31",
+        "game:Data/Adv/DAT/Chapter024.ybc#60,170",
+        "game:Data/Adv/DAT/Chapter038.ybc#79",
+        "game:Data/Adv/DAT/Chapter039.ybc#9",
+        "game:Data/Adv/DAT/Chapter065.ybc#29",
+        "game:Data/Adv/DAT/Chapter067.ybc#27",
+        "game:Data/Adv/DAT/Chapter071.ybc#3",
+        "game:Data/Adv/DAT/Chapter306.ybc#25"
+      ]
+    },
+    {
+      "id": "term.monoimi.person",
+      "type": "sense",
+      "ja": "物忌み",
+      "en": "undergoing purification",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter017.ybc#20,25,44",
+        "game:Data/Ystext/Words.ybc#143-144"
+      ],
+      "only_rows": [
+        {
+          "file": "Data/Adv/DAT/Chapter017.ybc",
+          "slots": [
+            20,
+            25,
+            44
+          ]
+        }
+      ],
+      "english_status": "provisional project translation",
+      "accepted_english": [
+        "undergo purification",
+        "being purified"
+      ],
+      "notes": "Person-category meaning explicitly defined in Words143–144. Descriptive English avoids adding guilt, repentance or voluntary religious enrollment."
+    },
+    {
+      "id": "creature.korus",
+      "type": "creature",
+      "ja": "精霊石コルス",
+      "en": "Korus the Spirit Stone",
+      "short_ja": "コルス",
+      "short_en": "Korus",
+      "gender": null,
+      "age": null,
+      "nickname": null,
+      "personality": null,
+      "role": "Named entity expected alongside Banchinel at its main camp; stone epithet explicit, species and demographics unresolved.",
+      "sources": [
+        "game:Data/TACTICS/SCRIPT/t0006.bin#bank0/event1/slots10-11",
+        "game:Cross Hermit.exe#file-offset1047348",
+        "game:Cross Hermit.exe#name-unit_names-319",
+        "game:Cross Hermit.exe#name-unit_names-320",
+        "game:Cross Hermit.exe#name-unit_names-321",
+        "game:Cross Hermit.exe#name-unit_names-322",
+        "game:Cross Hermit.exe#name-unit_names-323",
+        "game:Cross Hermit.exe#name-unit_names-324"
+      ],
+      "english_status": "provisional project romanization and translated epithet; no official English spelling established",
+      "scope_notes": "Probable accompaniment is source wording, not a verified spawn or behavior rule."
+    },
+    {
+      "id": "epithet.copper_knight",
+      "type": "title",
+      "ja": "赤銅の騎士",
+      "en": "Copper Knight",
+      "referent": "creature.urgo",
+      "sources": [
+        "game:Data/TACTICS/SCRIPT/t0009.bin#bank0/event20/slots9-11"
+      ],
+      "english_status": "provisional project translation",
+      "scope_notes": "Urgo epithet; keep distinct from Red Wall. No gender inferred."
+    },
+    {
+      "id": "place.ist_falls",
+      "type": "place",
+      "ja": "イストの滝",
+      "en": "Ist Falls",
+      "sources": [
+        "game:Data/TACTICS/SCRIPT/t0010.bin#bank1/event2/slot2"
+      ],
+      "english_status": "provisional project translation",
+      "scope_notes": "Named falls in Faldra escort; no modern geographic identification or exact crossing geometry inferred."
+    },
+    {
+      "id": "place.dinarea_lair",
+      "type": "place",
+      "ja": "ディナレアの巣窟",
+      "en": "Dinarea's Lair",
+      "short_ja": "ディナレア",
+      "short_en": "Dinarea",
+      "sources": [
+        "game:Data/TACTICS/SCRIPT/t0013.bin#bank0/events2,5,8,11,14/slot5"
+      ],
+      "english_status": "provisional project translation and romanization",
+      "scope_notes": "The phrase names a lair. Whether Dinarea names an entity or a place remains unresolved; no new character identity, species or demographic facts inferred."
+    },
+    {
+      "id": "enemy.zaldos",
+      "type": "enemy",
+      "ja": "ザルドス",
+      "en": "Zaldos",
+      "sources": [
+        "game:Data/TACTICS/SCRIPT/t0024.bin#bank1/event1/slots52-55",
+        "game:Cross Hermit.exe#file-offset1047208",
+        "game:Cross Hermit.exe#name-unit_names-359",
+        "game:Cross Hermit.exe#name-unit_names-360",
+        "game:Cross Hermit.exe#name-unit_names-361",
+        "game:Cross Hermit.exe#name-unit_names-362"
+      ],
+      "english_status": "provisional romanization",
+      "role": "Named enemy tentatively recognized by the teacher from a report of a large rock monster that cast the curse binding Chris and Axel.",
+      "gender": null,
+      "age": null,
+      "personality": null,
+      "scope_notes": "A witness reports a large rock monster and frightening eyes; the teacher tentatively recognizes Zaldos. No exact species, boss mechanics, gender or biography inferred."
+    },
+    {
+      "id": "enemy.scalis",
+      "type": "enemy",
+      "ja": "スカリス",
+      "en": "Scalis",
+      "sources": [
+        "game:Data/TACTICS/SCRIPT/t0082.bin#bank0/event1/slot25",
+        "game:Cross Hermit.exe#file-offset1047288",
+        "game:Cross Hermit.exe#name-unit_names-337",
+        "game:Cross Hermit.exe#name-unit_names-338",
+        "game:Cross Hermit.exe#name-unit_names-339",
+        "game:Cross Hermit.exe#name-unit_names-340",
+        "game:Cross Hermit.exe#name-unit_names-341",
+        "game:Cross Hermit.exe#name-unit_names-342"
+      ],
+      "english_status": "provisional romanization",
+      "role": "Enemy singled out as especially dangerous to the rear line in close combat.",
+      "gender": null,
+      "personality": null,
+      "scope_notes": "No species, demographic facts, attack statistics or exact behavior inferred."
+    },
+    {
+      "id": "term.flame_crystal",
+      "type": "term",
+      "ja": "炎晶石",
+      "en": "Flame Crystal",
+      "accepted_english": [
+        "Flame Crystals"
+      ],
+      "sources": [
+        "game:Data/TACTICS/SCRIPT/t0082.bin#bank0/event1/slot21"
+      ],
+      "english_status": "provisional project translation",
+      "scope_notes": "Named threat in the warning not to become surrounded. Exact entity type, stats, attack pattern and whether singular or plural in-world are unresolved."
+    },
+    {
+      "id": "title.sixteen_generals",
+      "type": "title",
+      "ja": "十六将",
+      "en": "sixteenth commander",
+      "english_status": "provisional, explicitly approved by user; canonical interpretation unconfirmed",
+      "sources": [
+        "game:Data/Adv/DAT/Chapter046.ybc#9-11",
+        "game:Data/Ystext/Words.ybc#105-107"
+      ],
+      "notes": "2026-11-02: user approved the ordinal reading for translation. Preserve this provisional choice until stronger primary evidence resolves the title."
+    }
+  ]
+}

@@ -1,0 +1,549 @@
+{
+  "model": "claude-fable-5.2",
+  "mode": "pipeline",
+  "source_language": "ja",
+  "target_language": "en",
+  "source_sha256": "33c8e775024f22dbf45e079b5d632b6056d1532c70bfbea7e1c43a1917e0e17f",
+  "glossary_sha256": "0c09721046b9db24a2e130148bdaedeb54ec0d451e6795ce207158855604e32a",
+  "groundwork": {
+    "rows_examined": 222,
+    "sources": [
+      "E:/Projects/Translation Test/work/glossary/ikusa-megami-verita.en.json (approved spellings: Celica, Luna Clear, Graveyard of the Gods, saint)",
+      "https://www.bugbug.news/b_game/282751/ (reachable: character introductions for Celica Sylphil and Luna Clear)",
+      "https://zh.moegirl.org.cn/%E6%88%98%E5%A5%B3%E7%A5%9EVERITA (seen via web search summary only)",
+      "https://eushully.fandom.com/wiki/Battle_Goddess_Verita:Characters (HTTP 402, not reachable)",
+      "https://w.atwiki.jp/battle_goddess/pages/83.html (HTTP 403, not reachable)",
+      "https://w.atwiki.jp/verita/pages/15.html (HTTP 403, not reachable)"
+    ],
+    "characters": [
+      {
+        "name": "Celica",
+        "gender": "male in this scene (uses 俺; narration refers to his 肉棒/男根), though he inhabits the body of the goddess Astraia",
+        "personality": "terse, direct, earnest; anxious about losing control; said to be capricious in the magazine profile",
+        "role": "wandering swordsman and Godslayer, enemy of all gods; first-person narrator of the scene",
+        "sources": [
+          "glossary",
+          "https://www.bugbug.news/b_game/282751/",
+          "input text"
+        ]
+      },
+      {
+        "name": "Luna Clear",
+        "gender": "female (聖女; she/her per glossary)",
+        "personality": "gentle, composed, tender; shy and hesitant here but teasing at moments; feminine わ/よ speech",
+        "role": "saint serving the war god Marsterria; has lived over 300 years and holds influence on par with the pope; once helped Celica's atonement politically",
+        "sources": [
+          "glossary",
+          "https://www.bugbug.news/b_game/282751/"
+        ]
+      }
+    ],
+    "source_notes": [
+      "Lines 1-2 are English header comments, copied unchanged; line 3 blank.",
+      "Lines 4-7 are setstr/sys labels: wrapper, indentation and scene ID SP3904 kept; Japanese labels translated; ▼ and ☆ kept. Full-width space and full-width H1 normalised to ASCII.",
+      "Narration is first-person (Celica) and mixes Japanese past and non-past; rendered in consistent English past tense.",
+      "Ruby 滾《たぎ》 (17, 84) and 昂《たかぶ》 (82) are reading aids; word translated, brackets dropped.",
+      "Line 19: 女神の身体 refers to Celica's own body (the goddess Astraia's), which normally needs mana; rendered 'this goddess's body'.",
+      "Glossary had every name needed; no new entry was required and the glossary was not edited."
+    ],
+    "ambiguities": [
+      "Line 19 女神の身体: read as Celica's own goddess body, not Luna Clear's.",
+      "Line 91 いいわよ: answers Celica's fear (87) and his unspoken wish (89-90); kept open as 'It's all right.'",
+      "Line 169 出し入れさせる時間を長くした: read as slower, longer strokes rather than 'continued for longer'.",
+      "Line 204: why the gaze lasts only an instant is left implicit in the source (he drops his face to her breasts, 206); kept implicit."
+    ],
+    "constraints": [
+      "No game build or screen was available, so no byte or pixel limit was applied and no fit check was possible; all lines are written in full.",
+      "One line in, one line out: 222 input lines, 222 output lines.",
+      "Voice tags and speaker order kept exactly; speaker names from glossary.",
+      "Explicit content translated at full strength per the do-not-soften rule.",
+      "Review stages (accuracy, editorial, proofreading) were not performed; left to the separate reviewer."
+    ]
+  },
+  "draft_review": [
+    {
+      "first_line": 1,
+      "last_line": 80,
+      "rows_examined": 80,
+      "decisions": [
+        {
+          "lines": [
+            4,
+            6,
+            7
+          ],
+          "note": "シーン回想 -> 'Scene Replay' (the gallery replay function); 初Ｈ１ -> 'First H 1'; デバック項目 -> 'Debug Item'. Scene ID and symbols left as the game reads them."
+        },
+        {
+          "lines": [
+            8,
+            12,
+            16,
+            17
+          ],
+          "note": "Glossary name 'Luna Clear' written in full wherever the source names her; pronouns used only where the source has 彼女 or English needs one."
+        },
+        {
+          "lines": [
+            13,
+            15,
+            26,
+            30,
+            59,
+            62
+          ],
+          "note": "Moans and kiss sounds rendered as English vocalisations (mm, fwah, mwah, mmph) rather than romaji chu/chuku."
+        },
+        {
+          "lines": [
+            19
+          ],
+          "note": "神の墓場 -> glossary 'Graveyard of the Gods'; 女神の身体 -> 'this goddess's body' (Celica's own)."
+        },
+        {
+          "lines": [
+            21,
+            23,
+            33,
+            34
+          ],
+          "note": "Dropped subjects restored (I/you/it) where the scene settles them."
+        },
+        {
+          "lines": [
+            40
+          ],
+          "note": "「っ！？」 is a wordless caught breath; rendered '...!?'."
+        },
+        {
+          "lines": [
+            46
+          ],
+          "note": "好きにしていいわよ -> 'You can do as you like with me': Luna Clear giving Celica permission; direction checked against 45 and 47-50."
+        },
+        {
+          "lines": [
+            48,
+            49
+          ],
+          "note": "Line 48 deliberately trails off (49 says the rest was not heard); kept unfinished."
+        },
+        {
+          "lines": [
+            72
+          ],
+          "note": "すぐに俺も: elided verb restored: 'I'll take mine off right away, too.'"
+        }
+      ],
+      "uncertainties": [
+        {
+          "lines": [
+            10
+          ],
+          "note": "「それは……」 trails off; 'That's...' keeps the fragment without deciding what she would have said."
+        },
+        {
+          "lines": [
+            33
+          ],
+          "note": "大きいな…胸の音: 'loud' chosen for 大きい (sound), a mild pun on chest size may be lost."
+        },
+        {
+          "lines": [
+            42
+          ],
+          "note": "思わず… -> 'I didn't mean to...' (acted without thinking); could also be 'I just... before I knew it'."
+        },
+        {
+          "lines": [
+            68
+          ],
+          "note": "Rhetorical self-question kept in past tense to match narration."
+        }
+      ]
+    },
+    {
+      "first_line": 81,
+      "last_line": 160,
+      "rows_examined": 80,
+      "decisions": [
+        {
+          "lines": [
+            87
+          ],
+          "note": "自分がどうなるか分からない -> 'I don't know what will become of me' (he fears losing control; see 43, 68-69)."
+        },
+        {
+          "lines": [
+            96
+          ],
+          "note": "温かい……柔らかい…… -> 'You're warm... You're soft...' with subject restored per the pro-drop rule; he is speaking of her breasts/body."
+        },
+        {
+          "lines": [
+            100
+          ],
+          "note": "Celica's sucking sounds rendered as English onomatopoeia."
+        },
+        {
+          "lines": [
+            102,
+            103,
+            106,
+            138,
+            142,
+            147,
+            149
+          ],
+          "note": "Explicit vocabulary kept at source strength: 乳 'tits', 肉棒 'cock', 秘裂 'slit', 亀頭 'head of my cock', 膣肉 'vaginal flesh', 陰部 'sex'. 秘部/秘所 kept euphemistic as 'secret place' because the source word is itself a euphemism."
+        },
+        {
+          "lines": [
+            114,
+            116
+          ],
+          "note": "Celica addresses her as お前; rendered plain 'you', blunt phrasing kept. 神殿 -> 'the temple'."
+        },
+        {
+          "lines": [
+            117,
+            119
+          ],
+          "note": "それほどでも無かった -> 'not all that much', repeated verbatim in 119 where the narration quotes her."
+        },
+        {
+          "lines": [
+            127
+          ],
+          "note": "ばか -> 'Idiot', not softened to 'silly'."
+        },
+        {
+          "lines": [
+            133
+          ],
+          "note": "貴方にしてもらいたい -> 'I want you to do it to me': direction is Luna Clear asking Celica."
+        },
+        {
+          "lines": [
+            158
+          ],
+          "note": "Source sentence is loosely built; rendered as blood on the part of him that had been inside her and was drawn out."
+        }
+      ],
+      "uncertainties": [
+        {
+          "lines": [
+            91
+          ],
+          "note": "いいわよ could be consent ('You may') or reassurance ('It's fine'); 'It's all right.' covers both."
+        },
+        {
+          "lines": [
+            99
+          ],
+          "note": "無性に甘えたくなる -> 'ache to be coddled'; 甘える has no exact English match."
+        },
+        {
+          "lines": [
+            121
+          ],
+          "note": "もうだめ -> 'I can't take any more' (the teasing plus the stimulation); could be read narrowly as 'no more questions', which 122 then states."
+        },
+        {
+          "lines": [
+            128
+          ],
+          "note": "下腹部 -> 'groin' rather than literal 'lower abdomen', since 129-132 make clear what she sees."
+        },
+        {
+          "lines": [
+            144
+          ],
+          "note": "そんなっ is an unfinished exclamation; 'no, that's...!' keeps it open."
+        }
+      ]
+    },
+    {
+      "first_line": 161,
+      "last_line": 222,
+      "rows_examined": 62,
+      "decisions": [
+        {
+          "lines": [
+            161
+          ],
+          "note": "いいの -> 'It's all right' (she is absolving him after 160); もう少しだけ、優しくして -> request to Celica, 'be just a little gentler with me'."
+        },
+        {
+          "lines": [
+            172
+          ],
+          "note": "破瓜 -> 'torn maidenhead' to keep the specific, slightly literary term."
+        },
+        {
+          "lines": [
+            177,
+            178
+          ],
+          "note": "One sentence cut across two rows; English cut at the matching point ('...I don't mind...' / 'Because I want to feel you...')."
+        },
+        {
+          "lines": [
+            181,
+            182,
+            187,
+            190,
+            196,
+            197
+          ],
+          "note": "淫液 'love juices', 淫肉 'lewd flesh', 男根 'cock', 肉竿 'shaft', 精液 'semen', 精子 'sperm', 膣奥 'depths of her vagina': kept explicit."
+        },
+        {
+          "lines": [
+            194
+          ],
+          "note": "私の……膣中でっ: verb elided and the line deliberately breaks off; rendered 'inside... inside me!' without adding 'come'."
+        },
+        {
+          "lines": [
+            216
+          ],
+          "note": "聖女 -> lowercase 'saint' per glossary (not used as a formal title here)."
+        },
+        {
+          "lines": [
+            220
+          ],
+          "note": "少し、眠って -> 'sleep for a little while': Luna Clear telling Celica to sleep."
+        }
+      ],
+      "uncertainties": [
+        {
+          "lines": [
+            169
+          ],
+          "note": "出し入れさせる時間を長くした: taken as slowing down / longer strokes; could mean he kept the gentle thrusting going for longer."
+        },
+        {
+          "lines": [
+            187
+          ],
+          "note": "膣中 (read 'naka') rendered simply 'inside her'; 最後を迎え -> 'reach the end' keeps the source's euphemism for climax."
+        },
+        {
+          "lines": [
+            199
+          ],
+          "note": "絶頂に達したであろう: narrator's inference kept as 'must have reached her climax'."
+        },
+        {
+          "lines": [
+            204
+          ],
+          "note": "視線を絡ませる: 'hold that gaze'; reason is implicit in the source and kept implicit."
+        },
+        {
+          "lines": [
+            209
+          ],
+          "note": "もっとできるはずだった -> 'I should have been able to do more' (literal); likely means lasting longer, left unresolved."
+        },
+        {
+          "lines": [
+            212
+          ],
+          "note": "ありがとう has no stated object; left as bare 'Thank you...' (source omission kept)."
+        }
+      ]
+    }
+  ],
+  "draft_name_fixes": [],
+  "review": {
+    "accuracy": {
+      "rows_examined": 222,
+      "edits": [
+        {
+          "line": 17,
+          "reason": "Source names ルナ＝クリア; the draft had replaced the name with 'She'. Name restored so the line matches the source and the name check."
+        },
+        {
+          "line": 86,
+          "reason": "どうして？ is a bare 'Why?'. 'Why would I be?' decided that she is denying fear, which the source leaves open (it can equally be 'why do you ask?'); line 87 answers either reading."
+        },
+        {
+          "line": 102,
+          "reason": "乳 is a plain short form of 乳房, not a vulgar word; 'tits' added crudeness the source does not have. Now 'breasts'. Not a softening: the tooth marks and hard sucking are kept in full."
+        }
+      ],
+      "name_fixes": [],
+      "uncertainties": [
+        {
+          "lines": [
+            19
+          ],
+          "note": "女神の身体 read as Celica's own body (the goddess's), as the translator did; the line does not name whose body. Kept 'this goddess's body'."
+        },
+        {
+          "lines": [
+            87
+          ],
+          "note": "自分が、どうなるか分からない kept as 'what will become of me'; the sense is fear of losing control (43, 68-69), and 'what I might do' would be an interpretation."
+        },
+        {
+          "lines": [
+            91
+          ],
+          "note": "いいわよ kept as 'It's all right.': consent and reassurance are both live readings and the scene does not settle it."
+        },
+        {
+          "lines": [
+            102
+          ],
+          "note": "Register call on 乳: I judged it neutral. A reader who hears it as coarser than 乳房 would prefer the draft's 'tits'."
+        },
+        {
+          "lines": [
+            121
+          ],
+          "note": "もうだめ kept as 'I can't take any more'; could be narrower ('no more questions'), which 122 then says outright."
+        },
+        {
+          "lines": [
+            169
+          ],
+          "note": "出し入れさせる時間を長くした kept as longer, slower strokes; 'kept it up for longer' remains possible."
+        },
+        {
+          "lines": [
+            209
+          ],
+          "note": "もっとできるはずだった kept literal ('should have been able to do more'); probably means lasting longer, not resolved by the text."
+        },
+        {
+          "lines": [
+            213
+          ],
+          "note": "とても激しくて、でも優しい has no subject; 'You were so fierce, and yet gentle' assumes Celica rather than the act itself."
+        },
+        {
+          "lines": [
+            10,
+            48,
+            144,
+            194,
+            212
+          ],
+          "note": "Source omissions deliberately kept: trailing fragments in 10, 48 and 144, the elided verb in 194 (line breaks off), and the objectless 'Thank you...' in 212."
+        }
+      ],
+      "follow_up": []
+    },
+    "editorial": {
+      "rows_examined": 222,
+      "edits": [
+        {
+          "line": 29,
+          "reason": "'joined our lips' was stiff; 'pressed our lips together more deeply' says the same thing naturally."
+        },
+        {
+          "line": 38,
+          "reason": "焦るように is impatience, not being in a hurry; 'as if in a hurry' gave the wrong emotional effect."
+        },
+        {
+          "line": 68,
+          "reason": "'what kind of eyes had I been looking at ... with' was an awkward calque; reworded as the look in his eyes, same meaning."
+        },
+        {
+          "line": 103,
+          "reason": "'secret place' is translationese for 秘部; 'most intimate place' keeps the euphemism in natural English."
+        },
+        {
+          "line": 111,
+          "reason": "Same term as 103 (秘所), kept consistent."
+        },
+        {
+          "line": 120,
+          "reason": "'breasts ... weren't there in the past' was unnatural speech; now 'you didn't used to have breasts this big and soft'."
+        },
+        {
+          "line": 132,
+          "reason": "Sentence was hard to follow; restructured with the same content and imagery (his true feelings making themselves known at his crotch)."
+        },
+        {
+          "line": 158,
+          "reason": "Same term as 103 and 111, kept consistent."
+        },
+        {
+          "line": 185,
+          "reason": "'it's feeling good for you' was awkward; 'you're feeling good' is what she says."
+        }
+      ],
+      "name_fixes": [],
+      "uncertainties": [
+        {
+          "lines": [
+            147
+          ],
+          "note": "'still-stiff vaginal flesh' for 堅さの残る膣肉 reads a little oddly but is accurate; left alone."
+        },
+        {
+          "lines": [
+            22,
+            122
+          ],
+          "note": "Luna Clear's slightly formal phrasing ('Could it be that...', 'what kind of face I should make') left as her voice rather than smoothed."
+        },
+        {
+          "lines": [
+            100
+          ],
+          "note": "Sucking sounds as English onomatopoeia are a matter of taste; left as drafted."
+        }
+      ],
+      "follow_up": []
+    },
+    "recheck": {
+      "rows_examined": 9,
+      "edits": [],
+      "name_fixes": [],
+      "uncertainties": [
+        {
+          "lines": [
+            103,
+            111,
+            158
+          ],
+          "note": "秘部/秘所 are euphemisms; 'most intimate place' stays at the same level of explicitness as the source, neither blunter nor vaguer."
+        },
+        {
+          "lines": [
+            38
+          ],
+          "note": "'as if I couldn't wait' keeps ように (as if) and moves the phrase; meaning checked against 想いは強くなり、焦るように."
+        }
+      ],
+      "follow_up": []
+    },
+    "proofreading": {
+      "rows_examined": 222,
+      "edits": [
+        {
+          "line": 174,
+          "reason": "Dialogue line had no closing punctuation before the quotation mark; full stop added."
+        }
+      ],
+      "name_fixes": [],
+      "uncertainties": [],
+      "follow_up": [
+        {
+          "lines": [
+            1,
+            222
+          ],
+          "note": "Name check script dry-run: no spelling proposals and no count mismatch between source names and approved spellings on any line, so nothing was applied. Format checks passed: 222 lines, LF, no BOM, voice tags identical to source, no Japanese left except ▼ and ☆."
+        }
+      ]
+    }
+  },
+  "translation_sha256": "661abe962602d60fadc286aeecd5ee9c73456043cc72586220d8b4b0f0552344"
+}

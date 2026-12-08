@@ -1,0 +1,1189 @@
+{
+  "model": "claude-opus-5.5",
+  "mode": "pipeline",
+  "source_language": "ja",
+  "target_language": "en",
+  "source_sha256": "b3d82619adb2a645b5b39eb4fb8eb9e88eed06b18350a0b613a0c548c3cfd2aa",
+  "glossary_sha256": "6f7d53a908d809249b32cdcf839d89c1e990fe4c3341d8bee57805738f7bb286",
+  "groundwork": {
+    "rows_examined": 200,
+    "sources": [
+      "work/glossary/srw4-stage38-41.en.json (approved spellings; not edited)",
+      "work/input/srw4-stage38-41.ja.json notes and sections",
+      "https://en.wikipedia.org/wiki/4th_Super_Robot_Wars (reachable: plot setup and series list incl. Brave Raideen, Zambot 3, Dancouga)",
+      "https://en.wikipedia.org/wiki/Raideen (reachable: cast list confirms Jinguji and Sarumaru are Brave Raideen characters)",
+      "WebSearch snippets: tvtropes Characters/Raideen (Dr. Sarumaru, computer whiz); mazinger.fandom / manga.fandom (Great Mazinger generals; no 獣魔将軍 found)",
+      "Unreachable: tvtropes.org Characters/Superrobotwars4 (403), superrobotwars.fandom.com (402), strategywiki.org (403)"
+    ],
+    "characters": [
+      {
+        "name": "{PLAYER}",
+        "gender": "he/him or she/her, depending on the chosen protagonist",
+        "personality": "Protagonist, a Londo Bell pilot. The player chooses male or female and a personality type. Variants speak politely (ですます), casually (オヤジ, そうっスね), cutesily (お父様, ～ですぅ) or sternly (やはりな). Their father works at the Tesla Leicht Institute.",
+        "role": "placeholder",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "{RIVAL}",
+        "gender": "depends on the protagonist; often the opposite sex, with a romantic or teasing tone",
+        "personality": "The protagonist's rival and former comrade, now fighting for the Titans. Their lines also come in personality variants.",
+        "role": "placeholder",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "{FATHER}",
+        "gender": "male",
+        "personality": "The protagonist's father, a scientist at the Tesla Leicht Institute. {FATHER}博士 = Dr. {FATHER}.",
+        "role": "placeholder",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "{PLAYER_NAME}",
+        "gender": "unspecified",
+        "personality": "Another name form of the protagonist (used as {PLAYER_NAME}さん).",
+        "role": "placeholder",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Bright Noa (Bright)",
+        "gender": "male",
+        "personality": "Captain (艦長, rank 大佐) and commander of Londo Bell. Calm, commanding.",
+        "role": "Mobile Suit Gundam",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Amuro Ray (Amuro)",
+        "gender": "male",
+        "personality": "Veteran Newtype pilot in Londo Bell. Calls Koji 甲児くん.",
+        "role": "Mobile Suit Gundam",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Quattro Bajeena (Quattro)",
+        "gender": "male",
+        "personality": "Former Londo Bell member, now with the AEUG; pilots the Hyaku Shiki. Known as the Red Comet (赤い彗星). Formerly a 大尉 (Lieutenant); says he no longer holds that rank. Reserved, dry.",
+        "role": "Mobile Suit Zeta Gundam",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Kamille Bidan (Kamille)",
+        "gender": "male",
+        "personality": "Hot-tempered young Londo Bell pilot who hates the Titans.",
+        "role": "Mobile Suit Zeta Gundam",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Fa Yuiry (Fa)",
+        "gender": "female",
+        "personality": "Bridge operator (radar and communications).",
+        "role": "Mobile Suit Zeta Gundam",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Torres",
+        "gender": "male",
+        "personality": "Bridge operator (navigation and reports).",
+        "role": "Mobile Suit Zeta Gundam",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Kou Uraki (Kou)",
+        "gender": "male",
+        "personality": "Young Londo Bell pilot. Gato's former rival.",
+        "role": "Mobile Suit Gundam 0083: Stardust Memory",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Nina Purpleton (Nina)",
+        "gender": "female",
+        "personality": "Engineer, also acts as an operator here. Shocked to see Gato.",
+        "role": "Mobile Suit Gundam 0083: Stardust Memory",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Chuck Keith (Keith)",
+        "gender": "male",
+        "personality": "Light-hearted pilot, Kou's friend.",
+        "role": "Mobile Suit Gundam 0083: Stardust Memory",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Anavel Gato (Gato)",
+        "gender": "male",
+        "personality": "Former ally of Londo Bell, now running the colony drop. Formal, idealistic, soldierly speech (私, 諸君).",
+        "role": "Mobile Suit Gundam 0083: Stardust Memory",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Yazan Gable (Yazan)",
+        "gender": "male",
+        "personality": "Battle-loving Titans pilot. Rough, mocking speech.",
+        "role": "Mobile Suit Zeta Gundam",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Jamaican Daninghan (Jamaican)",
+        "gender": "male",
+        "personality": "Titans officer. Pompous; calls Londo Bell traitors (反逆者).",
+        "role": "Mobile Suit Zeta Gundam",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Mashymre Cello (Mashymre)",
+        "gender": "male",
+        "personality": "Neo DC commander who sees himself as a knight devoted to Lady Haman (ハマーン様). Grand, theatrical speech.",
+        "role": "Mobile Suit Gundam ZZ",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Gottn Goh (Gottn)",
+        "gender": "male",
+        "personality": "Mashymre's subordinate; addresses him as マシュマー様 (Lord/Sir Mashymre).",
+        "role": "Mobile Suit Gundam ZZ",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Rakan Dahkaran (Rakan)",
+        "gender": "male",
+        "personality": "Neo DC commander. Gruff and blunt toward Mashymre. Mashymre calls him ラカン殿 (Sir Rakan).",
+        "role": "Mobile Suit Gundam ZZ",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Gilliam Yeager (Gilliam)",
+        "gender": "male",
+        "personality": "AEUG member; pilots the Gespenst. Measured, friendly tone toward Quattro.",
+        "role": "Banpresto original (Hero Senki)",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json",
+          "https://giantbomb.com/wiki/Characters/Gilliam_Yeager",
+          "https://tropedia.fandom.com/wiki/Super_Robot_Wars_4"
+        ]
+      },
+      {
+        "name": "Sho Zama (Sho)",
+        "gender": "male",
+        "personality": "Holy Warrior (聖戦士) whose Billbine was stolen by Drake. Earnest.",
+        "role": "Aura Battler Dunbine",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Marvel Frozen (Marvel)",
+        "gender": "female",
+        "personality": "Aura Battler pilot, Sho's partner.",
+        "role": "Aura Battler Dunbine",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Cham Huau (Cham)",
+        "gender": "female",
+        "personality": "Tiny fairy (Mi-Ferario) who stays with Sho. Childish, excitable speech.",
+        "role": "Aura Battler Dunbine",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Drake Luft (Drake)",
+        "gender": "male",
+        "personality": "Ruler from Byston Well commanding the flagship Wil Wiph. Archaic, lordly speech (おったか, おらぬ, 我々).",
+        "role": "Aura Battler Dunbine",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Allen Brady (Allen)",
+        "gender": "male",
+        "personality": "Holy Warrior on Drake's side; now flies the captured Billbine.",
+        "role": "Aura Battler Dunbine",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Fei Chenka (Fei)",
+        "gender": "male",
+        "personality": "Holy Warrior on Drake's side; Allen's colleague.",
+        "role": "Aura Battler Dunbine",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Jeryll Kuchibi (Jeryll)",
+        "gender": "female",
+        "personality": "Unstable Holy Warrior on Drake's side who pilots the Leprechaun. Her hatred makes her aura power swell and her machine turn 'Hyper' (giant). Manic laughter, taunting (あんたら, あたし).",
+        "role": "Aura Battler Dunbine",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Todd Guinness (Todd)",
+        "gender": "male",
+        "personality": "Holy Warrior on Drake's side. Here only a battle cry.",
+        "role": "Aura Battler Dunbine",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Banjo Haran (Banjo)",
+        "gender": "male",
+        "personality": "Wealthy, confident hero; acts as group leader on the ground. Breezy, upbeat speech.",
+        "role": "Invincible Steel Man Daitarn 3",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Beautiful Tachibana (Beauty)",
+        "gender": "female",
+        "personality": "Banjo's partner; acts as radar operator here.",
+        "role": "Invincible Steel Man Daitarn 3",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Garrison Tokida (Garrison)",
+        "gender": "male",
+        "personality": "Banjo's elderly butler. Very polite, formal speech (ございますぞ, ～ですかな). Calls Banjo 万丈様.",
+        "role": "Invincible Steel Man Daitarn 3",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Koji Kabuto (Koji)",
+        "gender": "male",
+        "personality": "Hot-blooded super robot pilot. Rough, casual speech (～だぜ, ～かよ).",
+        "role": "Mazinger Z",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Tetsuya Tsurugi (Tetsuya)",
+        "gender": "male",
+        "personality": "Professional, serious super robot pilot.",
+        "role": "Great Mazinger",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Duke Fleed (Duke)",
+        "gender": "male",
+        "personality": "Pilot of Grendizer, fighting alongside the AEUG before Londo Bell arrives. Polite and loyal.",
+        "role": "UFO Robo Grendizer",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json",
+          "https://superrobotwars.fandom.com/wiki/UFO_Robot_Grendizer"
+        ]
+      },
+      {
+        "name": "Maria Grace Fleed (Maria)",
+        "gender": "female",
+        "personality": "Duke's younger sister; radar operator here. Lively, girlish speech.",
+        "role": "UFO Robo Grendizer",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Hikaru Makiba (Hikaru)",
+        "gender": "female",
+        "personality": "Support pilot fighting alongside Duke. Duke calls her ひかるさん.",
+        "role": "UFO Robo Grendizer",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Ryoma Nagare (speaker label: Ryo)",
+        "gender": "male",
+        "personality": "Getter Team leader. Commonly shortened to Ryo.",
+        "role": "Getter Robo G",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Hayato Jin (Hayato)",
+        "gender": "male",
+        "personality": "Getter Team member; cool and cynical.",
+        "role": "Getter Robo G",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Benkei Kuruma (Benkei)",
+        "gender": "male",
+        "personality": "Getter Team member; blunt and good-natured.",
+        "role": "Getter Robo G",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Hyoma Aoi (Hyoma)",
+        "gender": "male",
+        "personality": "Cocky Combattler V pilot.",
+        "role": "Super Electromagnetic Robo Combattler V",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Kappei Jin (Kappei)",
+        "gender": "male",
+        "personality": "Brash boy pilot. Cheeky, slangy speech; calls Quattro おっちゃん (old man / mister).",
+        "role": "Invincible Super Man Zambot 3",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Keiko Kamikita (Keiko)",
+        "gender": "female",
+        "personality": "Zambot 3 pilot; more level-headed than Kappei.",
+        "role": "Invincible Super Man Zambot 3",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Shinobu Fujiwara (Shinobu)",
+        "gender": "male",
+        "personality": "Dancouga's hot-headed main pilot. Rough speech (やれやれだぜ).",
+        "role": "Super Beast Machine God Dancouga",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Masato Shikibu (Masato)",
+        "gender": "male",
+        "personality": "Dancouga pilot; easygoing, a bit whiny.",
+        "role": "Super Beast Machine God Dancouga",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Akira Hibiki (Akira)",
+        "gender": "male",
+        "personality": "Raideen pilot.",
+        "role": "Brave Raideen",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Riki Jinguji (Jinguji)",
+        "gender": "male",
+        "personality": "Akira's partner; dry, cautious remark here.",
+        "role": "Brave Raideen",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Daisaku Sarumaru (Sarumaru)",
+        "gender": "male",
+        "personality": "Technical operator who calculates the colony's speed and trajectory. Polite. Source series not verified.",
+        "role": "Brave Raideen (supporting cast: Dr. Sarumaru, the team computer whiz); technical operator here",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json",
+          "https://en.wikipedia.org/wiki/Raideen (cast list: Tarou Sarumaru)",
+          "https://www.tvtropes.org/pmwiki/pmwiki.php/Characters/Raideen (search snippet: Dr Sarumaru, computer whiz)"
+        ]
+      },
+      {
+        "name": "General Juuma",
+        "gender": "male",
+        "personality": "Enemy general who has fought Londo Bell before (この前の). Bombastic villain speech. The title literally means 'Beast-Demon General'; romanised forms are usual in English. Source series not verified.",
+        "role": "Enemy general, source series unverified (searches for 獣魔将軍 returned nothing; not in Raideen cast list; not one of Great Mazinger's Mycenae generals found by search)",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Engineer",
+        "gender": "male",
+        "personality": "Unnamed staff member at the Tesla Leicht Institute. Polite.",
+        "role": "character",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Soldier",
+        "gender": "unspecified",
+        "personality": "Generic enemy soldier.",
+        "role": "character",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Blex Forer (Commodore Blex)",
+        "gender": "male",
+        "personality": "Mentioned only. Founder and leader of the AEUG (推進者, 提唱者). 准将 is translated Commodore or Brigadier General.",
+        "role": "Mobile Suit Zeta Gundam",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "John Kowen (Vice Admiral Kowen)",
+        "gender": "male",
+        "personality": "Mentioned only. A reform-minded Federation officer who worked with Blex.",
+        "role": "Mobile Suit Gundam 0083: Stardust Memory",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Jamitov Hymem (Jamitov)",
+        "gender": "male",
+        "personality": "Mentioned only. Titans leader who controls the Federation like a puppet master (かいらい = puppet).",
+        "role": "Mobile Suit Zeta Gundam",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      },
+      {
+        "name": "Haman Karn (Haman)",
+        "gender": "female",
+        "personality": "Mentioned only. Neo DC leader; Mashymre's revered Lady Haman (ハマーン様).",
+        "role": "Mobile Suit Gundam ZZ",
+        "sources": [
+          "glossary: work/glossary/srw4-stage38-41.en.json"
+        ]
+      }
+    ],
+    "source_notes": [
+      "Speaker labels use the glossary short 'en' form; リョウ is labelled 'Ryo' (glossary en 'Ryoma (Ryo)', notes it is commonly shortened to Ryo, and the source label is the short form リョウ).",
+      "Sarumaru (猿丸大作) belongs to Brave Raideen, alongside Jinguji and Akira; the glossary marked the series unverified. Wikipedia's cast list gives the given name as Tarou, but the in-game full name per glossary is Daisaku; only the surname is used in this script, so no conflict in output.",
+      "獣魔将軍: no web source found; glossary form 'General Juuma' used unchanged.",
+      "Wikipedia spells Quarto Bajena / Bright Noah; glossary spellings (Quattro Bajeena, Bright Noa) are approved and used. No wiki entry contradicted a glossary name used in output, so no name was changed.",
+      "The message table is not in play order: e.g. row 23 (Garrison will contact the Institute) answers rows 34-37; row 33 (good news for the Getter Team) is answered by rows 130-133; rows 2, 126, 134-143 are battle/conditional lines.",
+      "Protagonist variant voices identified: polite male (父さん, ですます), gentle female (お父さん, かしら), casual (オヤジ, っス), cutesy (お父様, ～ですぅ), stern male (やはりな, 父に), stern female (ふ、久しぶりね). Rival variants: soft/sad (君/あなた), cutesy (ですぅ), joking romantic male (オレ, ロミオとジュリエット), casual male (やりにくいぜ), stern soldier (手加減はせんぞ, 許せ)."
+    ],
+    "ambiguities": [
+      "Rows 119-124: the rival asks to come and greet the protagonist's father, although the glossary places the rival with the Titans; the rows are translated as written (likely a different route or timing). Rival gender varies, so 'father-in-law' (お義父様/未来の父上) is used without pronouns.",
+      "Row 136 '………？なんだ？': read as the protagonist sensing something (the comic chill confirmed by rows 137-138), not as a reply to the rival's line 135, which the protagonist cannot hear.",
+      "Row 153 {PLAYER_NAME}さん: honorific dropped; the placeholder kept as is.",
+      "Row 176: the engineer addresses the Getter Team (old Getter Robo kept at the Institute), inferred from rows 113/131-132/171.",
+      "Row 54 'こんな少数の部隊だったのか！': read as Mashymre surprised that the force that resisted was so small, hence 'not to be taken lightly'."
+    ],
+    "constraints": [
+      "No game build, ROM or screen was available (ROM files deliberately not opened), so no byte, character or pixel limit could be measured and no fit check was possible. Per pipeline, text is assumed relocated with no byte budget; lines are written in full.",
+      "Placeholders {PLAYER}, {RIVAL}, {FATHER}, {PLAYER_NAME} copied unchanged; their runtime width is unknown.",
+      "One row in, one row out; each row keeps the source's number of lines (text boxes). Verified by build.py: 200 rows, line counts, placeholders, 'Speaker: text' shape, speaker mapping, no Japanese left."
+    ]
+  },
+  "draft_review": [
+    {
+      "first_line": 1,
+      "last_line": 80,
+      "rows_examined": 120,
+      "decisions": [
+        {
+          "lines": [
+            2
+          ],
+          "note": "Out-of-order battle line; rival uses 君, kept the reluctant tone and restored 'I' as subject."
+        },
+        {
+          "lines": [
+            4
+          ],
+          "note": "Jinguji's 'な' tag on Torres's line rendered as a caveat: 'As long as the enemy doesn't put up any resistance, that is.'"
+        },
+        {
+          "lines": [
+            5
+          ],
+          "note": "やれやれだぜ rendered 'Sheesh.' to keep Shinobu's rough voice."
+        },
+        {
+          "lines": [
+            20,
+            24
+          ],
+          "note": "Drake's archaic lordly register kept ('So he has been traveling... just as I thought', 'We shall withdraw')."
+        },
+        {
+          "lines": [
+            23
+          ],
+          "note": "研究所 = the Institute (Tesla Leicht), as Garrison's line answers rows 36-37."
+        },
+        {
+          "lines": [
+            26
+          ],
+          "note": "地上 = 'the surface world' per glossary (Byston Well speaker)."
+        },
+        {
+          "lines": [
+            31
+          ],
+          "note": "勝手な事をっ！！ (retort to a call to surrender as traitors) rendered 'You've got some nerve!!'."
+        },
+        {
+          "lines": [
+            30
+          ],
+          "note": "反逆者ロンド＝ベルに告ぐ rendered 'Attention, Londo Bell traitors!'"
+        },
+        {
+          "lines": [
+            47,
+            76
+          ],
+          "note": "すまない / かたじけない rendered 'I'm in your debt' (gratitude for a sacrifice); Mashymre's archaic tone preserved."
+        },
+        {
+          "lines": [
+            48
+          ],
+          "note": "Interrupted line 'しかし、それでは！' kept unfinished: 'But then you'll...!'"
+        },
+        {
+          "lines": [
+            60,
+            63,
+            69
+          ],
+          "note": "大尉 = Lieutenant, 大佐/艦長 = Captain per glossary."
+        },
+        {
+          "lines": [
+            65
+          ],
+          "note": "ロンド＝ベルのみんな！ = 'Everyone from Londo Bell!' (greeting, not an order)."
+        },
+        {
+          "lines": [
+            66
+          ],
+          "note": "全員 addressed to Mashymre's own troops; 'All of you, buy as much time as you can!'"
+        },
+        {
+          "lines": [
+            78
+          ],
+          "note": "Gilliam returning with the main force: 'Looks like I made it in time!'"
+        }
+      ],
+      "uncertainties": [
+        {
+          "lines": [
+            1
+          ],
+          "note": "Fa's 秒読みに入ります: 'Starting the countdown' (a launch countdown, presumably into space)."
+        },
+        {
+          "lines": [
+            54
+          ],
+          "note": "Reading of こんな少数の部隊だったのか! as surprise that the defenders were so few; another reading is simple surprise at their small numbers before 'not to be underestimated'."
+        },
+        {
+          "lines": [
+            59,
+            61,
+            62
+          ],
+          "note": "Battle-event lines (Quattro shot down, Duke's 'しまった') sit out of context; 'Oh no!' chosen for Duke as it may react to Quattro's machine or his own."
+        },
+        {
+          "lines": [
+            80
+          ],
+          "note": "不思議と、知っているような名前だな: Amuro finds the name strangely familiar (Gilliam's Hero Senki past); kept vague as in source."
+        }
+      ]
+    },
+    {
+      "first_line": 81,
+      "last_line": 160,
+      "rows_examined": 120,
+      "decisions": [
+        {
+          "lines": [
+            81,
+            200
+          ],
+          "note": "諸君 rendered with Londo Bell as the address (no gendered 'gentlemen'); 'soldiers of Londo Bell' for Gato."
+        },
+        {
+          "lines": [
+            85
+          ],
+          "note": "かいらい = puppet: 'The Federation Forces have become Jamitov's puppet.'"
+        },
+        {
+          "lines": [
+            95
+          ],
+          "note": "浄化 rendered 'purge the corruption from' the Federation government."
+        },
+        {
+          "lines": [
+            99
+          ],
+          "note": "Kappei's 男のくせにウジウジしてんじゃないよ kept at full force ('quit moping around like that, mister, you're a guy, aren't ya?'); おっちゃん = mister. 素直になりなって = 'just quit being stubborn'."
+        },
+        {
+          "lines": [
+            105,
+            106,
+            107,
+            108,
+            109,
+            110
+          ],
+          "note": "Six protagonist voices: 父さん = Dad (polite male), お父さん = Dad (gentle female, softer 'I hope'), オヤジ = the old man, お父様 = Father (cutesy, glossary), stern male terse, stern female with 'Heh.'"
+        },
+        {
+          "lines": [
+            114,
+            115,
+            116,
+            117,
+            118
+          ],
+          "note": "Same voice mapping; 父に (stern) = 'my father'."
+        },
+        {
+          "lines": [
+            121,
+            123
+          ],
+          "note": "お義父様 / 未来の父上 = (future) father-in-law; no pronoun for the rival."
+        },
+        {
+          "lines": [
+            122,
+            124
+          ],
+          "note": "誰がお義父様だ！ = 'Who are you calling your father-in-law?!'; 誰がだ！ = 'Says who?!'"
+        },
+        {
+          "lines": [
+            112,
+            125
+          ],
+          "note": "着いた着いた doubled as 'here we are, here we are' to keep Banjo's breezy repetition."
+        },
+        {
+          "lines": [
+            135
+          ],
+          "note": "Rival's mock-romantic line kept theatrical ('Oh, my beloved {PLAYER}... just like Romeo and Juliet')."
+        },
+        {
+          "lines": [
+            147
+          ],
+          "note": "{FATHER}博士 = Dr. {FATHER}; father referred to as 'he' (glossary: he/him)."
+        },
+        {
+          "lines": [
+            153
+          ],
+          "note": "{PLAYER_NAME}さん: honorific dropped."
+        },
+        {
+          "lines": [
+            155
+          ],
+          "note": "Father's message quoted in direct speech as in source; ３番倉庫 = Warehouse No. 3."
+        },
+        {
+          "lines": [
+            157
+          ],
+          "note": "見てのお楽しみ = 'it's a surprise. You'll have to see for yourself.'"
+        }
+      ],
+      "uncertainties": [
+        {
+          "lines": [
+            90
+          ],
+          "note": "アムロ君か rendered '...Ah, Amuro.' (君 dropped); Quattro's slightly distant tone may be lost."
+        },
+        {
+          "lines": [
+            119,
+            120,
+            121,
+            122,
+            123,
+            124
+          ],
+          "note": "The rival appears to be travelling with the protagonist here although the glossary says the rival is with the Titans; translated literally. Which protagonist voices pair with 120/122/124 is not stated; 120 '？なぜだ？' rendered neutral-stern."
+        },
+        {
+          "lines": [
+            136
+          ],
+          "note": "'...? What was that?' read as the protagonist sensing something (rows 137-138), not hearing the rival."
+        },
+        {
+          "lines": [
+            148
+          ],
+          "note": "Polite male variant: 'I knew it. I figured that would be the case.' Distinct from stern 152 'As expected. Same as ever.'"
+        },
+        {
+          "lines": [
+            159
+          ],
+          "note": "Tetsuya's 何とかなりそうなのか？ assumed to ask about the Aura Battler modifications (answered by 160)."
+        }
+      ]
+    },
+    {
+      "first_line": 161,
+      "last_line": 200,
+      "rows_examined": 80,
+      "decisions": [
+        {
+          "lines": [
+            164
+          ],
+          "note": "換装 = refit per glossary."
+        },
+        {
+          "lines": [
+            165,
+            166
+          ],
+          "note": "General Juuma used as given by glossary; この前 = 'last time / before'."
+        },
+        {
+          "lines": [
+            167
+          ],
+          "note": "かるくお相手してあげましょ rendered condescendingly: 'Well, guess we'll humor 'em for a bit.'"
+        },
+        {
+          "lines": [
+            168,
+            169,
+            170
+          ],
+          "note": "Polite / casual / cutesy protagonist voices kept distinct."
+        },
+        {
+          "lines": [
+            171
+          ],
+          "note": "ドラゴン = 'the Dragon' (Getter Dragon) per glossary, greeted like an old friend."
+        },
+        {
+          "lines": [
+            175
+          ],
+          "note": "Six text boxes, six output lines; Cham's 地上で = 'on the surface world'."
+        },
+        {
+          "lines": [
+            178
+          ],
+          "note": "なめるんじゃないよ = 'Don't you look down on me!'; manic laughter kept."
+        },
+        {
+          "lines": [
+            179,
+            181
+          ],
+          "note": "巨大化 = 'grow to giant size' per glossary."
+        },
+        {
+          "lines": [
+            182
+          ],
+          "note": "Marvel's conditional sentence deliberately trails off; kept unfinished."
+        },
+        {
+          "lines": [
+            184
+          ],
+          "note": "取りこまれれば rendered 'If I get swallowed up by an aura of hatred...' with subject restored, trailing off as in source."
+        },
+        {
+          "lines": [
+            186
+          ],
+          "note": "制御してみせる = 'I'll keep my aura power under control. Just watch me.'"
+        },
+        {
+          "lines": [
+            192
+          ],
+          "note": "Subject restored: 'When is the colony projected to reach the point of no return?' (Sarumaru's reply concerns the colony's acceleration)."
+        },
+        {
+          "lines": [
+            191
+          ],
+          "note": "肉眼の方が早かった: 'Looks like the naked eye beat the radar' (radar is implied by row 189)."
+        }
+      ],
+      "uncertainties": [
+        {
+          "lines": [
+            176
+          ],
+          "note": "Engineer addresses the Getter Team about keeping their old Getter Robo; addressee inferred, not stated."
+        },
+        {
+          "lines": [
+            187
+          ],
+          "note": "ますますとんでもねえな rendered 'just keep getting crazier'; Koji's amazement vs. alarm balance is a judgment call."
+        },
+        {
+          "lines": [
+            200
+          ],
+          "note": "諸君 as 'soldiers of Londo Bell' to avoid a gendered 'gentlemen'; Gato's formality partly carried by 'There was a time when...'."
+        }
+      ]
+    }
+  ],
+  "draft_name_fixes": [],
+  "review": {
+    "accuracy": {
+      "rows_examined": 200,
+      "edits": [
+        {
+          "line": 9,
+          "reason": "からね gives the reason why the real strength is unclear; the draft split it into two unlinked sentences and lost the causal link."
+        },
+        {
+          "line": 20,
+          "reason": "行動をともにしておった = acting together with / siding with, not 'traveling with'; とやら carries Drake's dismissive 'so-called', which the draft dropped."
+        },
+        {
+          "line": 26,
+          "reason": "ドレイクめ carries contempt (め); the draft's bare 'Drake...' softened it."
+        },
+        {
+          "line": 66,
+          "reason": "ロンド＝ベルめ: restored the contempt of め, which the draft dropped."
+        },
+        {
+          "line": 84,
+          "reason": "しばらく見ないうちに = 'in the while I haven't seen it'; 'in the short time' added a detail the source does not have. ものだな gives the 'certainly'."
+        },
+        {
+          "line": 165,
+          "reason": "ロンド＝ベルめ: restored the villain's contempt (め) at full force."
+        }
+      ],
+      "name_fixes": [],
+      "uncertainties": [
+        {
+          "lines": [
+            1
+          ],
+          "note": "Translator's flag checked: 秒読みに入ります is a launch countdown (anti-G belts, Londo Bell heading into space per row 66); 'Starting the countdown' kept."
+        },
+        {
+          "lines": [
+            54
+          ],
+          "note": "Translator's flag checked: こんな少数の部隊だったのか read as Mashymre surprised that so small a force held out, which これは、あなどれんぞ follows naturally; the alternative reading (plain surprise at their numbers) yields the same English, so the row passes."
+        },
+        {
+          "lines": [
+            59,
+            61,
+            62
+          ],
+          "note": "Out-of-context battle lines. Duke's しまった！？ kept as 'Oh no!'; whose machine it reacts to cannot be settled from the table."
+        },
+        {
+          "lines": [
+            80
+          ],
+          "note": "Amuro's 不思議と、知っているような名前だな kept vague as in the source (Gilliam's Hero Senki past is not stated)."
+        },
+        {
+          "lines": [
+            90
+          ],
+          "note": "アムロ君か rendered '...Ah, Amuro.' with 君 dropped; Quattro's slight distance is carried by the reserved register rather than an honorific. Kept."
+        },
+        {
+          "lines": [
+            119,
+            120,
+            121,
+            122,
+            123,
+            124
+          ],
+          "note": "Rival travelling with the protagonist contradicts the glossary's 'now with the Titans'; translated as written (likely a route or timing variant). Pairing of the protagonist replies 120/122/124 with rival lines 119/121/123 is inferred from order; 120 '...? Why?' kept neutral-stern. No pronouns used for the rival."
+        },
+        {
+          "lines": [
+            136
+          ],
+          "note": "なんだ？ kept as the protagonist sensing something (confirmed by 137-138), not a reply to the rival in 135."
+        },
+        {
+          "lines": [
+            159
+          ],
+          "note": "何とかなりそうなのか？ rendered 'Can they manage it?': subject 'they' (the Institute engineers) inferred from 145-146 and Banjo's reply in 160."
+        },
+        {
+          "lines": [
+            176
+          ],
+          "note": "Addressee (the Getter Team, about their old Getter Robo) inferred from 113, 131-132 and 171; not stated in the row."
+        },
+        {
+          "lines": [
+            23
+          ],
+          "note": "研究所 = the Institute (Tesla Leicht) inferred because Garrison's line answers rows 36-37 (table out of play order)."
+        },
+        {
+          "lines": [
+            27
+          ],
+          "note": "Kept the source's omission: すぐ近くです has no stated subject; 'They're right near us!' refers loosely to the source of the interference waves, i.e. the unseen Titans, who appear in row 28."
+        },
+        {
+          "lines": [
+            48,
+            182,
+            184
+          ],
+          "note": "Deliberate fragments kept unfinished: 48 'But then you'll...!' (restores the implied 'you' from Quattro's plan), 182 and 184 trail off as in the source."
+        }
+      ],
+      "follow_up": []
+    },
+    "editorial": {
+      "rows_examined": 200,
+      "edits": [
+        {
+          "line": 22,
+          "reason": "'Sho's habits are still in it' read awkwardly; same meaning (ショウのくせが残っている), spoken phrasing."
+        },
+        {
+          "line": 54,
+          "reason": "'These ones' is unnatural English and off Mashymre's grand voice; これは、あなどれんぞ kept at the same force."
+        },
+        {
+          "line": 55,
+          "reason": "'That there's' added a rustic dialect the source does not have (ありゃあ is only a casual contraction of あれは)."
+        },
+        {
+          "line": 90,
+          "reason": "'I am someone who left Londo Bell once' was stiff; Quattro's reserved voice kept with 'a man who once left' (Quattro is male per glossary)."
+        },
+        {
+          "line": 91,
+          "reason": "Flat phrasing for ブレックス准将のお考えでもある; a respectful 'view' fits Gilliam's register."
+        },
+        {
+          "line": 99,
+          "reason": "The tag 'you're a guy, aren't ya?' was clumsy; 男のくせにウジウジしてんじゃない kept at full force as 'a guy shouldn't mope around like that', and じゃんか restored as 'aren't we?'."
+        },
+        {
+          "line": 112,
+          "reason": "The doubled 'here we are, here we are' is a calque of 着いた着いた and reads as a typo in English; one exclamation keeps the breezy tone."
+        },
+        {
+          "line": 125,
+          "reason": "Same as row 112 (identical source line)."
+        },
+        {
+          "line": 132,
+          "reason": "Nominal 'the G's readjustment is finished' was stiff for an excited spoken line."
+        },
+        {
+          "line": 174,
+          "reason": "The tag 'huh?' weakened Jeryll's taunt (似合いの場所だねぇ); exclamation keeps her mocking tone."
+        },
+        {
+          "line": 193,
+          "reason": "'It was three hours' was ambiguous out of context; makes clear it was the earlier projection (３時間後だったんですが)."
+        }
+      ],
+      "name_fixes": [],
+      "uncertainties": [
+        {
+          "lines": [
+            99
+          ],
+          "note": "おっちゃん kept as 'mister' (glossary allows old man / mister); 'old man' would read harsher toward Quattro. Voice decision left open."
+        },
+        {
+          "lines": [
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            114,
+            115,
+            116,
+            117,
+            118,
+            148,
+            149,
+            150,
+            151,
+            152,
+            168,
+            169,
+            170
+          ],
+          "note": "Protagonist variant voices left as drafted (polite / gentle female / casual / cutesy / stern male / stern female); they read distinct. 106 'I hope Dad's doing well' renders かしら as hope rather than wonder, judged merely different, not wrong."
+        },
+        {
+          "lines": [
+            118
+          ],
+          "note": "'let my father see my face' left as drafted for the stern voice's stiffness, though 'show my face to my father' would be smoother."
+        },
+        {
+          "lines": [
+            200
+          ],
+          "note": "諸君 as 'soldiers of Londo Bell' kept to avoid gendered 'gentlemen'; Gato's formality is otherwise carried by the sentence shape."
+        }
+      ],
+      "follow_up": [
+        {
+          "lines": [
+            90
+          ],
+          "note": "Editorial change to row 90 weakened できん ('can hardly'); returned to recheck."
+        }
+      ]
+    },
+    "recheck": {
+      "rows_examined": 200,
+      "edits": [
+        {
+          "line": 90,
+          "reason": "Recheck of editorial row 90: 'can hardly' softened そんな事はできん; restored the flat refusal."
+        }
+      ],
+      "name_fixes": [],
+      "uncertainties": [
+        {
+          "lines": [
+            22,
+            54,
+            55,
+            91,
+            99,
+            112,
+            125,
+            132,
+            174,
+            193
+          ],
+          "note": "Each editorial change re-read against the Japanese: meaning, speaker/listener direction and force preserved. 132 restores 'they' (the Saotome side) as subject; 193 'We'd estimated' restores Sarumaru's team as subject of the earlier projection."
+        }
+      ],
+      "follow_up": []
+    },
+    "proofreading": {
+      "rows_examined": 200,
+      "edits": [
+        {
+          "line": 139,
+          "reason": "Stray period after the tilde."
+        },
+        {
+          "line": 151,
+          "reason": "Stray period after the tilde."
+        }
+      ],
+      "name_fixes": [],
+      "uncertainties": [
+        {
+          "lines": [
+            113,
+            132,
+            171
+          ],
+          "note": "Speaker label リョウ is 'Ryo', the short form of glossary en 'Ryoma (Ryo)', per the glossary note to use the short English form for labels. The name-check script accepts Ryo or Ryoma and made no change."
+        },
+        {
+          "lines": [
+            84,
+            179,
+            181,
+            189
+          ],
+          "note": "Name-check advisories only: glossary terms appear in inflected or adjectival form ('Federation military status', 'grown to giant size', 'Minovsky particle density'); correct, not changed."
+        }
+      ],
+      "follow_up": []
+    }
+  },
+  "translation_sha256": "fae883cf991475cd21be8ca622ea0a2ae1ae7b1037d04a4859cc5d67d23ecb76"
+}
